@@ -78,6 +78,8 @@ A cross-platform interactive practice application built with **Expo**, **React N
    npm run typecheck
    ```
 
+For local Gemini chat, copy `.env.example` to `.env` and add your API key there. `.env` is ignored by Git; never commit the real key.
+
 ---
 
 ## 6. Running the Application
@@ -101,6 +103,17 @@ npm run ios
 Or scan the QR code displayed by `npx expo start` using the **Camera / Expo Go** app on your iPhone or iPad.
 
 ---
+
+### Publish on GitHub Pages
+
+The GitHub Actions workflow deploys the web app when changes are pushed to `main`.
+
+1. Push the workflow and app changes to the `main` branch.
+2. In GitHub, open the repository's **Settings → Pages** and choose **GitHub Actions** as the source.
+3. Wait for the **Deploy Expo web app to GitHub Pages** workflow to complete.
+4. Visit `https://shruu786-hub.github.io/CSIR-NET-Chemical-Science-Studio/`.
+
+The Pages workflow deliberately does not set `EXPO_PUBLIC_GEMINI_API_KEY`. Expo embeds `EXPO_PUBLIC_*` values into browser JavaScript, where every visitor can read them. Keep `.env` for local development; to offer Gemini chat publicly, route requests through a server-side API proxy that stores the key privately.
 
 ## 7. Project Directory Structure
 

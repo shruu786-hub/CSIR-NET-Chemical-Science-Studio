@@ -26,7 +26,8 @@
       "expo-sqlite"
     ],
     "experiments": {
-      "typedRoutes": true
+      "typedRoutes": true,
+      "baseUrl": "/CSIR-NET-Chemical-Science-Studio"
     }
   }
 }
