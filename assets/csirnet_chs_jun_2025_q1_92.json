@@ -1,0 +1,2421 @@
+{
+  "exam": "CSIR UGC NET Chemical Sciences, June 2025 (shift paper)",
+  "source_file": "csirnet_chs_jun_2025.pdf",
+  "total_questions_in_paper": 120,
+  "questions_included": "1-92",
+  "note": "Questions 93-120 not yet solved. Questions with diagrams are described in text; options that were figures are summarised. Answers were worked out independently, not taken from an official key.",
+  "questions": [
+    {
+      "question_number": 1,
+      "section": "Part A - General Aptitude",
+      "question": "Consider the following statements: Statement I: All Booklets are Manuals. Statement II: All Manuals are Catalogues. If Statements I and II are True, which one of the following conclusions can be conclusively drawn?",
+      "options": [
+        {
+          "option": 1,
+          "text": "All Manuals are Booklets."
+        },
+        {
+          "option": 2,
+          "text": "All Catalogues are Booklets."
+        },
+        {
+          "option": 3,
+          "text": "All Booklets are Catalogues."
+        },
+        {
+          "option": 4,
+          "text": "All Catalogues are Manuals."
+        }
+      ],
+      "correct_option": 3,
+      "answer": "All Booklets are Catalogues.",
+      "explanation": "Booklets ⊂ Manuals ⊂ Catalogues, so every Booklet is a Catalogue (transitivity). The converse statements cannot be concluded."
+    },
+    {
+      "question_number": 2,
+      "section": "Part A - General Aptitude",
+      "question": "The given Venn diagram (Football, Cricket, Tennis) shows numbers of players: Football only 18, Cricket only 24, Tennis only 20, F∩C only 7, F∩T only 11, C∩T only 8, all three 4. The percentage of players who play exactly two sports is closest to ____ %.",
+      "options": [
+        {
+          "option": 1,
+          "text": "5"
+        },
+        {
+          "option": 2,
+          "text": "14"
+        },
+        {
+          "option": 3,
+          "text": "28"
+        },
+        {
+          "option": 4,
+          "text": "32"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "28",
+      "explanation": "Exactly two = 7+11+8 = 26. Total = 18+24+20+7+11+8+4 = 92. 26/92 ≈ 28.3% ≈ 28%."
+    },
+    {
+      "question_number": 3,
+      "section": "Part A - General Aptitude",
+      "question": "The value of a company is measured as the total value of its shares owned by different investors. Rakesh owns 2/15 of the shares of a company. He sells 1/3 of his shares for Rs. 75,000/-. What is the total value of the company at that time?",
+      "options": [
+        {
+          "option": 1,
+          "text": "Rs. 15,75,800"
+        },
+        {
+          "option": 2,
+          "text": "Rs. 16,87,500"
+        },
+        {
+          "option": 3,
+          "text": "Rs. 17,75,800"
+        },
+        {
+          "option": 4,
+          "text": "Rs. 18,27,500"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "Rs. 16,87,500",
+      "explanation": "1/3 of 2/15 = 2/45 of the company is worth Rs 75,000. Company value = 75,000 × 45/2 = Rs 16,87,500."
+    },
+    {
+      "question_number": 4,
+      "section": "Part A - General Aptitude",
+      "question": "A car has wheels of diameter 36 cm. If it runs at a speed of 60 km/h, then the rotation per minute (RPM) will be closest to ____.",
+      "options": [
+        {
+          "option": 1,
+          "text": "884"
+        },
+        {
+          "option": 2,
+          "text": "898"
+        },
+        {
+          "option": 3,
+          "text": "906"
+        },
+        {
+          "option": 4,
+          "text": "986"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "884",
+      "explanation": "Speed = 60 km/h = 1000 m/min. Circumference = π×0.36 ≈ 1.131 m. RPM = 1000/1.131 ≈ 884."
+    },
+    {
+      "question_number": 5,
+      "section": "Part A - General Aptitude",
+      "question": "A cylindrical container of radius 20 cm was filled with water up to 25 cm height. A solid spherical ball of radius 7 cm was then immersed in the water. What would be the approximate increase in water level in the container after the ball was fully immersed?",
+      "options": [
+        {
+          "option": 1,
+          "text": "1.14 cm"
+        },
+        {
+          "option": 2,
+          "text": "2.28 cm"
+        },
+        {
+          "option": 3,
+          "text": "5.50 cm"
+        },
+        {
+          "option": 4,
+          "text": "7.00 cm"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "1.14 cm",
+      "explanation": "Volume of ball = (4/3)π(7)³. Rise Δh = (4/3)π·343 / (π·20²) = 457.33/400 ≈ 1.14 cm."
+    },
+    {
+      "question_number": 6,
+      "section": "Part A - General Aptitude",
+      "question": "Market share (%) of five scooter companies: P 17, Q 25, R 24, S 14, T 20; annual production (thousands): P 80, Q 120, R 110, S 80, T 100. If profit is directly proportional to the ratio of market share to production, which of the following statements is/are CORRECT? Statement X: Companies T and P have same profit. Statement Y: Company R has the maximum profit. Statement Z: Company S has the minimum profit.",
+      "options": [
+        {
+          "option": 1,
+          "text": "X and Y"
+        },
+        {
+          "option": 2,
+          "text": "X and Z"
+        },
+        {
+          "option": 3,
+          "text": "Y and Z"
+        },
+        {
+          "option": 4,
+          "text": "Only Z"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "Y and Z",
+      "explanation": "Share/production: P 0.2125, Q 0.2083, R 0.2182, S 0.175, T 0.20. T and P differ (X false); R is highest (Y true); S is lowest (Z true)."
+    },
+    {
+      "question_number": 7,
+      "section": "Part A - General Aptitude",
+      "question": "Rahul and his father started jogging on a circular track of radius 'r' (r>2). Rahul completed one round and stopped. His father got tired half way into the first round and returned to his starting point along a straight line. What is the ratio of the distances covered by Rahul and his father?",
+      "options": [
+        {
+          "option": 1,
+          "text": "πr/(π+2)"
+        },
+        {
+          "option": 2,
+          "text": "2π/(π+2)"
+        },
+        {
+          "option": 3,
+          "text": "1"
+        },
+        {
+          "option": 4,
+          "text": "2"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "2π/(π+2)",
+      "explanation": "Rahul: 2πr. Father: half circumference πr plus the diameter 2r back = r(π+2). Ratio = 2πr / r(π+2) = 2π/(π+2)."
+    },
+    {
+      "question_number": 8,
+      "section": "Part A - General Aptitude",
+      "question": "Kavita starts from her house and walks 200 m northward, then turns 45° right and walks 70 m. After that, she turns 90° right and walks 70 m. Which of the following is the closest value of the shortest distance between Kavita's current location and her house?",
+      "options": [
+        {
+          "option": 1,
+          "text": "296 m"
+        },
+        {
+          "option": 2,
+          "text": "240 m"
+        },
+        {
+          "option": 3,
+          "text": "200 m"
+        },
+        {
+          "option": 4,
+          "text": "223 m"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "223 m",
+      "explanation": "Take coordinates: (0,200) → heading NE: (49.5, 249.5) → heading SE: (99, 200). Distance = √(99²+200²) = √49801 ≈ 223 m."
+    },
+    {
+      "question_number": 9,
+      "section": "Part A - General Aptitude",
+      "question": "The initial monthly salaries of John, Riya, and Sunil were in the proportion 4:3:5. After an increase of Rs 10000 monthly to all, the new proportion becomes 6:5:7. What was the initial salary of Sunil?",
+      "options": [
+        {
+          "option": 1,
+          "text": "Rs 20000"
+        },
+        {
+          "option": 2,
+          "text": "Rs 25000"
+        },
+        {
+          "option": 3,
+          "text": "Rs 30000"
+        },
+        {
+          "option": 4,
+          "text": "Rs 35000"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "Rs 25000",
+      "explanation": "Let salaries be 4k,3k,5k. (4k+10000)/6 = (3k+10000)/5 gives k = 5000. Sunil's initial salary = 5k = Rs 25,000."
+    },
+    {
+      "question_number": 10,
+      "section": "Part A - General Aptitude",
+      "question": "Numbers of Rose, Lotus, and Marigold plants in a garden are in the proportion 8:5:7. Later, 75%, 40% and 50% more plants of their respective categories were added. What will be the new proportion of plants, in the same order?",
+      "options": [
+        {
+          "option": 1,
+          "text": "5:3:4"
+        },
+        {
+          "option": 2,
+          "text": "4:2:3"
+        },
+        {
+          "option": 3,
+          "text": "5:4:3"
+        },
+        {
+          "option": 4,
+          "text": "7:4:5"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "4:2:3",
+      "explanation": "New = 8×1.75 : 5×1.4 : 7×1.5 = 14 : 7 : 10.5 = 4 : 2 : 3."
+    },
+    {
+      "question_number": 11,
+      "section": "Part A - General Aptitude",
+      "question": "What will be the digit at the unit's place of 1³ + 2³ + 3³ + 4³ + 5³ + 6³ + 7³ + 8³ + 9³?",
+      "options": [
+        {
+          "option": 1,
+          "text": "0"
+        },
+        {
+          "option": 2,
+          "text": "5"
+        },
+        {
+          "option": 3,
+          "text": "7"
+        },
+        {
+          "option": 4,
+          "text": "9"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "5",
+      "explanation": "Sum of cubes 1..9 = (9·10/2)² = 45² = 2025, so the unit digit is 5."
+    },
+    {
+      "question_number": 12,
+      "section": "Part A - General Aptitude",
+      "question": "Suresh asked Ramesh to identify the person in a photo that the latter is holding. Ramesh responds, \"I have no brothers or sisters. However, that man's father is my father's son.\" Who is the person in the photo?",
+      "options": [
+        {
+          "option": 1,
+          "text": "Suresh"
+        },
+        {
+          "option": 2,
+          "text": "Ramesh"
+        },
+        {
+          "option": 3,
+          "text": "Ramesh's son"
+        },
+        {
+          "option": 4,
+          "text": "Ramesh's cousin"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "Ramesh's son",
+      "explanation": "Ramesh has no siblings, so 'my father's son' is Ramesh himself. The man's father is Ramesh, so the man is Ramesh's son."
+    },
+    {
+      "question_number": 13,
+      "section": "Part A - General Aptitude",
+      "question": "Three identical semi-circles are arranged as shown (two on top, one below, along a straight line; marked lengths 15, 10 and 15). What is the diameter of the semi-circles?",
+      "options": [
+        {
+          "option": 1,
+          "text": "5π"
+        },
+        {
+          "option": 2,
+          "text": "20"
+        },
+        {
+          "option": 3,
+          "text": "15π/2"
+        },
+        {
+          "option": 4,
+          "text": "25"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "20",
+      "explanation": "Let diameter = d. Top semicircles span 0–d and d+10–2d+10; bottom one spans 15–(15+d). Right-hand 15 means 2d+10 − (15+d) = 15 → d = 20."
+    },
+    {
+      "question_number": 14,
+      "section": "Part A - General Aptitude",
+      "question": "A number is mistakenly divided by 2 instead of being multiplied by 2. What is the change in the result caused by this mistake?",
+      "options": [
+        {
+          "option": 1,
+          "text": "25%"
+        },
+        {
+          "option": 2,
+          "text": "50%"
+        },
+        {
+          "option": 3,
+          "text": "75%"
+        },
+        {
+          "option": 4,
+          "text": "100%"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "75%",
+      "explanation": "Correct result = 2x, wrong result = x/2. Change = (2x − x/2)/2x = 1.5x/2x = 75%."
+    },
+    {
+      "question_number": 15,
+      "section": "Part A - General Aptitude",
+      "question": "A diagram (a small circle lying inside the overlap of two larger partly-overlapping circles, with a fourth ellipse partially overlapping all of them) represents the relationship between four categories. The categories could be",
+      "options": [
+        {
+          "option": 1,
+          "text": "Rivers, water bodies, oceans, sources of evaporation"
+        },
+        {
+          "option": 2,
+          "text": "Parliamentarians, celebrities, elected persons, professional politicians"
+        },
+        {
+          "option": 3,
+          "text": "Monkeys, four-legged animals, pet animals, land animals"
+        },
+        {
+          "option": 4,
+          "text": "Furniture, chairs, seats, wooden objects"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "Furniture, chairs, seats, wooden objects",
+      "explanation": "The diagram needs one class (chairs) lying wholly inside the overlap of two partially overlapping classes (furniture and seats), and a fourth class (wooden objects) that partly overlaps all of them (some chairs/furniture/seats are wooden, some are not). Option 1 has rivers and oceans disjoint; option 3 has four-legged animals almost entirely inside land animals (nested, not partly overlapping); in option 2, parliamentarians are not necessarily all elected (nominated members).",
+      "confidence": "lower",
+      "note": "Diagram-based; best-fit reasoning"
+    },
+    {
+      "question_number": 16,
+      "section": "Part A - General Aptitude",
+      "question": "In a code, the word DELTOID is written as 3152893. Then LOTION could be written as",
+      "options": [
+        {
+          "option": 1,
+          "text": "582986"
+        },
+        {
+          "option": 2,
+          "text": "582981"
+        },
+        {
+          "option": 3,
+          "text": "198396"
+        },
+        {
+          "option": 4,
+          "text": "198392"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "582986",
+      "explanation": "From DELTOID = 3152893: D=3, E=1, L=5, T=2, O=8, I=9. LOTION = L O T I O N = 5 8 2 9 8 N. N is new, and 1 is already E, so N cannot be 1 → 582986."
+    },
+    {
+      "question_number": 17,
+      "section": "Part A - General Aptitude",
+      "question": "Sum of the digits of a two-digit number 'ab' is subtracted from the number and the result is divided by 9. Then the result of this will be",
+      "options": [
+        {
+          "option": 1,
+          "text": "always a"
+        },
+        {
+          "option": 2,
+          "text": "always b"
+        },
+        {
+          "option": 3,
+          "text": "neither a nor b"
+        },
+        {
+          "option": 4,
+          "text": "either a or b depending on a+b"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "always a",
+      "explanation": "(10a + b − (a + b))/9 = 9a/9 = a, so the result is always a (the tens digit)."
+    },
+    {
+      "question_number": 18,
+      "section": "Part A - General Aptitude",
+      "question": "A circle of radius 1 unit is divided into four quarters and rejoined as shown (a shape with two concave and two convex sides). What is the area of this shape?",
+      "options": [
+        {
+          "option": 1,
+          "text": "π"
+        },
+        {
+          "option": 2,
+          "text": "1"
+        },
+        {
+          "option": 3,
+          "text": "2"
+        },
+        {
+          "option": 4,
+          "text": "4"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "π",
+      "explanation": "The four pieces are only rearranged, so the area is conserved and equals the area of the original circle = π(1)² = π.",
+      "confidence": "lower",
+      "note": "Assumes area is conserved on rearrangement"
+    },
+    {
+      "question_number": 19,
+      "section": "Part A - General Aptitude",
+      "question": "A stock market trader has lost two thirds of her investment on a day. Next day she recovered one third of the previous day's loss. What fraction of her initial investment is she left with?",
+      "options": [
+        {
+          "option": 1,
+          "text": "1/3"
+        },
+        {
+          "option": 2,
+          "text": "2/3"
+        },
+        {
+          "option": 3,
+          "text": "2/9"
+        },
+        {
+          "option": 4,
+          "text": "5/9"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "5/9",
+      "explanation": "After day 1 she has 1/3. Loss = 2/3; recovery = 1/3 × 2/3 = 2/9. Now she has 1/3 + 2/9 = 5/9."
+    },
+    {
+      "question_number": 20,
+      "section": "Part A - General Aptitude",
+      "question": "Three friends, Mr. Rahman, Mr. George and Mr. Vedant, wear red, green and violet shirts. Mr. Rahman and the person wearing the violet shirt noticed that none of the three is wearing a colour that starts with the same letter as his name. Which is the correct match?",
+      "options": [
+        {
+          "option": 1,
+          "text": "Rahman-Violet, George-Red, Vedant-Green"
+        },
+        {
+          "option": 2,
+          "text": "Rahman-Green, George-Violet, Vedant-Red"
+        },
+        {
+          "option": 3,
+          "text": "Rahman-Green, George-Red, Vedant-Violet"
+        },
+        {
+          "option": 4,
+          "text": "Rahman-Red, George-Violet, Vedant-Green"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "Rahman-Green, George-Violet, Vedant-Red",
+      "explanation": "Rahman is not Red (R), George is not Green (G), Vedant is not Violet (V). Rahman and the violet-shirt person are different people, so Rahman is not Violet → Rahman = Green. Then Vedant (not Violet) = Red and George = Violet."
+    },
+    {
+      "question_number": 21,
+      "section": "Part B - Chemical Sciences",
+      "question": "A radioactive element X emits two α and one γ particles to yield element Y of mass number 82. X also emits one α and one β particle to yield element Z with atomic number 44. The elements X, Y and Z, respectively, are",
+      "options": [
+        {
+          "option": 1,
+          "text": "X(90,45), Y(82,42), Z(88,44)"
+        },
+        {
+          "option": 2,
+          "text": "X(90,45), Y(82,41), Z(86,44)"
+        },
+        {
+          "option": 3,
+          "text": "X(91,45), Y(82,41), Z(86,44)"
+        },
+        {
+          "option": 4,
+          "text": "X(91,45), Y(82,42), Z(86,44)"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "X(90,45), Y(82,41), Z(86,44)",
+      "explanation": "Mass of X = 82 + 2×4 = 90. For Z: X → α (Z−2) → β (+1), so Z(atomic no.) of X − 1 = 44 → X has atomic number 45. Y = 45 − 4 = 41. Z has mass 90 − 4 = 86. So X = 90/45, Y = 82/41, Z = 86/44."
+    },
+    {
+      "question_number": 22,
+      "section": "Part B - Chemical Sciences",
+      "question": "For actinides, complex formation tendency follows the order",
+      "options": [
+        {
+          "option": 1,
+          "text": "M4+ > M3+ > MO2+ > MO2²+"
+        },
+        {
+          "option": 2,
+          "text": "MO2²+ > MO2+ > M4+ > M3+"
+        },
+        {
+          "option": 3,
+          "text": "M4+ > M3+ > MO2²+ > MO2+"
+        },
+        {
+          "option": 4,
+          "text": "M4+ > MO2²+ > M3+ > MO2+"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "M4+ > MO2²+ > M3+ > MO2+",
+      "explanation": "Complexing tendency follows effective charge on the actinide: M4+ (+4) > MO2²+ (≈+3.3) > M3+ (+3) > MO2+ (≈+2.3)."
+    },
+    {
+      "question_number": 23,
+      "section": "Part B - Chemical Sciences",
+      "question": "Consider the following unbalanced reactions: A. NH3 → NO2⁻; B. O2 → H2O2; C. NO2⁻ → NO3⁻; D. H2S → S8; E. CO2 → CO. The reactions that are brought about by the chemolithotrophic bacteria are",
+      "options": [
+        {
+          "option": 1,
+          "text": "B, C and D only"
+        },
+        {
+          "option": 2,
+          "text": "A, C and D only"
+        },
+        {
+          "option": 3,
+          "text": "A, B and E only"
+        },
+        {
+          "option": 4,
+          "text": "B, C and E only"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "A, C and D only",
+      "explanation": "Chemolithotrophs gain energy by oxidising inorganic substrates: NH3 → NO2⁻ and NO2⁻ → NO3⁻ (nitrifying bacteria) and H2S → S (sulfur-oxidising bacteria). O2 → H2O2 and CO2 → CO are not such oxidations."
+    },
+    {
+      "question_number": 24,
+      "section": "Part B - Chemical Sciences",
+      "question": "Correct statements about the copper-containing protein hemocyanin: A. It is an extracellular protein. B. It has an oligomeric structure with each sub-unit containing a pair of two copper atoms. C. In deoxy form, the two Cu(I) atoms are separated by 2.8 Å. D. The blue colour of oxy form is due to charge-transfer from superoxide-to-Cu(II) ion.",
+      "options": [
+        {
+          "option": 1,
+          "text": "A and B only"
+        },
+        {
+          "option": 2,
+          "text": "A and C only"
+        },
+        {
+          "option": 3,
+          "text": "B and C only"
+        },
+        {
+          "option": 4,
+          "text": "C and D only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A and B only",
+      "explanation": "Hemocyanin is free in the haemolymph (extracellular) and is oligomeric with a dicopper site per subunit (A, B true). In deoxy form Cu···Cu is ~4.6 Å, not 2.8 Å (C false). The blue colour of oxy form arises from peroxide (O2²⁻, μ-η²:η²) to Cu(II) charge transfer, not superoxide (D false)."
+    },
+    {
+      "question_number": 25,
+      "section": "Part B - Chemical Sciences",
+      "question": "Statements about NO and NO2: A. The unpaired electron is in π* orbital of NO while it is in σnb orbital of NO2. B. NO does not prefer dimerization, whereas NO2 does. C. The reduction of NO is comparatively easier than NO2. D. There is a center of inversion in NO2. The option with the correct statements is",
+      "options": [
+        {
+          "option": 1,
+          "text": "A and B only"
+        },
+        {
+          "option": 2,
+          "text": "A and D only"
+        },
+        {
+          "option": 3,
+          "text": "C and D only"
+        },
+        {
+          "option": 4,
+          "text": "C and B only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A and B only",
+      "explanation": "A is true (π* in NO; non-bonding hybrid σ orbital in bent NO2). B is true (NO2 dimerises to N2O4; NO only weakly). C is false (NO2 is the stronger oxidant, easier to reduce). D is false (NO2 is bent, no inversion centre)."
+    },
+    {
+      "question_number": 26,
+      "section": "Part B - Chemical Sciences",
+      "question": "The number of metal-metal bonds in [Os4(CO)16] is",
+      "options": [
+        {
+          "option": 1,
+          "text": "4"
+        },
+        {
+          "option": 2,
+          "text": "5"
+        },
+        {
+          "option": 3,
+          "text": "6"
+        },
+        {
+          "option": 4,
+          "text": "3"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "4",
+      "explanation": "Valence electron count = 4×8 + 16×2 = 64 e⁻. Each Os needs 18 e⁻ (72 total); deficiency 8 e⁻ = 4 M–M bonds, consistent with a square-planar Os4 ring."
+    },
+    {
+      "question_number": 27,
+      "section": "Part B - Chemical Sciences",
+      "question": "Nitramide (NH2NO2) decomposes under basic condition to generate",
+      "options": [
+        {
+          "option": 1,
+          "text": "N2O"
+        },
+        {
+          "option": 2,
+          "text": "HNO3"
+        },
+        {
+          "option": 3,
+          "text": "NH3"
+        },
+        {
+          "option": 4,
+          "text": "NO"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "N2O",
+      "explanation": "NH2NO2 → N2O + H2O in presence of base (the classic base-catalysed decomposition, general base catalysis)."
+    },
+    {
+      "question_number": 28,
+      "section": "Part B - Chemical Sciences",
+      "question": "The geometries of [HgI3]⁻ and [SnCl3]⁻, respectively, are",
+      "options": [
+        {
+          "option": 1,
+          "text": "trigonal planar and trigonal pyramidal"
+        },
+        {
+          "option": 2,
+          "text": "trigonal pyramidal and trigonal planar"
+        },
+        {
+          "option": 3,
+          "text": "trigonal planar and tetrahedral"
+        },
+        {
+          "option": 4,
+          "text": "tetrahedral and trigonal pyramidal"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "trigonal planar and trigonal pyramidal",
+      "explanation": "[HgI3]⁻: Hg(II) d¹⁰, three bond pairs, no lone pair → trigonal planar. [SnCl3]⁻: Sn(II) with 3 bond pairs + 1 lone pair (AX3E) → trigonal pyramidal."
+    },
+    {
+      "question_number": 29,
+      "section": "Part B - Chemical Sciences",
+      "question": "Statements about SnCl4 and SnMe4: A. SnCl4 forms SnCl6²⁻. B. SnMe4 does not form SnMe6²⁻. C. SnCl4 does not undergo hydrolysis. D. SnMe4 readily hydrolyses.",
+      "options": [
+        {
+          "option": 1,
+          "text": "A and B only"
+        },
+        {
+          "option": 2,
+          "text": "B and C only"
+        },
+        {
+          "option": 3,
+          "text": "A and D only"
+        },
+        {
+          "option": 4,
+          "text": "B and D only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A and B only",
+      "explanation": "SnCl4 is a Lewis acid and forms [SnCl6]²⁻ (A true); SnMe4 is not Lewis acidic enough, no SnMe6²⁻ (B true). SnCl4 hydrolyses readily (C false); SnMe4 is stable to hydrolysis (D false)."
+    },
+    {
+      "question_number": 30,
+      "section": "Part B - Chemical Sciences",
+      "question": "Correct statements about C60: A. it exhibits greater degree of delocalization than benzene. B. it is susceptible towards addition reactions than substitution reactions. C. the spherical structure of C60 makes the C=C bonds more reactive. D. its overall reactivity is more like cycloalkenes than benzene.",
+      "options": [
+        {
+          "option": 1,
+          "text": "B, C and D only"
+        },
+        {
+          "option": 2,
+          "text": "A, B and C only"
+        },
+        {
+          "option": 3,
+          "text": "A, B and D only"
+        },
+        {
+          "option": 4,
+          "text": "C and D only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "B, C and D only",
+      "explanation": "C60 has localised, strained C=C (pyramidalised sp²) bonds, so delocalisation is less than in benzene (A false). It behaves as an electron-deficient polyalkene: prefers addition over substitution, with strain-enhanced reactivity (B, C, D true)."
+    },
+    {
+      "question_number": 31,
+      "section": "Part B - Chemical Sciences",
+      "question": "The correct option with respect to Cs2[XeF8], is",
+      "options": [
+        {
+          "option": 1,
+          "text": "square antiprismatic with stereochemically inactive lone pair"
+        },
+        {
+          "option": 2,
+          "text": "square antiprismatic with stereochemically active lone pair"
+        },
+        {
+          "option": 3,
+          "text": "capped square antiprismatic with stereochemically active lone pair"
+        },
+        {
+          "option": 4,
+          "text": "capped square antiprismatic with no lone pair"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "square antiprismatic with stereochemically inactive lone pair",
+      "explanation": "In [XeF8]²⁻ Xe has 8 bond pairs plus one lone pair (10 e⁻ pairs counted 9). The lone pair is stereochemically inactive and the anion is a square antiprism."
+    },
+    {
+      "question_number": 32,
+      "section": "Part B - Chemical Sciences",
+      "question": "The pair of electronic configurations representing ground term ³F2 is",
+      "options": [
+        {
+          "option": 1,
+          "text": "p¹d¹ and s¹d¹"
+        },
+        {
+          "option": 2,
+          "text": "s¹f¹ and d¹f¹"
+        },
+        {
+          "option": 3,
+          "text": "d¹f¹ and p¹d¹"
+        },
+        {
+          "option": 4,
+          "text": "p¹d¹ and s¹f¹"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "p¹d¹ and s¹f¹",
+      "explanation": "³F has L = 3, S = 1. p¹d¹ (l = 1,2) gives L = 1, 2, 3 including ³F; s¹f¹ (l = 0,3) gives only L = 3 (³F, ¹F). s¹d¹ gives only L = 2, and d¹f¹ gives L up to 5 with ³F also possible but ground term would be ³H."
+    },
+    {
+      "question_number": 33,
+      "section": "Part B - Chemical Sciences",
+      "question": "The total number of lines expected in the EPR spectrum of the Cu(II) complex (Cu: I = 3/2; two equivalent N donors, I = 1) shown (a square-planar bis-chelate with N2O2 donors) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "4"
+        },
+        {
+          "option": 2,
+          "text": "40"
+        },
+        {
+          "option": 3,
+          "text": "12"
+        },
+        {
+          "option": 4,
+          "text": "20"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "20",
+      "explanation": "Cu (I = 3/2) gives 2I+1 = 4 lines. Two equivalent N (I = 1) split each into 2nI+1 = 2(2)(1)+1 = 5 lines. Total = 4 × 5 = 20."
+    },
+    {
+      "question_number": 34,
+      "section": "Part B - Chemical Sciences",
+      "question": "The complete combustion of 9.83 mg of an organic compound (CxHyOz) gives 23.26 mg of CO2 and 9.52 mg of H2O. The ESI-MS analysis of this compound gave a molecular ion peak at 130 (m/z). The value of x is [C = 12, H = 1, O = 16]",
+      "options": [
+        {
+          "option": 1,
+          "text": "7"
+        },
+        {
+          "option": 2,
+          "text": "3"
+        },
+        {
+          "option": 3,
+          "text": "4"
+        },
+        {
+          "option": 4,
+          "text": "8"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "7",
+      "explanation": "C = 23.26×12/44 = 6.34 mg; H = 9.52×2/18 = 1.058 mg; O = 9.83 − 6.34 − 1.06 = 2.43 mg. Mole ratio C:H:O = 0.529 : 1.058 : 0.152 ≈ 3.5 : 7 : 1 = 7 : 14 : 2. C7H14O2 has M = 84+14+32 = 130, so x = 7."
+    },
+    {
+      "question_number": 35,
+      "section": "Part B - Chemical Sciences",
+      "question": "The major product formed in the reaction of 4-tert-butyl-1-methylcyclohexene with (i) Hg(OAc)2, H2O; (ii) NaBH4 is (options show alcohol stereoisomers drawn with tert-butyl on a wedge)",
+      "options": [
+        {
+          "option": 1,
+          "text": "Tertiary alcohol with OH on the same face (wedge) as the t-Bu group, CH3 hashed"
+        },
+        {
+          "option": 2,
+          "text": "Tertiary alcohol with CH3 wedge and OH hashed"
+        },
+        {
+          "option": 3,
+          "text": "Secondary alcohol (OH at C2, CH3 wedge at C1, OH hashed)"
+        },
+        {
+          "option": 4,
+          "text": "Secondary alcohol (OH at C2, CH3 hashed, OH wedge)"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "Tertiary alcohol with OH on the same face (wedge) as the t-Bu group, CH3 hashed",
+      "explanation": "Oxymercuration–demercuration is Markovnikov: OH adds to the more substituted carbon (C1, tertiary alcohol), eliminating options 3 and 4. Water attacks the mercurinium ion anti and axially through the chair-like transition state with the t-Bu group equatorial. This puts OH axial, i.e. cis to the t-Bu group (OH wedge) and CH3 equatorial (hashed).",
+      "confidence": "lower",
+      "note": "Stereochemistry read from drawing"
+    },
+    {
+      "question_number": 36,
+      "section": "Part B - Chemical Sciences",
+      "question": "Compound A on Hofmann exhaustive N-methylation (two cycles), followed by ozonolysis (i. O3; ii. Me2S) gives benzaldehyde, formaldehyde and 2,2-dimethylpropanedial. The structure of A is",
+      "options": [
+        {
+          "option": 1,
+          "text": "2-Phenyl-4,4-dimethylpiperidine"
+        },
+        {
+          "option": 2,
+          "text": "2-Phenyl-3,5-dimethylpiperidine"
+        },
+        {
+          "option": 3,
+          "text": "2-Phenyl-6,6-dimethylpiperidine"
+        },
+        {
+          "option": 4,
+          "text": "3-Phenyl-4,4-dimethylpiperidine"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "2-Phenyl-4,4-dimethylpiperidine",
+      "explanation": "Two Hofmann eliminations open the ring to PhCH=CH–C(CH3)2–CH=CH2, whose ozonolysis gives PhCHO + OHC–C(CH3)2–CHO + HCHO. Working backwards, N is attached to CH(Ph) and to the CH2 next to a CH2–C(CH3)2 unit: 2-phenyl-4,4-dimethylpiperidine."
+    },
+    {
+      "question_number": 37,
+      "section": "Part B - Chemical Sciences",
+      "question": "The correct order of basicity for the following compounds is: I = pyrazine (1,4-diazine), II = pyrimidine (1,3-diazine), III = pyridazine (1,2-diazine)",
+      "options": [
+        {
+          "option": 1,
+          "text": "I > III > II"
+        },
+        {
+          "option": 2,
+          "text": "II > I > III"
+        },
+        {
+          "option": 3,
+          "text": "III > I > II"
+        },
+        {
+          "option": 4,
+          "text": "III > II > I"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "III > II > I",
+      "explanation": "Basicity (pKa of conjugate acid): pyridazine ≈ 2.3 > pyrimidine ≈ 1.3 > pyrazine ≈ 0.6. The α-effect (adjacent N lone pairs repel) raises basicity of pyridazine; in pyrazine the second N is para and strongly withdraws, giving the lowest basicity."
+    },
+    {
+      "question_number": 38,
+      "section": "Part B - Chemical Sciences",
+      "question": "Isoquinoline on sequential reaction with benzoyl chloride and KCN followed by heating with aq. NaOH gives",
+      "options": [
+        {
+          "option": 1,
+          "text": "1-Cyanoisoquinoline"
+        },
+        {
+          "option": 2,
+          "text": "3-Cyanoisoquinoline"
+        },
+        {
+          "option": 3,
+          "text": "5-Cyanoisoquinoline"
+        },
+        {
+          "option": 4,
+          "text": "6-Cyanoisoquinoline"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "1-Cyanoisoquinoline",
+      "explanation": "Isoquinoline + PhCOCl + KCN gives the Reissert compound (2-benzoyl-1-cyano-1,2-dihydroisoquinoline). Hot aq. NaOH removes the N-benzoyl group (as benzoate), and the dihydro intermediate is aromatised to give 1-cyanoisoquinoline."
+    },
+    {
+      "question_number": 39,
+      "section": "Part B - Chemical Sciences",
+      "question": "The correct order of stability for the following conformations of propanal (A: CH3 syn-eclipsed with C=O; B: CH3 about 60° from C=O with C–H eclipsing the aldehyde H; C: CH3 gauche, about 120° from C=O) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "A > C > B"
+        },
+        {
+          "option": 2,
+          "text": "A > B > C"
+        },
+        {
+          "option": 3,
+          "text": "B > A > C"
+        },
+        {
+          "option": 4,
+          "text": "C > B > A"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A > C > B",
+      "explanation": "Propanal's global minimum is the syn conformer with the CH3 eclipsing the C=O (A). The gauche staggered conformer (C) is a local minimum about 0.9 kcal/mol higher. B is the high-energy eclipsed/transition-state type conformer.",
+      "confidence": "lower",
+      "note": "Conformer assignment read from drawing"
+    },
+    {
+      "question_number": 40,
+      "section": "Part B - Chemical Sciences",
+      "question": "The major product formed when 3,4-dichloro-1,2,3,4-tetramethylcyclobutene is treated with SbF5 (2 equiv) in SO2 at −78 °C is a species that is",
+      "options": [
+        {
+          "option": 1,
+          "text": "aromatic"
+        },
+        {
+          "option": 2,
+          "text": "nonaromatic"
+        },
+        {
+          "option": 3,
+          "text": "antiaromatic"
+        },
+        {
+          "option": 4,
+          "text": "homoaromatic"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "aromatic",
+      "explanation": "SbF5 abstracts both chlorides to give the tetramethylcyclobutadiene dication. It has only 2 π electrons in a planar cyclic conjugated ring (4n+2, n = 0), so it is aromatic (Olah's cyclobutadiene dication)."
+    },
+    {
+      "question_number": 41,
+      "section": "Part B - Chemical Sciences",
+      "question": "In 1H NMR, the multiplicity pattern expected for the highlighted protons in the following compounds is: I = the α-CH(Ph) of α-phenyl-γ-butyrolactone; II = the internal vinyl CH of the vinyl-substituted acetonide; III = highlighted protons of the propargylic acetate.",
+      "options": [
+        {
+          "option": 1,
+          "text": "I = dd, II = ddd, III = td"
+        },
+        {
+          "option": 2,
+          "text": "I = dd, II = dt, III = dt"
+        },
+        {
+          "option": 3,
+          "text": "I = t, II = ddd, III = dt"
+        },
+        {
+          "option": 4,
+          "text": "I = t, II = dt, III = td"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "I = dd, II = ddd, III = td",
+      "explanation": "I: the α-H couples to the two diastereotopic ring CH2 protons with different J values → dd. II: the internal vinyl H couples to the allylic ring CH and to the cis and trans terminal vinyl H's with three different J values → ddd. III: coupling to two equivalent protons (t) plus one further unique proton (d) → td.",
+      "confidence": "lower",
+      "note": "Multiplicity of compound III not fully verified"
+    },
+    {
+      "question_number": 42,
+      "section": "Part B - Chemical Sciences",
+      "question": "Among the following, the correct representation for the LUMO of benzene is (A, B, C, D show p-orbital phase patterns)",
+      "options": [
+        {
+          "option": 1,
+          "text": "A and D"
+        },
+        {
+          "option": 2,
+          "text": "A and C"
+        },
+        {
+          "option": 3,
+          "text": "B and C"
+        },
+        {
+          "option": 4,
+          "text": "B and D"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "B and C",
+      "explanation": "Benzene LUMO is the degenerate pair ψ4/ψ5, each with two nodal planes (four sign changes around the ring). C is ψ4 (+ − − + − −, large coefficients on the two side atoms) and B is ψ5 (zero coefficient at two opposite atoms, alternating signs on the other four). A and D have only two sign changes, i.e. they are the HOMO pair ψ2/ψ3."
+    },
+    {
+      "question_number": 43,
+      "section": "Part B - Chemical Sciences",
+      "question": "The major products A and B formed in the reactions: (A) norbornan-2-one + MeMgBr then H3O+; (B) 2-methylenenorbornane + 9-BBN then H2O2/NaOH are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A = B = 2-methylnorbornan-2-ol (CH3 exo, OH endo)"
+        },
+        {
+          "option": 2,
+          "text": "A = B = 2-methylnorbornan-2-ol (CH3 endo, OH exo)"
+        },
+        {
+          "option": 3,
+          "text": "A = CH3-endo/OH-exo tertiary alcohol; B = 2-(hydroxymethyl)norbornane with CH2OH exo, H endo"
+        },
+        {
+          "option": 4,
+          "text": "A = CH3-exo/OH-endo tertiary alcohol; B = 2-(hydroxymethyl)norbornane with CH2OH endo, H exo"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "A = CH3-exo/OH-endo tertiary alcohol; B = 2-(hydroxymethyl)norbornane with CH2OH endo, H exo",
+      "explanation": "Both reagents approach from the less hindered exo face (the endo face is shielded by the C5–C6 ethano bridge). MeMgBr adds to the C=O from the exo face: CH3 exo, OH endo. 9-BBN adds B–H across the exocyclic C=C from the exo face, putting H exo and CH2–B (hence CH2OH after oxidation) endo. A is a tertiary alcohol and B a primary alcohol, so they are different compounds (options 1 and 2 are wrong)."
+    },
+    {
+      "question_number": 44,
+      "section": "Part B - Chemical Sciences",
+      "question": "According to the Karplus equation, the vicinal proton-proton coupling constant is minimum when the value of dihedral angle is",
+      "options": [
+        {
+          "option": 1,
+          "text": "0°"
+        },
+        {
+          "option": 2,
+          "text": "60° and 120°"
+        },
+        {
+          "option": 3,
+          "text": "90°"
+        },
+        {
+          "option": 4,
+          "text": "180°"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "90°",
+      "explanation": "3J(HH) = A cos²φ + B cosφ + C has maxima at 180° (largest) and 0°, and the minimum near 90°, where J is close to zero."
+    },
+    {
+      "question_number": 45,
+      "section": "Part B - Chemical Sciences",
+      "question": "The reagent that would effect the transformation of an N-Boc, OTBS-containing substrate to the free amine (Boc removed, OTBS retained) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "H2, Pd-C, EtOAc"
+        },
+        {
+          "option": 2,
+          "text": "TBAF, THF"
+        },
+        {
+          "option": 3,
+          "text": "AlCl3, CH2Cl2"
+        },
+        {
+          "option": 4,
+          "text": "K2CO3, MeOH"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "AlCl3, CH2Cl2",
+      "explanation": "A Lewis acid such as AlCl3 cleaves the Boc carbamate selectively while leaving the TBS ether intact. TBAF would remove TBS; H2/Pd-C and K2CO3/MeOH do not cleave Boc."
+    },
+    {
+      "question_number": 46,
+      "section": "Part B - Chemical Sciences",
+      "question": "The correct IUPAC name for the following compound (a 3-carene skeleton) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "(1S,6R)-3,7,7-trimethylbicyclo[4.1.0]hept-3-ene"
+        },
+        {
+          "option": 2,
+          "text": "(1R,6S)-3,7,7-trimethylbicyclo[4.1.0]hept-3-ene"
+        },
+        {
+          "option": 3,
+          "text": "(1R,6S)-4,7,7-trimethylbicyclo[4.1.0]hept-3-ene"
+        },
+        {
+          "option": 4,
+          "text": "(1S,6R)-4,7,7-trimethylbicyclo[4.1.0]hept-3-ene"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "(1S,6R)-3,7,7-trimethylbicyclo[4.1.0]hept-3-ene",
+      "explanation": "The skeleton is bicyclo[4.1.0]heptane with gem-dimethyl at C7 and a methyl on the alkene carbon, numbered to give lowest locants (3,7,7-trimethyl, 3-ene), i.e. 3-carene. The cis-fused cyclopropane stereocentres are assigned (1S,6R) from the drawing (lower confidence on the CIP assignment).",
+      "confidence": "lower",
+      "note": "CIP descriptor assigned from drawing"
+    },
+    {
+      "question_number": 47,
+      "section": "Part B - Chemical Sciences",
+      "question": "The isopentenyl pyrophosphate formed through the mevalonate pathway using acetyl CoA containing a 14C-labelled (*) carbonyl carbon is",
+      "options": [
+        {
+          "option": 1,
+          "text": "IPP labelled at the sp2 quaternary carbon and at C1 (CH2OPP)"
+        },
+        {
+          "option": 2,
+          "text": "IPP labelled at the sp2 quaternary carbon and at C2"
+        },
+        {
+          "option": 3,
+          "text": "IPP labelled at the methyl group and C1"
+        },
+        {
+          "option": 4,
+          "text": "IPP labelled at the methyl group and C2"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "IPP labelled at the sp2 quaternary carbon and at C1 (CH2OPP)",
+      "explanation": "Carbonyl carbons of three acetyl units: one (in C1 of mevalonate) is lost as CO2 on decarboxylation; the second becomes C3 of mevalonate (the quaternary sp2 carbon of IPP); the third becomes C5 of mevalonate (the CH2–OPP carbon, C1 of IPP). Methyl-derived carbons are unlabelled.",
+      "confidence": "lower",
+      "note": "Read from drawing"
+    },
+    {
+      "question_number": 48,
+      "section": "Part B - Chemical Sciences",
+      "question": "The wavefunction ψ(x) = A x exp(−x²/a²). The dimension of A is [L is length]",
+      "options": [
+        {
+          "option": 1,
+          "text": "L^(-1/2)"
+        },
+        {
+          "option": 2,
+          "text": "L^(-3)"
+        },
+        {
+          "option": 3,
+          "text": "L^(-3/2)"
+        },
+        {
+          "option": 4,
+          "text": "L^0 (dimensionless)"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "L^(-3/2)",
+      "explanation": "Normalisation: ∫|ψ|²dx = A²∫x²e^(−2x²/a²)dx ∝ A² L³ = 1 (dimensionless), so A ~ L^(−3/2)."
+    },
+    {
+      "question_number": 49,
+      "section": "Part B - Chemical Sciences",
+      "question": "For an eigenstate ψ of a time-independent Hamiltonian",
+      "options": [
+        {
+          "option": 1,
+          "text": "Both ψ and ψ*ψ are time-independent"
+        },
+        {
+          "option": 2,
+          "text": "ψ is time-dependent, but ψ*ψ is time-independent"
+        },
+        {
+          "option": 3,
+          "text": "ψ is time-independent, but ψ*ψ is time-dependent"
+        },
+        {
+          "option": 4,
+          "text": "Both ψ and ψ*ψ are time-dependent"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "ψ is time-dependent, but ψ*ψ is time-independent",
+      "explanation": "Ψ(x,t) = ψ(x)e^(−iEt/ħ) carries a time-dependent phase, but the probability density Ψ*Ψ = |ψ|² is time-independent (stationary state)."
+    },
+    {
+      "question_number": 50,
+      "section": "Part B - Chemical Sciences",
+      "question": "Which linear combination of determinants (spatial 1s, 2s; spin α, β; labels 1 and 2 for the electrons) denotes the un-normalised wavefunction of a triplet excited state (1s¹2s¹) of He? (Options are written as 2×2 Slater determinants; the first two are |1sα(1) 2sβ(1); 1sα(2) 2sβ(2)| ± |2sα(1) 1sβ(1); 2sα(2) 1sβ(2)|)",
+      "options": [
+        {
+          "option": 1,
+          "text": "Determinant(1sα 2sβ) + determinant(2sα 1sβ)"
+        },
+        {
+          "option": 2,
+          "text": "Determinant(1sα 2sβ) − determinant(2sα 1sβ)"
+        },
+        {
+          "option": 3,
+          "text": "Determinant(1sα 1sα…) + determinant(2sα 2sα…) (as printed)"
+        },
+        {
+          "option": 4,
+          "text": "Determinant(1sβ 2sα) − determinant(1sα 2sβ) (as printed)"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "Determinant(1sα 2sβ) − determinant(2sα 1sβ)",
+      "explanation": "Expanding the determinants, the difference of the two gives [1s(1)2s(2) − 2s(1)1s(2)](α(1)β(2) + β(1)α(2)): antisymmetric spatial part times symmetric spin part = the Ms = 0 triplet. The sum gives a symmetric spatial part × antisymmetric spin = singlet."
+    },
+    {
+      "question_number": 51,
+      "section": "Part B - Chemical Sciences",
+      "question": "For a diatomic AB with internuclear axis along z, the plot of the overlap integral S for the px orbital of A and dzx orbital of B against R is",
+      "options": [
+        {
+          "option": 1,
+          "text": "Curve starting at non-zero S, decreasing"
+        },
+        {
+          "option": 2,
+          "text": "Curve starting at non-zero S, rising to a peak, then falling"
+        },
+        {
+          "option": 3,
+          "text": "Curve starting at zero, rising to a maximum, then decaying"
+        },
+        {
+          "option": 4,
+          "text": "Monotonically decreasing curve from a non-zero value"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "Curve starting at zero, rising to a maximum, then decaying",
+      "explanation": "px–dzx overlap along z is π-type. At R = 0 the orbitals are orthogonal (S = 0); S rises to a maximum at intermediate R and then decays to zero at large R."
+    },
+    {
+      "question_number": 52,
+      "section": "Part B - Chemical Sciences",
+      "question": "For the Morse potential V(x) = De[1 − e^(−α(x−xe))]², the force constant of the bond is",
+      "options": [
+        {
+          "option": 1,
+          "text": "Deα²"
+        },
+        {
+          "option": 2,
+          "text": "2Deα²"
+        },
+        {
+          "option": 3,
+          "text": "½Deα²"
+        },
+        {
+          "option": 4,
+          "text": "2Deα"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "2Deα²",
+      "explanation": "k = d²V/dx² at x = xe. Expanding: V ≈ De α²(x−xe)², so k = 2Deα²."
+    },
+    {
+      "question_number": 53,
+      "section": "Part B - Chemical Sciences",
+      "question": "The standard Gibbs energy of a substance refers to the Gibbs free energy of its pure form at",
+      "options": [
+        {
+          "option": 1,
+          "text": "temperature = 25 °C only and pressure = 1 atm"
+        },
+        {
+          "option": 2,
+          "text": "temperature = 25 °C only and pressure = 1 bar"
+        },
+        {
+          "option": 3,
+          "text": "any temperature and pressure = 1 bar"
+        },
+        {
+          "option": 4,
+          "text": "any temperature and pressure = 1 atm"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "any temperature and pressure = 1 bar",
+      "explanation": "By IUPAC convention the standard state is defined at 1 bar pressure; temperature is not fixed (it must be specified, commonly 298.15 K)."
+    },
+    {
+      "question_number": 54,
+      "section": "Part B - Chemical Sciences",
+      "question": "The correct option for a real solution formed by mixing liquid A with liquid B is (graphs of partial pressure of B vs mole fraction, with Henry's law line of slope K_B and Raoult's line to p(pure))",
+      "options": [
+        {
+          "option": 1,
+          "text": "Graph 1"
+        },
+        {
+          "option": 2,
+          "text": "Graph 2"
+        },
+        {
+          "option": 3,
+          "text": "Graph 3"
+        },
+        {
+          "option": 4,
+          "text": "Graph 4"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "Graph 1",
+      "explanation": "For positive deviation (K_B > p*), the real curve follows Henry's law (slope K_B) as x_B→0 and Raoult's law (slope p*) as x_B→1, lying between the two lines: concave curve rising steeply then flattening to meet p(pure) at x_B = 1."
+    },
+    {
+      "question_number": 55,
+      "section": "Part B - Chemical Sciences",
+      "question": "Two conformations A and B of a molecule have energies 5kBT and 9kBT at temperature T. The fraction of molecules in conformation B is",
+      "options": [
+        {
+          "option": 1,
+          "text": "e^(−9)/(1+e^(−9))"
+        },
+        {
+          "option": 2,
+          "text": "e^(−5)/(1+e^(−5))"
+        },
+        {
+          "option": 3,
+          "text": "1/(1+e^(−4))"
+        },
+        {
+          "option": 4,
+          "text": "1/(1+e^(4))"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "1/(1+e^(4))",
+      "explanation": "f_B = e^(−9)/(e^(−5)+e^(−9)) = 1/(e^(4)+1)."
+    },
+    {
+      "question_number": 56,
+      "section": "Part B - Chemical Sciences",
+      "question": "Among the equivalent circuits A (capacitor in parallel with R → ∞) and B (capacitor in parallel with R → 0) for an electrode/electrolyte interface, the correct option is",
+      "options": [
+        {
+          "option": 1,
+          "text": "Both A and B are ideally polarizable"
+        },
+        {
+          "option": 2,
+          "text": "A is ideally non-polarizable, B is ideally polarizable"
+        },
+        {
+          "option": 3,
+          "text": "A is ideally polarizable, B is ideally non-polarizable"
+        },
+        {
+          "option": 4,
+          "text": "Both A and B are ideally non-polarizable"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "A is ideally polarizable, B is ideally non-polarizable",
+      "explanation": "R → ∞ means no charge-transfer current across the interface, only capacitive charging: ideally polarizable. R → 0 shorts the capacitor, so potential is fixed: ideally non-polarizable."
+    },
+    {
+      "question_number": 57,
+      "section": "Part B - Chemical Sciences",
+      "question": "The activation energy and enthalpy change for H2 + I2 → 2HI are 167 kJ/mol and −8 kJ/mol. Assuming equal pre-exponential factors for production and decomposition of HI, the correct option is",
+      "options": [
+        {
+          "option": 1,
+          "text": "kp and kd have the same temperature dependence."
+        },
+        {
+          "option": 2,
+          "text": "kd changes more rapidly with temperature than kp"
+        },
+        {
+          "option": 3,
+          "text": "kp changes more rapidly with temperature than kd"
+        },
+        {
+          "option": 4,
+          "text": "The activation energies of production and decomposition are the same."
+        }
+      ],
+      "correct_option": 2,
+      "answer": "kd changes more rapidly with temperature than kp",
+      "explanation": "Ea(reverse) = Ea(forward) − ΔH = 167 + 8 = 175 kJ/mol > 167. A larger activation energy means stronger temperature dependence, so kd changes faster."
+    },
+    {
+      "question_number": 58,
+      "section": "Part B - Chemical Sciences",
+      "question": "For K + Br2 → KBr + Br, k = A exp(−Ea/RT). Choose the correct option regarding Ea and pre-exponential factor (AE experimental, AT from collision theory)",
+      "options": [
+        {
+          "option": 1,
+          "text": "Ea > 0; AT > AE"
+        },
+        {
+          "option": 2,
+          "text": "Ea < 0; AT < AE"
+        },
+        {
+          "option": 3,
+          "text": "Ea = 0; AT < AE"
+        },
+        {
+          "option": 4,
+          "text": "Ea ≥ 0; AT > AE"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "Ea = 0; AT < AE",
+      "explanation": "The harpoon (electron-jump) mechanism gives a near-zero activation barrier and a reaction cross-section larger than the hard-sphere value, so the experimental A exceeds the collision-theory estimate."
+    },
+    {
+      "question_number": 59,
+      "section": "Part B - Chemical Sciences",
+      "question": "In a colloidal solution, the zeta potential is the electric potential at the",
+      "options": [
+        {
+          "option": 1,
+          "text": "radius of the colloid particle"
+        },
+        {
+          "option": 2,
+          "text": "radius of Stern layer"
+        },
+        {
+          "option": 3,
+          "text": "radius of shear surface"
+        },
+        {
+          "option": 4,
+          "text": "outer radius of diffuse ion layer"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "radius of shear surface",
+      "explanation": "Zeta potential is the potential at the slipping (shear) plane between the particle with its attached layer and the bulk fluid."
+    },
+    {
+      "question_number": 60,
+      "section": "Part B - Chemical Sciences",
+      "question": "The density, molar mass and unit cell edge of crystalline solid X are 2.7 g/cm³, 27 g/mol and 400 pm. The crystal lattice of X is",
+      "options": [
+        {
+          "option": 1,
+          "text": "FCC"
+        },
+        {
+          "option": 2,
+          "text": "BCC"
+        },
+        {
+          "option": 3,
+          "text": "Simple cubic"
+        },
+        {
+          "option": 4,
+          "text": "Tetragonal"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "FCC",
+      "explanation": "Z = ρNAa³/M = 2.7 × 6.022×10²³ × (4×10⁻⁸)³ / 27 ≈ 3.85 ≈ 4 atoms per cell → FCC."
+    },
+    {
+      "question_number": 61,
+      "section": "Part C - Chemical Sciences",
+      "question": "The option showing the correct Berry pseudo-rotation is (four drawings of a trigonal-bipyramidal AL5 with ligands 1–5; initial axial = 2 and 3, equatorial = 1, 4, 5)",
+      "options": [
+        {
+          "option": 1,
+          "text": "Option 1 drawing"
+        },
+        {
+          "option": 2,
+          "text": "Option 2 drawing"
+        },
+        {
+          "option": 3,
+          "text": "Option 3 drawing"
+        },
+        {
+          "option": 4,
+          "text": "Option 4 drawing"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "Option 2 drawing",
+      "explanation": "In a Berry pseudorotation one equatorial ligand (the pivot) stays fixed while the two axial and the other two equatorial ligands bend; the two original axial ligands end up equatorial and the two moving equatorial ligands end up axial. In option 2, ligand 1 is the unmoved equatorial pivot and the final structure has 5 and 4 axial with 1, 2, 3 equatorial. In the other options the pivot is not an equatorial ligand or the end result is inconsistent."
+    },
+    {
+      "question_number": 62,
+      "section": "Part C - Chemical Sciences",
+      "question": "The plot of log k vs log Keq for acid hydrolysis of [Co(NH3)5X]2+ at 25 °C (X = F⁻, Cl⁻, NO3⁻, H2PO4⁻) shows points P < Q < R < S. The correct option is",
+      "options": [
+        {
+          "option": 1,
+          "text": "P = F⁻, Q = H2PO4⁻, R = Cl⁻, S = NO3⁻"
+        },
+        {
+          "option": 2,
+          "text": "P = Cl⁻, Q = H2PO4⁻, R = F⁻, S = NO3⁻"
+        },
+        {
+          "option": 3,
+          "text": "P = H2PO4⁻, Q = Cl⁻, R = F⁻, S = NO3⁻"
+        },
+        {
+          "option": 4,
+          "text": "P = NO3⁻, Q = Cl⁻, R = H2PO4⁻, S = F⁻"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "P = F⁻, Q = H2PO4⁻, R = Cl⁻, S = NO3⁻",
+      "explanation": "The linear free-energy relationship shows dissociative (D/Id) aquation: the better the leaving group, the larger k. Experimental rates follow F⁻ << H2PO4⁻ < Cl⁻ < NO3⁻."
+    },
+    {
+      "question_number": 63,
+      "section": "Part C - Chemical Sciences",
+      "question": "Reaction: 2 Cr(CO)6 + X → [(OC)5Cr–H–Cr(CO)5]⁻ (μ-hydrido dimer) + 2 CO under heat. X is",
+      "options": [
+        {
+          "option": 1,
+          "text": "H⁺"
+        },
+        {
+          "option": 2,
+          "text": "H⁻"
+        },
+        {
+          "option": 3,
+          "text": "HO⁻"
+        },
+        {
+          "option": 4,
+          "text": "H2O"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "H⁻",
+      "explanation": "The product is an anionic μ-hydrido complex with a bridging H and no extra proton, formed by hydride transfer: 2 Cr(CO)6 + H⁻ → [Cr2(CO)10(μ-H)]⁻ + 2 CO."
+    },
+    {
+      "question_number": 64,
+      "section": "Part C - Chemical Sciences",
+      "question": "Statements regarding olefin polymerization involving metallocene and alkyl aluminum species: A. Trace amounts of water significantly increase the rate of ethylene polymerization by the Cp2TiEtCl/AlEt2Cl system. B. MAO is an activator for Cp2ZrMe2. C. B(C6F5)3 is an activator for Cp2ZrMe2. D. The termination step is β-hydride elimination. Correct statements are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A, B, C and D"
+        },
+        {
+          "option": 2,
+          "text": "A, B and C only"
+        },
+        {
+          "option": 3,
+          "text": "A, B and D only"
+        },
+        {
+          "option": 4,
+          "text": "B, C and D only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A, B, C and D",
+      "explanation": "All four are true: a trace of water increases the activity of the Cp2TiEtCl/AlEt2Cl catalyst (Breslow); MAO and B(C6F5)3 abstract a methyl/halide to give the cationic [Cp2ZrMe]⁺ active species; chain termination is mainly by β-hydride elimination."
+    },
+    {
+      "question_number": 65,
+      "section": "Part C - Chemical Sciences",
+      "question": "List I (metal-alkyls that do not undergo β-hydride elimination): A platinacyclobutane (L2Pt ring); B alkylcobaloxime (Et–Co with dimethylglyoxime); C bicyclic (adamantyl-type) metal alkyl; D neopentyl–M. List II: P planar transition state not accessible; Q no vacant coordination site on the metal; R leads to a bridgehead olefin; S lacks β-hydrogen. Correct match:",
+      "options": [
+        {
+          "option": 1,
+          "text": "A-P, B-Q, C-R, D-S"
+        },
+        {
+          "option": 2,
+          "text": "A-Q, B-R, C-S, D-P"
+        },
+        {
+          "option": 3,
+          "text": "A-R, B-S, C-P, D-Q"
+        },
+        {
+          "option": 4,
+          "text": "A-S, B-P, C-R, D-Q"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A-P, B-Q, C-R, D-S",
+      "explanation": "β-H elimination needs a vacant cis site, a β-H and a coplanar M–C–C–H arrangement. Metallacyclobutane cannot reach a planar TS (A-P); the 18-electron Co(III) cobaloxime has no vacant site (B-Q); the bicyclic alkyl would give an anti-Bredt bridgehead olefin (C-R); neopentyl has no β-H (D-S)."
+    },
+    {
+      "question_number": 66,
+      "section": "Part C - Chemical Sciences",
+      "question": "The correct number of stereoisomers and the number of enantiomeric pairs of [Co(trien)Br2]⁺ (trien = triethylenetetramine), respectively, are",
+      "options": [
+        {
+          "option": 1,
+          "text": "5 and 2"
+        },
+        {
+          "option": 2,
+          "text": "4 and 2"
+        },
+        {
+          "option": 3,
+          "text": "5 and 4"
+        },
+        {
+          "option": 4,
+          "text": "6 and 4"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "5 and 2",
+      "explanation": "trans isomer (1, achiral) + cis-α (pair of enantiomers) + cis-β (pair of enantiomers) = 5 stereoisomers and 2 enantiomeric pairs."
+    },
+    {
+      "question_number": 67,
+      "section": "Part C - Chemical Sciences",
+      "question": "For [Ni(RNH2)6]²⁺ (Δo = 12,600 cm⁻¹; λ for Ni²⁺ = −315 cm⁻¹), μeff (BM) is closest to",
+      "options": [
+        {
+          "option": 1,
+          "text": "3.11"
+        },
+        {
+          "option": 2,
+          "text": "2.97"
+        },
+        {
+          "option": 3,
+          "text": "2.83"
+        },
+        {
+          "option": 4,
+          "text": "2.55"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "3.11",
+      "explanation": "Octahedral d⁸ has an ³A2g ground term: μeff = μs(1 − 4λ/Δo) = 2.83 × (1 + 4×315/12600) = 2.83 × 1.10 ≈ 3.11 BM."
+    },
+    {
+      "question_number": 68,
+      "section": "Part C - Chemical Sciences",
+      "question": "Self-exchange rates: Ce⁴⁺/³⁺ = 4.0 M⁻¹s⁻¹ (E° 1.70 V); [Fe(phen)3]³⁺/²⁺ = 3×10⁷ M⁻¹s⁻¹ (E° 1.00 V). For Ce⁴⁺ + [Fe(phen)3]²⁺ → Ce³⁺ + [Fe(phen)3]³⁺ the approximate rate constant at 25 °C is",
+      "options": [
+        {
+          "option": 1,
+          "text": "1.1×10¹⁰"
+        },
+        {
+          "option": 2,
+          "text": "1.1×10⁵"
+        },
+        {
+          "option": 3,
+          "text": "1.2×10²⁰"
+        },
+        {
+          "option": 4,
+          "text": "3.5×10²⁶"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "1.1×10¹⁰",
+      "explanation": "Marcus cross relation: k12 = (k11 k22 K12 f)^½. ΔE = 0.70 V, K12 = exp(FΔE/RT) = exp(27.3) ≈ 7×10¹¹. k12 ≈ (4 × 3×10⁷ × 7×10¹¹)^½ ≈ 9×10⁹ – 1×10¹⁰ M⁻¹s⁻¹."
+    },
+    {
+      "question_number": 69,
+      "section": "Part C - Chemical Sciences",
+      "question": "The Mössbauer spectra of [Fe(L)2]I2 (L = 3,5-dimethyl-tris-pyrazolylborate) at 295 K, 166 K and 4.2 K show temperature-dependent spin transition. Correct statements: A. At 295 K Fe(II) is high-spin. B. At 4.2 K Fe(II) is low-spin. C. At 295 K Fe(II) is low-spin. D. At 4.2 K Fe(II) is high-spin. E. At 166 K it is a mixture of low-spin and high-spin Fe(II).",
+      "options": [
+        {
+          "option": 1,
+          "text": "A, B and C only"
+        },
+        {
+          "option": 2,
+          "text": "B, C and E only"
+        },
+        {
+          "option": 3,
+          "text": "C, D and E only"
+        },
+        {
+          "option": 4,
+          "text": "A, B and E only"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "A, B and E only",
+      "explanation": "High-spin Fe(II) gives a large quadrupole splitting (wide doublet; 295 K); low-spin Fe(II) gives a narrow doublet (4.2 K); at 166 K both doublets coexist, so it is a mixture. So A, B and E are correct."
+    },
+    {
+      "question_number": 70,
+      "section": "Part C - Chemical Sciences",
+      "question": "The electronic configurations showing tetragonal compression and elongation in their octahedral complexes, respectively, are",
+      "options": [
+        {
+          "option": 1,
+          "text": "d¹ and low-spin d⁴"
+        },
+        {
+          "option": 2,
+          "text": "d¹ and d⁹"
+        },
+        {
+          "option": 3,
+          "text": "d⁹ and d³"
+        },
+        {
+          "option": 4,
+          "text": "low-spin d⁴ and high-spin d⁵"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "d¹ and low-spin d⁴",
+      "explanation": "t2g¹ (dxy lowered, one electron in dxy) is stabilised by compression; low-spin d⁴ (t2g⁴: dxz,dyz filled, dxy empty) is stabilised by elongation. d³ and high-spin d⁵ have no Jahn–Teller distortion."
+    },
+    {
+      "question_number": 71,
+      "section": "Part C - Chemical Sciences",
+      "question": "Match enzymes (Column P) with biological functions (Column Q): (a) Cytochrome c oxidase; (b) Tyrosinase; (c) Purple acid phosphatase; (d) Galactose oxidase; (e) Ribonucleotide reductase; (i) DNA biosynthesis; (ii) Hydrolysis; (iii) Oxidation of phenols; (iv) Oxidation of alcohols; (v) Reduction of O2 to water",
+      "options": [
+        {
+          "option": 1,
+          "text": "a-iii, b-i, c-iv, d-ii, e-v"
+        },
+        {
+          "option": 2,
+          "text": "a-i, b-ii, c-iii, d-iv, e-v"
+        },
+        {
+          "option": 3,
+          "text": "a-v, b-iii, c-ii, d-iv, e-i"
+        },
+        {
+          "option": 4,
+          "text": "a-ii, b-iv, c-v, d-i, e-iii"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "a-v, b-iii, c-ii, d-iv, e-i",
+      "explanation": "Cytochrome c oxidase reduces O2 to H2O; tyrosinase oxidises phenols; purple acid phosphatase hydrolyses phosphate esters; galactose oxidase oxidises primary alcohols; ribonucleotide reductase makes deoxyribonucleotides for DNA."
+    },
+    {
+      "question_number": 72,
+      "section": "Part C - Chemical Sciences",
+      "question": "Statements regarding corrin ring (P) and porphyrin ring (Q): A. P is fully conjugated, rigid and bigger than Q. B. P is fully conjugated, more flexible and same size as Q. C. P is partially reduced, more flexible and smaller than Q. D. The flexibility of P supports multiple oxidation states of cobalt. The correct statements are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A and B only"
+        },
+        {
+          "option": 2,
+          "text": "C and D only"
+        },
+        {
+          "option": 3,
+          "text": "A and D only"
+        },
+        {
+          "option": 4,
+          "text": "B and D only"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "C and D only",
+      "explanation": "Corrin is a partially reduced, less conjugated macrocycle with a direct pyrrole–pyrrole link, so its ring is smaller (15- vs 16-membered core) and more flexible than porphyrin; this flexibility accommodates Co(I), Co(II) and Co(III)."
+    },
+    {
+      "question_number": 73,
+      "section": "Part C - Chemical Sciences",
+      "question": "The total number of lines expected in the EPR spectrum of a high-spin Mn(II) complex [IMn = 5/2; IN = 1] containing four equivalent N donors (and two aqua ligands) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "6"
+        },
+        {
+          "option": 2,
+          "text": "54"
+        },
+        {
+          "option": 3,
+          "text": "270"
+        },
+        {
+          "option": 4,
+          "text": "30"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "54",
+      "explanation": "Mn (I = 5/2) gives 6 lines; four equivalent N (I = 1) give 2nI+1 = 9 lines. Total = 6 × 9 = 54."
+    },
+    {
+      "question_number": 74,
+      "section": "Part C - Chemical Sciences",
+      "question": "Correct statements regarding the inner-transition elements: A. absorptions involve 4f→4f and 4f→5d transitions. B. The experimental magnetic moment of Eu³⁺ is greater than the calculated spin-only moment. C. 4f→4f transitions are sharp while 4f→5d are broad. D. Peak positions for 4f→4f transitions are marginally affected by the ligand environment.",
+      "options": [
+        {
+          "option": 1,
+          "text": "A, B and C only"
+        },
+        {
+          "option": 2,
+          "text": "B, C and D only"
+        },
+        {
+          "option": 3,
+          "text": "A, C and D only"
+        },
+        {
+          "option": 4,
+          "text": "A, B, C and D"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "A, B, C and D",
+      "explanation": "All are true: Ln³⁺ spectra show f–f (Laporte-forbidden, sharp, shielded 4f so ligand-insensitive) and f–d (broad, ligand-sensitive) bands; Eu³⁺ (⁷F0 ground state) has a non-zero moment from thermally populated excited J levels, far above the spin-only value."
+    },
+    {
+      "question_number": 75,
+      "section": "Part C - Chemical Sciences",
+      "question": "Mass spectra of Pd(PPh3)4 alone and a mixture of Pd(PPh3)4 and sulfonated triphenylphosphine [L]⁻ are recorded on two machines. Statements: A. Machine I provides softer ionization conditions than Machine II. B. In Machine I, the stable species contain three phosphine ligands. C. Mass data reveal ligand exchange. D. The increased prevalence of monophosphine ion [Pd(L)]⁻ in Machine II is attributed to ion fragmentation. Correct statements:",
+      "options": [
+        {
+          "option": 1,
+          "text": "A, B, C and D"
+        },
+        {
+          "option": 2,
+          "text": "A, B and C only"
+        },
+        {
+          "option": 3,
+          "text": "B, C and D only"
+        },
+        {
+          "option": 4,
+          "text": "A, C and D only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A, B, C and D",
+      "explanation": "Machine I retains higher-phosphine species (n = 3 most intense for [Pd(PPh3)n]⁺), Machine II shows mostly n = 1 → softer ionisation in I (A, D). The Pd(L)(PPh3)n⁻ ions prove ligand exchange (C). All four are consistent with the data."
+    },
+    {
+      "question_number": 76,
+      "section": "Part C - Chemical Sciences",
+      "question": "The number of microstates, the ground term, the energy separation between the ground term and the next excited term of identical multiplicity, and the j value for the lowest spin-orbit state for the ground state of a d³ configuration, respectively, are",
+      "options": [
+        {
+          "option": 1,
+          "text": "120, ⁴F, 15B, 3/2"
+        },
+        {
+          "option": 2,
+          "text": "120, ⁴F, 15B, 9/2"
+        },
+        {
+          "option": 3,
+          "text": "156, ⁴F, 15B+C, 3/2"
+        },
+        {
+          "option": 4,
+          "text": "156, ⁴F, 15B, 9/2"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "120, ⁴F, 15B, 3/2",
+      "explanation": "d³: C(10,3) = 120 microstates; ground term ⁴F; next quartet term ⁴P lies 15B higher; shell less than half-filled so the lowest level is J = |L − S| = 3 − 3/2 = 3/2."
+    },
+    {
+      "question_number": 77,
+      "section": "Part C - Chemical Sciences",
+      "question": "The free ion ground term, the calculated spin plus orbital magnetic moment value and the observed magnetic moment value (300 K), for a gaseous 3d⁵ ion, respectively, are",
+      "options": [
+        {
+          "option": 1,
+          "text": "⁶S5/2, 5.92 BM, 5.92 BM, 5.8–6.0 BM"
+        },
+        {
+          "option": 2,
+          "text": "⁶S5/2, 5.92 BM, 6.70 BM, 5.8–6.0 BM"
+        },
+        {
+          "option": 3,
+          "text": "⁶S5/2, 5.92 BM, 5.92 BM, 4.8–5.0 BM"
+        },
+        {
+          "option": 4,
+          "text": "⁶S5/2, 5.59 BM, 6.70 BM, 5.8–6.0 BM"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "⁶S5/2, 5.92 BM, 5.92 BM, 5.8–6.0 BM",
+      "explanation": "d⁵ high-spin has ground term ⁶S (L = 0, S = 5/2) so orbital contribution vanishes: μS+L = μS = √35 = 5.92 BM, and the observed value is also ~5.8–6.0 BM."
+    },
+    {
+      "question_number": 78,
+      "section": "Part C - Chemical Sciences",
+      "question": "The EPR spectrum of [InH3•]⁻ [In: I = 9/2; H: I = 1/2] is comprised of",
+      "options": [
+        {
+          "option": 1,
+          "text": "10 lines of equal intensity where each line further splits into 4 lines with intensity 1:3:3:1."
+        },
+        {
+          "option": 2,
+          "text": "4 lines with intensity 1:3:3:1 where each line further splits into 10 lines with equal intensity."
+        },
+        {
+          "option": 3,
+          "text": "10 lines of unequal intensity where each line further splits into 4 lines with intensity 1:3:3:1."
+        },
+        {
+          "option": 4,
+          "text": "4 lines with intensity 1:1:1:1 where each line further splits into 10 lines with unequal intensity."
+        }
+      ],
+      "correct_option": 1,
+      "answer": "10 lines of equal intensity where each line further splits into 4 lines with intensity 1:3:3:1.",
+      "explanation": "In (I = 9/2) gives 2I+1 = 10 equally intense lines; three equivalent H (I = 1/2) split each into n+1 = 4 lines with binomial intensity 1:3:3:1."
+    },
+    {
+      "question_number": 79,
+      "section": "Part C - Chemical Sciences",
+      "question": "The correct statements about agostic interactions: A. It involves a three-center-two-electron interaction with a C–H bond of the ligand. B. The C–H bond of the ligand involved is lengthened. C. Its presence is identified by an upfield chemical shift of the C–H bond of the ligand. D. It lowers the pKa of the C–H bond of the ligand. are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A, B, C and D"
+        },
+        {
+          "option": 2,
+          "text": "A, B and C only"
+        },
+        {
+          "option": 3,
+          "text": "B, C and D only"
+        },
+        {
+          "option": 4,
+          "text": "A, C and D only"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A, B, C and D",
+      "explanation": "An agostic C–H···M interaction is a 3c–2e bond: the C–H bond is lengthened/weakened, its 1H NMR signal shifts upfield (negative δ region) with reduced 1J(CH), and the C–H becomes more acidic (lower pKa)."
+    },
+    {
+      "question_number": 80,
+      "section": "Part C - Chemical Sciences",
+      "question": "If the crystal field splitting energy of d-orbitals follows the order dz² < dxy = dx²−y² < dxz = dyz, the ligand field is",
+      "options": [
+        {
+          "option": 1,
+          "text": "square planar"
+        },
+        {
+          "option": 2,
+          "text": "trigonal bipyramidal"
+        },
+        {
+          "option": 3,
+          "text": "square antiprismatic"
+        },
+        {
+          "option": 4,
+          "text": "pentagonal bipyramidal"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "square antiprismatic",
+      "explanation": "In D4d square antiprismatic ligation the d-orbitals split into a1 (dz²) lowest, e2 (dxy, dx²−y²) intermediate and e3 (dxz, dyz) highest. Trigonal bipyramid, pentagonal bipyramid and square planar show different orders (dz² is highest in the bipyramids)."
+    },
+    {
+      "question_number": 81,
+      "section": "Part C - Chemical Sciences",
+      "question": "The reactions that give A (trans-2-allyl-3-methylcyclohexanone) as the major product are: I. 3-methylcyclohex-2-enone, (i) Li/liq. NH3, (ii) allyl bromide; II. cyclohex-2-enone, (i) Me2CuLi, (ii) allyl bromide; III. 3-methylcyclohexanone, (i) LDA, −78 °C (ii) allyl bromide; IV. cyclohex-2-enone, (i) MeMgBr (ii) allyl bromide",
+      "options": [
+        {
+          "option": 1,
+          "text": "I and II"
+        },
+        {
+          "option": 2,
+          "text": "I and III"
+        },
+        {
+          "option": 3,
+          "text": "II and III"
+        },
+        {
+          "option": 4,
+          "text": "II and IV"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "I and II",
+      "explanation": "I: Birch (dissolving-metal) reduction generates the regiospecific C2 enolate of 3-methylcyclohexanone, trapped by allyl bromide trans to Me. II: conjugate addition of Me2CuLi gives the C2 enolate with Me at C3, alkylated trans. III: LDA gives the kinetic enolate at C6 (wrong regiochemistry). IV: MeMgBr adds 1,2 to the carbonyl."
+    },
+    {
+      "question_number": 82,
+      "section": "Part C - Chemical Sciences",
+      "question": "The correct order for the relative rate of esterification of I, II and III (menthol-type diastereomers with OH, i-Pr and Me) with p-nitrobenzoyl chloride is",
+      "options": [
+        {
+          "option": 1,
+          "text": "I > III > II"
+        },
+        {
+          "option": 2,
+          "text": "I > II > III"
+        },
+        {
+          "option": 3,
+          "text": "II > III > I"
+        },
+        {
+          "option": 4,
+          "text": "III > I > II"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "I > II > III",
+      "explanation": "Equatorial alcohols are acylated faster than axial ones. I has OH, iPr and Me all equatorial (menthol) → fastest. II has OH equatorial (Me axial, remote) → intermediate. III has OH axial and syn-diaxial to the axial Me → slowest."
+    },
+    {
+      "question_number": 83,
+      "section": "Part C - Chemical Sciences",
+      "question": "The intermediate A and major product B formed in the iodolactonization of (R)-3-phenylpent-4-enoic acid with I2 are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A = iodonium (set 1); B = cis-lactone (Ph and CH2I on the same face)"
+        },
+        {
+          "option": 2,
+          "text": "A = iodonium (set 1); B = trans-lactone"
+        },
+        {
+          "option": 3,
+          "text": "A = iodonium (set 2); B = trans-lactone (Ph wedge, CH2I hashed)"
+        },
+        {
+          "option": 4,
+          "text": "A = iodonium (set 2); B = cis-lactone"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "A = iodonium (set 2); B = trans-lactone (Ph wedge, CH2I hashed)",
+      "explanation": "Iodine forms the iodonium ion on the alkene face anti to the bulky phenyl group; the carboxylic acid then opens it 5-exo at the internal carbon (anti attack), giving the 4,5-trans γ-butyrolactone (Ph and CH2I on opposite faces). The iodonium drawn in option 3 has the correct configuration at the Ph-bearing carbon (checked via CIP assignment, R in the substrate → S in the product).",
+      "confidence": "lower",
+      "note": "Stereochemistry read from drawing"
+    },
+    {
+      "question_number": 84,
+      "section": "Part C - Chemical Sciences",
+      "question": "The Hammett plot (log kobs vs σ⁺) for the acid-catalysed conversion of a bis(p-X-aryl)(biaryl-2-yl)carbinol into the 9,9-diaryl-fluorene is",
+      "options": [
+        {
+          "option": 1,
+          "text": "Inverted V (concave down: rises, then falls)"
+        },
+        {
+          "option": 2,
+          "text": "V-shaped (concave up: falls, then rises)"
+        },
+        {
+          "option": 3,
+          "text": "Straight line with positive slope"
+        },
+        {
+          "option": 4,
+          "text": "Straight line with negative slope"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "Inverted V (concave down: rises, then falls)",
+      "explanation": "Two consecutive steps: ionisation to the triarylcarbenium ion (favoured by electron-donating X, ρ < 0) and intramolecular Friedel–Crafts cyclisation (favoured by electron-withdrawing X, which makes the cation more electrophilic, ρ > 0). The slower step controls the rate, giving a concave-down (inverted V) plot with a maximum."
+    },
+    {
+      "question_number": 85,
+      "section": "Part C - Chemical Sciences",
+      "question": "The major product formed when the aryl iodide bearing a tethered 1,1-disubstituted alkene and a terminal alkene is treated with Pd(OAc)2 (cat), PPh3, Ag2CO3 (1 equiv) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "Spiro-indane/cycloheptene"
+        },
+        {
+          "option": 2,
+          "text": "Spiro-indane/methylenecyclohexane"
+        },
+        {
+          "option": 3,
+          "text": "Spiro-tetralin/cyclohexene"
+        },
+        {
+          "option": 4,
+          "text": "Spiro-tetralin/methylenecyclopentane"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "Spiro-indane/methylenecyclohexane",
+      "explanation": "Oxidative addition then 5-exo-trig Heck cyclisation onto the 1,1-disubstituted alkene creates the spiro quaternary centre (indane) and a neopentyl-type σ-alkyl-Pd with no β-H. It then adds 6-exo to the second alkene and β-hydride elimination gives the exocyclic methylene, i.e. a spiro-indane/methylenecyclohexane (cascade Heck, Overman type). Lower confidence in the tether reading.",
+      "confidence": "lower",
+      "note": "Tether length read from drawing"
+    },
+    {
+      "question_number": 86,
+      "section": "Part C - Chemical Sciences",
+      "question": "The major product of: (1) Pd(PPh3)4, KOt-Bu, dimethyl malonate on cis-4-(OTBS)cyclopent-2-enyl acetate; (2) LiCl, DMSO, heat is",
+      "options": [
+        {
+          "option": 1,
+          "text": "cis-OTBS / CH2CO2Me (both wedge), alkene retained"
+        },
+        {
+          "option": 2,
+          "text": "trans isomer (CH2CO2Me hashed)"
+        },
+        {
+          "option": 3,
+          "text": "cis isomer drawn rotated (opposite enantiomer)"
+        },
+        {
+          "option": 4,
+          "text": "trans isomer drawn rotated"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "cis-OTBS / CH2CO2Me (both wedge), alkene retained",
+      "explanation": "Tsuji–Trost allylic substitution of a soft nucleophile proceeds with overall retention (two inversions: Pd attacks anti to OAc, malonate attacks anti to Pd), so the malonate ends up cis to the OTBS where OAc was. Krapcho decarboxylation (LiCl, DMSO, heat) then removes one CO2Me to give the CH2CO2Me side chain."
+    },
+    {
+      "question_number": 87,
+      "section": "Part C - Chemical Sciences",
+      "question": "The major products A and B formed in the sequence: 2-propoxy-4-methyl-nitrobenzene with Zn/NaOH (heat) giving A, then aq. HCl giving B are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A = hydrazobenzene; B = para,para-coupled benzidine"
+        },
+        {
+          "option": 2,
+          "text": "A = hydrazobenzene; B = ortho,para-coupled diamine"
+        },
+        {
+          "option": 3,
+          "text": "A = diarylamine; B = carbazole"
+        },
+        {
+          "option": 4,
+          "text": "A = diarylamine (isomer); B = carbazole (isomer)"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "A = hydrazobenzene; B = para,para-coupled benzidine",
+      "explanation": "Zn/NaOH reduces the nitroarene to the symmetrical hydrazobenzene (A). With aq. HCl it undergoes the benzidine rearrangement; because the position para to N is unsubstituted, the major product is the p,p'-coupled 4,4'-diaminobiaryl (benzidine, B)."
+    },
+    {
+      "question_number": 88,
+      "section": "Part C - Chemical Sciences",
+      "question": "The intermediates involved in the sequence: enone with tethered alkene, (1) hν, (2) Ph3P=CH2, (3) H3O+ are",
+      "options": [
+        {
+          "option": 1,
+          "text": "A and B"
+        },
+        {
+          "option": 2,
+          "text": "B and D"
+        },
+        {
+          "option": 3,
+          "text": "A and C"
+        },
+        {
+          "option": 4,
+          "text": "C and D"
+        }
+      ],
+      "correct_option": 3,
+      "answer": "A and C",
+      "explanation": "hν gives the intramolecular [2+2] cyclobutane; Wittig methylenation converts C=O to C=CH2. H3O+ protonates the exocyclic alkene giving tertiary cyclobutylcarbinyl cation A, which undergoes cyclobutane→cyclopentane ring expansion (1,2-alkyl shift) to the tertiary cyclopentyl cation C; loss of a proton gives the methyl-substituted alkene in the triquinane-type product."
+    },
+    {
+      "question_number": 89,
+      "section": "Part C - Chemical Sciences",
+      "question": "The correct sequence of processes involved in the transformation of the hydroxy-ketone (adamantane-type β-hydroxy ketone) with (i) NaH, (ii) MeI to the isomeric methyl ether is",
+      "options": [
+        {
+          "option": 1,
+          "text": "i. deprotonation, ii. O-methylation"
+        },
+        {
+          "option": 2,
+          "text": "i. enolate formation, ii. retro-aldol reaction, iii. O-methylation"
+        },
+        {
+          "option": 3,
+          "text": "i. deprotonation, ii. retro-aldol reaction, iii. O-methylation, iv. aldol reaction"
+        },
+        {
+          "option": 4,
+          "text": "i. deprotonation, ii. retro-aldol reaction, iii. aldol reaction, iv. O-methylation"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "i. deprotonation, ii. retro-aldol reaction, iii. aldol reaction, iv. O-methylation",
+      "explanation": "NaH deprotonates the OH; the alkoxide undergoes retro-aldol C–C cleavage to a keto-enolate/aldehyde-type intermediate, which recloses by an aldol reaction at a different position (skeletal isomerisation) to a new alkoxide; MeI then O-methylates it. The aldol must precede methylation, since the methyl ether can no longer undergo aldol closure."
+    },
+    {
+      "question_number": 90,
+      "section": "Part C - Chemical Sciences",
+      "question": "The correct statement about the major product of acetolysis (NaOAc, AcOH) of enantiopure exo-2-norbornyl brosylate (A = endo-acetate, B = exo-acetate) is",
+      "options": [
+        {
+          "option": 1,
+          "text": "A is formed and is optically active"
+        },
+        {
+          "option": 2,
+          "text": "A is formed and is racemic"
+        },
+        {
+          "option": 3,
+          "text": "B is formed and is optically active"
+        },
+        {
+          "option": 4,
+          "text": "B is formed and is racemic"
+        }
+      ],
+      "correct_option": 4,
+      "answer": "B is formed and is racemic",
+      "explanation": "Ionisation is assisted by σ-participation (C1–C6 bond), giving the symmetric non-classical 2-norbornyl cation. Acetate attacks from the exo face only, giving exo-acetate (B). Because the bridged cation is achiral/symmetric, attack at either carbon gives both enantiomers equally: racemic exo-norbornyl acetate."
+    },
+    {
+      "question_number": 91,
+      "section": "Part C - Chemical Sciences",
+      "question": "The relative order of rate constants for: SN2 of the tosylates (R = Ts) with PhSNa (k1: β-RO, k2: α-RO) and CrO3 oxidation of the alcohols (R = H) (k3: β-OH, k4: α-OH) in a trans-decalin (steroid-like) system is",
+      "options": [
+        {
+          "option": 1,
+          "text": "k2 > k1; k4 > k3"
+        },
+        {
+          "option": 2,
+          "text": "k2 > k1; k3 > k4"
+        },
+        {
+          "option": 3,
+          "text": "k1 > k2; k4 > k3"
+        },
+        {
+          "option": 4,
+          "text": "k1 > k2; k3 > k4"
+        }
+      ],
+      "correct_option": 1,
+      "answer": "k2 > k1; k4 > k3",
+      "explanation": "Reading the drawing as a 3β (equatorial, wedge) vs 3α (axial, hashed) pair: the axial tosylate undergoes SN2 faster (back-side attack from the less hindered equatorial direction, relief of 1,3-diaxial strain), so k2 > k1; the axial alcohol is oxidised faster by CrO3 (relief of strain on forming the sp² ketone), so k4 > k3. (Lower confidence: axial/equatorial assignment taken from the drawing.)",
+      "confidence": "lower",
+      "note": "Axial/equatorial assignment read from drawing"
+    },
+    {
+      "question_number": 92,
+      "section": "Part C - Chemical Sciences",
+      "question": "The compound that gives the following 1H NMR data: δ 11.80 (s, 1H), 7.69 (d, J = 2.3 Hz, 1H), 7.35 (dd, J = 8.5, 2.3 Hz, 1H), 6.86 (d, J = 8.5 Hz, 1H), 2.63 (s, 3H), 2.28 (s, 3H) ppm is",
+      "options": [
+        {
+          "option": 1,
+          "text": "2-methoxy-5-methylbenzaldehyde"
+        },
+        {
+          "option": 2,
+          "text": "2-hydroxy-5-methylacetophenone"
+        },
+        {
+          "option": 3,
+          "text": "4-hydroxy-2-methylacetophenone"
+        },
+        {
+          "option": 4,
+          "text": "2-hydroxy-6-methylacetophenone"
+        }
+      ],
+      "correct_option": 2,
+      "answer": "2-hydroxy-5-methylacetophenone",
+      "explanation": "δ 11.80 (s) is a strongly H-bonded phenolic OH ortho to a C=O. δ 2.63 = COCH3 and 2.28 = ArCH3. The 1,2,4-pattern (d, J=2.3; dd; d, J=8.5) matches 1-acetyl-2-hydroxy-5-methylbenzene: H6 (7.69, ortho to C=O), H4 (7.35), H3 (6.86, ortho to OH). Option 1 would show an aldehyde and OMe singlet; option 4 is a 1,2,3-pattern."
+    }
+  ]
+}

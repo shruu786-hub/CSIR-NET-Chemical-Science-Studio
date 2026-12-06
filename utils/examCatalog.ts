@@ -1,0 +1,38 @@
+import { ExamCatalogEntry } from '@/types/exam';
+
+export const EXAM_CATALOG: ExamCatalogEntry[] = [
+  { id: '2025-dec', year: 2025, session: 'December', title: 'December 2025' },
+  { id: '2025-june', year: 2025, session: 'June', title: 'June 2025' },
+  { id: '2024-dec', year: 2024, session: 'December', title: 'December 2024' },
+  { id: '2024-june', year: 2024, session: 'June', title: 'June 2024' },
+  { id: '2023-dec', year: 2023, session: 'December', title: 'December 2023' },
+  { id: '2023-june', year: 2023, session: 'June', title: 'June 2023' },
+  { id: '2022-sep', year: 2022, session: 'September', title: 'September 2022' },
+  { id: '2021-dec', year: 2021, session: 'December', title: 'December 2021' },
+  {
+    id: '2020-nov-s2',
+    year: 2020,
+    session: 'November',
+    shift: 'Shift 2',
+    title: 'November 2020',
+  },
+  {
+    id: '2020-nov-s1',
+    year: 2020,
+    session: 'November',
+    shift: 'Shift 1',
+    title: 'November 2020',
+  },
+  { id: '2019-dec', year: 2019, session: 'December', title: 'December 2019' },
+  { id: '2019-june', year: 2019, session: 'June', title: 'June 2019' },
+  { id: '2018-dec', year: 2018, session: 'December', title: 'December 2018' },
+  { id: '2018-june', year: 2018, session: 'June', title: 'June 2018' },
+  { id: '2017-dec', year: 2017, session: 'December', title: 'December 2017' },
+  { id: '2017-june', year: 2017, session: 'June', title: 'June 2017' },
+  { id: '2016-dec', year: 2016, session: 'December', title: 'December 2016' },
+  { id: '2016-june', year: 2016, session: 'June', title: 'June 2016' },
+  { id: '2015-dec', year: 2015, session: 'December', title: 'December 2015' },
+  { id: '2015-june', year: 2015, session: 'June', title: 'June 2015' },
+  { id: '2014-dec', year: 2014, session: 'December', title: 'December 2014' },
+  { id: '2013-june', year: 2013, session: 'June', title: 'June 2013' },
+];

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="264.859609pt" height="230.6715pt" viewBox="0 0 264.859609 230.6715" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Q62 log k vs log Keq for acid hydrolysis of [Co(NH3)5X]2+</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Q62 log k vs log Keq for acid hydrolysis of [Co(NH3)5X]2+</dc:title>
+    <dc:date>2026-12-06T10:29:17.109466</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 230.6715 
+L 264.859609 230.6715 
+L 264.859609 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.299609 206.784 
+L 257.659609 206.784 
+L 257.659609 7.2 
+L 23.299609 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="text_1">
+     <!-- log $K_{eq}$ -->
+     <g transform="translate(123.879609 220.4715)">
+      <text>
+       <tspan x="0" y="-0.703125" style="font-weight: 700; font-size: 10px; font-family: 'Inter'">l</tspan>
+       <tspan x="2.709961" y="-0.703125" style="font-weight: 700; font-size: 10px; font-family: 'Inter'">o</tspan>
+       <tspan x="8.842773" y="-0.703125" style="font-weight: 700; font-size: 10px; font-family: 'Inter'">g</tspan>
+       <tspan x="15.161133" y="-0.703125" style="font-weight: 700; font-size: 10px; font-family: 'Inter'"> </tspan>
+       <tspan x="17.529297" y="-0.703125" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'">K</tspan>
+       <tspan x="24.086914" y="0.79687" style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'">e</tspan>
+       <tspan x="28.393555" y="0.79687" style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'">q</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="text_2">
+     <!-- log $k$ -->
+     <g transform="translate(16.8875 118.692) rotate(-90)">
+      <text>
+       <tspan x="0" y="-0.40625" style="font-weight: 700; font-size: 10px; font-family: 'Inter'">l</tspan>
+       <tspan x="2.709961" y="-0.40625" style="font-weight: 700; font-size: 10px; font-family: 'Inter'">o</tspan>
+       <tspan x="8.842773" y="-0.40625" style="font-weight: 700; font-size: 10px; font-family: 'Inter'">g</tspan>
+       <tspan x="15.161133" y="-0.40625" style="font-weight: 700; font-size: 10px; font-family: 'Inter'"> </tspan>
+       <tspan x="17.529297" y="-0.40625" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'">k</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_1">
+    <path d="M 50.550772 183.576558 
+L 105.053098 137.161674 
+L 159.555423 90.746791 
+L 214.057749 44.331907 
+" clip-path="url(#p4b10ccbf49)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.299609 206.784 
+L 23.299609 7.2 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.299609 206.784 
+L 257.659609 206.784 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m3d2f3dddcc" d="M 0 4.743416 
+C 1.257969 4.743416 2.464584 4.24362 3.354102 3.354102 
+C 4.24362 2.464584 4.743416 1.257969 4.743416 0 
+C 4.743416 -1.257969 4.24362 -2.464584 3.354102 -3.354102 
+C 2.464584 -4.24362 1.257969 -4.743416 0 -4.743416 
+C -1.257969 -4.743416 -2.464584 -4.24362 -3.354102 -3.354102 
+C -4.24362 -2.464584 -4.743416 -1.257969 -4.743416 0 
+C -4.743416 1.257969 -4.24362 2.464584 -3.354102 3.354102 
+C -2.464584 4.24362 -1.257969 4.743416 0 4.743416 
+z
+" style="stroke: #000000"/>
+    </defs>
+    <g clip-path="url(#p4b10ccbf49)">
+     <use xlink:href="#m3d2f3dddcc" x="50.550772" y="183.576558" style="stroke: #000000"/>
+     <use xlink:href="#m3d2f3dddcc" x="105.053098" y="137.161674" style="stroke: #000000"/>
+     <use xlink:href="#m3d2f3dddcc" x="159.555423" y="90.746791" style="stroke: #000000"/>
+     <use xlink:href="#m3d2f3dddcc" x="214.057749" y="44.331907" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="56.001005" y="169.652093" transform="rotate(-0 56.001005 169.652093)">P</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="110.50333" y="125.557953" transform="rotate(-0 110.50333 125.557953)">Q</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="165.005656" y="79.14307" transform="rotate(-0 165.005656 79.14307)">R</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="219.507981" y="32.728186" transform="rotate(-0 219.507981 32.728186)">S</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4b10ccbf49">
+   <rect x="23.299609" y="7.2" width="234.36" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>

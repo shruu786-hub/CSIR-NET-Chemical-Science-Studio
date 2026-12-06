@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="287.179609pt" height="249.183219pt" viewBox="0 0 287.179609 249.183219" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Q111 p-V cycle for one mole of ideal monoatomic gas</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Q111 p-V cycle for one mole of ideal monoatomic gas</dc:title>
+    <dc:date>2026-12-06T10:29:17.209368</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 249.183219 
+L 287.179609 249.183219 
+L 287.179609 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.299609 206.784 
+L 279.979609 206.784 
+L 279.979609 7.2 
+L 23.299609 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mcaa1a51b70" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mcaa1a51b70" x="77.569095" y="206.784" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="77.569095" y="223.4715" transform="rotate(-0 77.569095 223.4715)">22.4</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mcaa1a51b70" x="241.844295" y="206.784" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="241.844295" y="223.4715" transform="rotate(-0 241.844295 223.4715)">44.8</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="151.639609" y="239.571109" transform="rotate(-0 151.639609 239.571109)">Volume (L)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="text_4">
+     <text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="16.8875" y="106.992" transform="rotate(-90 16.8875 106.992)">Pressure (atm)</text>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <path d="M 77.569095 33.232696 
+L 241.844295 33.232696 
+" clip-path="url(#pd63ed87688)" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 77.569095 33.232696 
+L 79.228441 34.968209 
+L 80.887786 36.669355 
+L 82.547131 38.337146 
+L 84.206477 39.972552 
+L 85.865822 41.576508 
+L 87.525168 43.149913 
+L 89.184513 44.693631 
+L 90.843859 46.208494 
+L 92.503204 47.695304 
+L 94.16255 49.154834 
+L 95.821895 50.587826 
+L 97.481241 51.994999 
+L 99.140586 53.377043 
+L 100.799931 54.734627 
+L 102.459277 56.068394 
+L 104.118622 57.378964 
+L 105.777968 58.666939 
+L 107.437313 59.932896 
+L 109.096659 61.177397 
+L 110.756004 62.400982 
+L 112.41535 63.604174 
+L 114.074695 64.787478 
+L 115.734041 65.951384 
+L 117.393386 67.096365 
+L 119.052731 68.222878 
+L 120.712077 69.331367 
+L 122.371422 70.422261 
+L 124.030768 71.495975 
+L 125.690113 72.552913 
+L 127.349459 73.593464 
+L 129.008804 74.618007 
+L 130.66815 75.626907 
+L 132.327495 76.620522 
+L 133.986841 77.599195 
+L 135.646186 78.56326 
+L 137.305531 79.513043 
+L 138.964877 80.448859 
+L 140.624222 81.371014 
+L 142.283568 82.279803 
+L 143.942913 83.175517 
+L 145.602259 84.058435 
+L 147.261604 84.928829 
+L 148.92095 85.786964 
+L 150.580295 86.633097 
+L 152.239641 87.467478 
+L 153.898986 88.290351 
+L 155.558331 89.101951 
+L 157.217677 89.902509 
+L 158.877022 90.692249 
+L 160.536368 91.471388 
+L 162.195713 92.240139 
+L 163.855059 92.998708 
+L 165.514404 93.747295 
+L 167.17375 94.486097 
+L 168.833095 95.215304 
+L 170.492441 95.935102 
+L 172.151786 96.645672 
+L 173.811131 97.34719 
+L 175.470477 98.039828 
+L 177.129822 98.723754 
+L 178.789168 99.39913 
+L 180.448513 100.066117 
+L 182.107859 100.72487 
+L 183.767204 101.375539 
+L 185.42655 102.018274 
+L 187.085895 102.653217 
+L 188.745241 103.280511 
+L 190.404586 103.900293 
+L 192.063931 104.512696 
+L 193.723277 105.117851 
+L 195.382622 105.715887 
+L 197.041968 106.306929 
+L 198.701313 106.891098 
+L 200.360659 107.468514 
+L 202.020004 108.039292 
+L 203.67935 108.603548 
+L 205.338695 109.161391 
+L 206.998041 109.712931 
+L 208.657386 110.258275 
+L 210.316731 110.797524 
+L 211.976077 111.330783 
+L 213.635422 111.858148 
+L 215.294768 112.379719 
+L 216.954113 112.895589 
+L 218.613459 113.405853 
+L 220.272804 113.910599 
+L 221.93215 114.409919 
+L 223.591495 114.903898 
+L 225.250841 115.392622 
+L 226.910186 115.876174 
+L 228.569531 116.354636 
+L 230.228877 116.828088 
+L 231.888222 117.296609 
+L 233.547568 117.760274 
+L 235.206913 118.219159 
+L 236.866259 118.673338 
+L 238.525604 119.122882 
+L 240.18495 119.567862 
+L 241.844295 120.008348 
+" clip-path="url(#pd63ed87688)" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 241.844295 33.232696 
+L 241.844295 120.008348 
+" clip-path="url(#pd63ed87688)" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.299609 206.784 
+L 23.299609 7.2 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.299609 206.784 
+L 279.979609 206.784 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="69.502009" y="33.232696" transform="rotate(-0 69.502009 33.232696)">1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="242.577667" y="29.76167" transform="rotate(-0 242.577667 29.76167)">2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="242.577667" y="126.9504" transform="rotate(-0 242.577667 126.9504)">3</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd63ed87688">
+   <rect x="23.299609" y="7.2" width="256.68" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>
