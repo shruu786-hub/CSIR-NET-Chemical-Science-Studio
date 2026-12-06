@@ -18,17 +18,34 @@ import { COLORS, RADIUS, SPACING } from '@/constants/theme';
 import { QuestionImage, QuestionReference } from '@/types/question';
 import { QUESTION_SVG_ASSETS } from '@/utils/questionSvgAssets';
 
-function QuestionFigure({ image }: { image: QuestionImage }) {
-  const [svg, setSvg] = useState(image.inline_svg || '');
+function sanitizeSvgMarkup(markup: string): string {
+  return markup.replace(/\s+aria-label=(?:"[^"]*"|'[^']*')/gi, '');
+}
+
+function QuestionFigure({
+  image,
+  title = 'Question figure',
+}: {
+  image: QuestionImage;
+  title?: string;
+}) {
+  const [svg, setSvg] = useState(
+    image.inline_svg ? sanitizeSvgMarkup(image.inline_svg) : ''
+  );
   const [error, setError] = useState('');
   const [zoomVisible, setZoomVisible] = useState(false);
   const [zoom, setZoom] = useState(1);
+  const [previewWidth, setPreviewWidth] = useState(0);
   const { width, height } = useWindowDimensions();
   const viewBox = svg.match(
     /viewBox=["']\s*([0-9.e+-]+)[ ,]+([0-9.e+-]+)[ ,]+([0-9.e+-]+)[ ,]+([0-9.e+-]+)/i
   );
   const ratio = viewBox ? Number(viewBox[3]) / Number(viewBox[4]) : 1;
   const aspectRatio = Number.isFinite(ratio) && ratio > 0 ? ratio : 1;
+  const renderedWidth = previewWidth
+    ? Math.min(previewWidth, 360 * aspectRatio)
+    : undefined;
+  const renderedHeight = renderedWidth ? renderedWidth / aspectRatio : 250;
   const viewerWidth = Math.max(1, Math.min(width - 32, (height - 180) * aspectRatio));
   const viewerHeight = viewerWidth / aspectRatio;
   const scaledWidth = viewerWidth * zoom;
@@ -39,7 +56,7 @@ function QuestionFigure({ image }: { image: QuestionImage }) {
     setError('');
 
     if (image.inline_svg) {
-      setSvg(image.inline_svg);
+      setSvg(sanitizeSvgMarkup(image.inline_svg));
       return () => {
         active = false;
       };
@@ -69,7 +86,7 @@ function QuestionFigure({ image }: { image: QuestionImage }) {
         markup = await FileSystem.readAsStringAsync(uri);
       }
 
-      if (active) setSvg(markup);
+      if (active) setSvg(sanitizeSvgMarkup(markup));
     })().catch((loadError: unknown) => {
       if (active) {
         setError(
@@ -93,11 +110,16 @@ function QuestionFigure({ image }: { image: QuestionImage }) {
               setZoomVisible(true);
             }}
             style={styles.figurePressable}
+            onLayout={(event) => setPreviewWidth(event.nativeEvent.layout.width)}
             accessibilityRole="button"
-            accessibilityLabel={`Zoom in on figure${image.alt ? `: ${image.alt}` : ''}`}
+            accessibilityLabel={`Zoom in on ${title.toLowerCase()}${image.alt ? `: ${image.alt}` : ''}`}
             accessibilityHint="Opens an image viewer with zoom controls"
           >
-            <SvgXml xml={svg} width="100%" height={250} accessibilityLabel={image.alt} />
+            <SvgXml
+              xml={svg}
+              width={renderedWidth ?? '100%'}
+              height={renderedHeight}
+            />
             <View style={styles.zoomHint}>
               <Ionicons name="expand-outline" size={13} color={COLORS.cyanLight} />
               <Text style={styles.zoomHintText}>Tap to zoom</Text>
@@ -116,7 +138,7 @@ function QuestionFigure({ image }: { image: QuestionImage }) {
       >
         <View style={styles.viewer}>
           <View style={styles.viewerHeader}>
-            <Text style={styles.viewerTitle} numberOfLines={1}>Question figure</Text>
+            <Text style={styles.viewerTitle} numberOfLines={1}>{title}</Text>
             <Pressable
               onPress={() => setZoomVisible(false)}
               style={styles.viewerIconButton}
@@ -184,7 +206,6 @@ function QuestionFigure({ image }: { image: QuestionImage }) {
                   xml={svg}
                   width={scaledWidth}
                   height={scaledHeight}
-                  accessibilityLabel={image.alt}
                 />
               </View>
             </ScrollView>
@@ -198,13 +219,15 @@ function QuestionFigure({ image }: { image: QuestionImage }) {
 
 export function QuestionResources({
   images = [],
+  equationImages = [],
   references = [],
 }: {
   images?: QuestionImage[];
+  equationImages?: QuestionImage[];
   references?: QuestionReference[];
 }) {
   const [linkError, setLinkError] = useState('');
-  if (images.length === 0 && references.length === 0) return null;
+  if (images.length === 0 && equationImages.length === 0 && references.length === 0) return null;
 
   const openReference = async (url: string) => {
     setLinkError('');
@@ -222,6 +245,19 @@ export function QuestionResources({
       {images.map((image) => (
         <QuestionFigure key={image.file} image={image} />
       ))}
+
+      {equationImages.length > 0 ? (
+        <View style={styles.equations}>
+          <Text style={styles.heading}>Equations &amp; Working</Text>
+          {equationImages.map((image) => (
+            <QuestionFigure
+              key={image.file}
+              image={image}
+              title="Equation and working"
+            />
+          ))}
+        </View>
+      ) : null}
 
       {references.length > 0 ? (
         <View style={styles.references}>
@@ -378,6 +414,9 @@ const styles = StyleSheet.create({
     paddingTop: SPACING.xs,
   },
   references: {
+    gap: SPACING.xs,
+  },
+  equations: {
     gap: SPACING.xs,
   },
   heading: {

@@ -9,6 +9,7 @@ import { getSectionForQuestion, MAX_QUESTION_NUMBER } from '@/utils/questionPars
 import { AnswerOption, OptionVisualState } from './AnswerOption';
 import { ExplanationCard } from './ExplanationCard';
 import { QuestionResources } from './QuestionResources';
+import { FormattedText } from './FormattedText';
 
 interface QuestionCardProps {
   question: QuestionRecord;
@@ -95,12 +96,20 @@ export function QuestionCard({
 
       {/* Question Statement */}
       <View style={styles.statementBox}>
-        <Text style={styles.questionText} selectable>
-          {question.question}
-        </Text>
+        <FormattedText
+          text={question.question}
+          html={question.question_html}
+          style={styles.questionText}
+          baseFontSize={16}
+          selectable
+        />
       </View>
 
-      <QuestionResources images={question.images} references={question.references} />
+      <QuestionResources
+        images={question.images}
+        equationImages={question.equation_images}
+        references={question.references}
+      />
 
       {/* Four Selectable Options */}
       <View style={styles.optionsList} accessibilityRole="radiogroup">

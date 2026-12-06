@@ -3,6 +3,7 @@ export type ConfidenceLevel = 'high' | 'medium' | 'lower' | string;
 export interface QuestionOption {
   option: number;
   text: string;
+  html?: string;
 }
 
 export interface QuestionImage {
@@ -25,11 +26,15 @@ export interface QuestionRecord {
   question_number: number;
   section: string;
   question: string;
+  question_html?: string;
   options: QuestionOption[];
   correct_option: number;
   answer: string;
+  answer_html?: string;
   explanation: string;
+  explanation_html?: string;
   images?: QuestionImage[];
+  equation_images?: QuestionImage[];
   references?: QuestionReference[];
   confidence?: ConfidenceLevel;
   note?: string;

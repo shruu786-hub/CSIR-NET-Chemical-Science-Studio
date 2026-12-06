@@ -1,5 +1,3 @@
-import AsyncStorage from '@react-native-async-storage/async-storage';
-
 const WEB_STORAGE_PREFIX = '@csir_net_exam_progress_v1';
 
 function getWebStorage(): Storage {
@@ -22,7 +20,7 @@ export async function loadPracticeProgress(
   const current = storage.getItem(storageKey);
   if (current !== null) return current;
 
-  const legacy = await AsyncStorage.getItem(legacyStorageKey);
+  const legacy = storage.getItem(legacyStorageKey);
   if (legacy !== null) storage.setItem(storageKey, legacy);
   return legacy;
 }
@@ -39,6 +37,7 @@ export async function removePracticeProgress(
   examId: string,
   legacyStorageKey: string
 ): Promise<void> {
-  await AsyncStorage.removeItem(legacyStorageKey);
-  getWebStorage().removeItem(getWebStorageKey(examId));
+  const storage = getWebStorage();
+  storage.removeItem(legacyStorageKey);
+  storage.removeItem(getWebStorageKey(examId));
 }

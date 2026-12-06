@@ -5,6 +5,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { COLORS, GRADIENTS, RADIUS, SHADOWS, SPACING } from '@/constants/theme';
 import { QuestionRecord } from '@/types/question';
+import { FormattedText } from './FormattedText';
 
 interface ExplanationCardProps {
   question: QuestionRecord;
@@ -76,7 +77,12 @@ export function ExplanationCard({
               <Text style={styles.optionPillText}>Option {question.correct_option}</Text>
             </View>
           </View>
-          <Text style={styles.correctAnswerText}>{question.answer}</Text>
+          <FormattedText
+            text={question.answer}
+            html={question.answer_html}
+            style={styles.correctAnswerText}
+            baseFontSize={15}
+          />
         </View>
 
         {/* Confidence Indicator (if present) */}
@@ -127,7 +133,12 @@ export function ExplanationCard({
             <Ionicons name="bulb-outline" size={18} color={COLORS.cyanLight} />
             <Text style={styles.explanationTitle}>Detailed Solution &amp; Reasoning</Text>
           </View>
-          <Text style={styles.explanationText}>{question.explanation}</Text>
+          <FormattedText
+            text={question.explanation}
+            html={question.explanation_html}
+            style={styles.explanationText}
+            baseFontSize={15}
+          />
         </View>
       </LinearGradient>
     </Animated.View>

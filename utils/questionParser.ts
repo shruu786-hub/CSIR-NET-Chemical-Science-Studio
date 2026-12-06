@@ -1,4 +1,4 @@
-import rawDataset from '@/assets/csirnet_chs_jun_2025_all_120_with_images.json';
+import rawDataset from '@/assets/csirnet_chs_jun_2025_final.json';
 import { GRADIENTS, COLORS } from '@/constants/theme';
 import {
   QuestionBankDataset,
@@ -49,6 +49,51 @@ export interface ValidationReport {
   totalQuestions: number;
   lowerConfidenceCount: number;
   notesCount: number;
+}
+
+function parseImages(
+  value: unknown,
+  questionNumber: number,
+  fieldName: string,
+  folder: string,
+  errors: string[]
+): QuestionRecord['images'] {
+  if (value === undefined) return [];
+  if (!Array.isArray(value)) {
+    errors.push(`Question ${questionNumber} ${fieldName} must be an array.`);
+    return [];
+  }
+
+  const images: NonNullable<QuestionRecord['images']> = [];
+  value.forEach((image, imageIndex) => {
+    if (!image || typeof image !== 'object') {
+      errors.push(`Question ${questionNumber} ${fieldName} ${imageIndex + 1} is invalid.`);
+      return;
+    }
+
+    const imageRecord = image as Record<string, unknown>;
+    const file = imageRecord.file;
+    if (
+      typeof file !== 'string' ||
+      !file.startsWith(`${folder}/`) ||
+      file.split('/').includes('..')
+    ) {
+      errors.push(`Question ${questionNumber} ${fieldName} ${imageIndex + 1} has an invalid asset path.`);
+      return;
+    }
+
+    images.push({
+      file,
+      ...(typeof imageRecord.format === 'string' ? { format: imageRecord.format } : {}),
+      ...(typeof imageRecord.kind === 'string' ? { kind: imageRecord.kind } : {}),
+      ...(typeof imageRecord.role === 'string' ? { role: imageRecord.role } : {}),
+      ...(typeof imageRecord.alt === 'string' ? { alt: imageRecord.alt } : {}),
+      ...(typeof imageRecord.inline_svg === 'string'
+        ? { inline_svg: imageRecord.inline_svg }
+        : {}),
+    });
+  });
+  return images;
 }
 
 function validateAndParseDataset(input: unknown): {
@@ -126,6 +171,7 @@ function validateAndParseDataset(input: unknown): {
           return {
             option: typeof optObj.option === 'number' ? optObj.option : oIdx + 1,
             text: typeof optObj.text === 'string' ? optObj.text : '',
+            ...(typeof optObj.html === 'string' ? { html: optObj.html } : {}),
           };
         })
       : [];
@@ -142,32 +188,14 @@ function validateAndParseDataset(input: unknown): {
     const optionalNote =
       typeof q.note === 'string' && q.note.trim().length > 0 ? q.note.trim() : undefined;
 
-    const images: NonNullable<QuestionRecord['images']> = [];
-    if (q.images !== undefined && !Array.isArray(q.images)) {
-      errors.push(`Question ${qNum} images must be an array.`);
-    } else if (Array.isArray(q.images)) {
-      q.images.forEach((image, imageIndex) => {
-        if (!image || typeof image !== 'object') {
-          errors.push(`Question ${qNum} image ${imageIndex + 1} is invalid.`);
-          return;
-        }
-        const imageRecord = image as Record<string, unknown>;
-        if (typeof imageRecord.file !== 'string' || !imageRecord.file.startsWith('svgs/')) {
-          errors.push(`Question ${qNum} image ${imageIndex + 1} has an invalid asset path.`);
-          return;
-        }
-        images.push({
-          file: imageRecord.file,
-          ...(typeof imageRecord.format === 'string' ? { format: imageRecord.format } : {}),
-          ...(typeof imageRecord.kind === 'string' ? { kind: imageRecord.kind } : {}),
-          ...(typeof imageRecord.role === 'string' ? { role: imageRecord.role } : {}),
-          ...(typeof imageRecord.alt === 'string' ? { alt: imageRecord.alt } : {}),
-          ...(typeof imageRecord.inline_svg === 'string'
-            ? { inline_svg: imageRecord.inline_svg }
-            : {}),
-        });
-      });
-    }
+    const images = parseImages(q.images, qNum, 'images', 'svgs', errors);
+    const equationImages = parseImages(
+      q.equation_images,
+      qNum,
+      'equation_images',
+      'eq',
+      errors
+    );
 
     const references: NonNullable<QuestionRecord['references']> = [];
     if (q.references !== undefined && !Array.isArray(q.references)) {
@@ -206,11 +234,17 @@ function validateAndParseDataset(input: unknown): {
       question_number: qNum,
       section,
       question: questionText,
+      ...(typeof q.question_html === 'string' ? { question_html: q.question_html } : {}),
       options,
       correct_option: correctOption,
       answer: answerText,
+      ...(typeof q.answer_html === 'string' ? { answer_html: q.answer_html } : {}),
       explanation: explanationText,
+      ...(typeof q.explanation_html === 'string'
+        ? { explanation_html: q.explanation_html }
+        : {}),
       images,
+      equation_images: equationImages,
       references,
       ...(confidence ? { confidence } : {}),
       ...(optionalNote ? { note: optionalNote } : {}),

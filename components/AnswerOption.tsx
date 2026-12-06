@@ -10,6 +10,7 @@ import Animated, {
 } from 'react-native-reanimated';
 import { COLORS, RADIUS, SPACING } from '@/constants/theme';
 import { QuestionOption } from '@/types/question';
+import { FormattedText } from './FormattedText';
 
 export type OptionVisualState =
   | 'default'
@@ -179,9 +180,12 @@ export function AnswerOption({
             </View>
           ) : null}
         </View>
-        <Text style={[styles.optionText, { color: palette.textColor }]}>
-          {option.text}
-        </Text>
+        <FormattedText
+          text={option.text}
+          html={option.html}
+          style={[styles.optionText, { color: palette.textColor }]}
+          baseFontSize={15}
+        />
       </View>
 
       {palette.icon ? (
