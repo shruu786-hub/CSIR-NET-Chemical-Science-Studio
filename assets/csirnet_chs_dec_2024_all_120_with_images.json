@@ -1,0 +1,4913 @@
+{
+ "exam": "CSIR UGC NET Chemical Sciences, December 2024",
+ "source_file": "csirnet_chs_dec_2024.pdf",
+ "exam_date": "28-02-2025 (Shift 2)",
+ "total_questions": 120,
+ "note": "Question text, options and figures were read visually from the English page images of the NTA question-bank PDF (the PDF has no text layer for questions). Correct options come from the NTA final answer key (matched by question ID 701101-701220). Explanations are given only where they could be reliably worked out; otherwise left empty. Questions with has_image=true carry an 'embedded_raster_of_paper_figure' SVG (a 200-dpi-class crop of the printed English question, wrapped as base64 PNG inside valid SVG) - they are NOT vector redraws. For structure/diagram-based options the text options are placeholders like 'Product 1'; the real content is in the image. Text fields come in plain Unicode and HTML (<sub>/<sup>) forms.",
+ "questions": [
+  {
+   "question_number": 1,
+   "question_id": "701101",
+   "section": "Part A - General Aptitude",
+   "question": "At what uniform speed must Ramesh travel the remaining distance to reach Durgapur from Kolkata with an average speed of 70 km/h, given that he has already traveled halfway at a speed of 60 km/h?",
+   "options": [
+    {
+     "option": 1,
+     "text": "80 km/h",
+     "html": "80 km/h"
+    },
+    {
+     "option": 2,
+     "text": "84 km/h",
+     "html": "84 km/h"
+    },
+    {
+     "option": 3,
+     "text": "85 km/h",
+     "html": "85 km/h"
+    },
+    {
+     "option": 4,
+     "text": "90 km/h",
+     "html": "90 km/h"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "84 km/h",
+   "explanation": "Let distance = 2d. Total time = 2d/70 = d/60 + d/v → d/v = 1/35 − 1/60 = 5/420 → v = 84 km/h.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "At what uniform speed must Ramesh travel the remaining distance to reach Durgapur from Kolkata with an average speed of 70 km/h, given that he has already traveled halfway at a speed of 60 km/h?",
+   "answer_html": "84 km/h",
+   "explanation_html": "Let distance = 2d. Total time = 2d/70 = d/60 + d/v → d/v = 1/35 − 1/60 = 5/420 → v = 84 km/h.",
+   "equation_images": []
+  },
+  {
+   "question_number": 2,
+   "question_id": "701102",
+   "section": "Part A - General Aptitude",
+   "question": "What is represented by the given figures?",
+   "options": [
+    {
+     "option": 1,
+     "text": "Upper panel represents sin² x while lower one is cos² x",
+     "html": "Upper panel represents sin<sup>2</sup> x while lower one is cos<sup>2</sup> x"
+    },
+    {
+     "option": 2,
+     "text": "Lower panel represents the slope of the upper curve.",
+     "html": "Lower panel represents the slope of the upper curve."
+    },
+    {
+     "option": 3,
+     "text": "Upper panel represents sin 2x while lower one is cos 2x",
+     "html": "Upper panel represents sin 2x while lower one is cos 2x"
+    },
+    {
+     "option": 4,
+     "text": "Multiplication of y (function values) in the two panels gives 2 for any value of x.",
+     "html": "Multiplication of y (function values) in the two panels gives 2 for any value of x."
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Lower panel represents the slope of the upper curve.",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q002_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 2 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "What is represented by the given figures?",
+   "answer_html": "Lower panel represents the slope of the upper curve.",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 3,
+   "question_id": "701103",
+   "section": "Part A - General Aptitude",
+   "question": "Choose the option to fill in the blank that will make the following statement logically correct: THE CORRECT COUNT OF THE NUMBER OF OCCURRENCES OF THE LETTER “E” IN THIS SENTENCE IS ________.",
+   "options": [
+    {
+     "option": 1,
+     "text": "TWELVE",
+     "html": "TWELVE"
+    },
+    {
+     "option": 2,
+     "text": "THIRTEEN",
+     "html": "THIRTEEN"
+    },
+    {
+     "option": 3,
+     "text": "FOURTEEN",
+     "html": "FOURTEEN"
+    },
+    {
+     "option": 4,
+     "text": "FIFTEEN",
+     "html": "FIFTEEN"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "FIFTEEN",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Choose the option to fill in the blank that will make the following statement logically correct: THE CORRECT COUNT OF THE NUMBER OF OCCURRENCES OF THE LETTER “E” IN THIS SENTENCE IS ________.",
+   "answer_html": "FIFTEEN",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 4,
+   "question_id": "701104",
+   "section": "Part A - General Aptitude",
+   "question": "In a three-party meet, parties A, B and C sent 5 representatives each. Everyone greeted everyone else, except none of party A greeted any of party C and vice versa. The number of greetings was",
+   "options": [
+    {
+     "option": 1,
+     "text": "50",
+     "html": "50"
+    },
+    {
+     "option": 2,
+     "text": "160",
+     "html": "160"
+    },
+    {
+     "option": 3,
+     "text": "210",
+     "html": "210"
+    },
+    {
+     "option": 4,
+     "text": "225",
+     "html": "225"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "160",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In a three-party meet, parties A, B and C sent 5 representatives each. Everyone greeted everyone else, except none of party A greeted any of party C and vice versa. The number of greetings was",
+   "answer_html": "160",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 5,
+   "question_id": "701105",
+   "section": "Part A - General Aptitude",
+   "question": "Choose the correct chronological order of the following, for a student- A: examination, B: result, C: preparation, D: joining a job.",
+   "options": [
+    {
+     "option": 1,
+     "text": "C, A, B, D",
+     "html": "C, A, B, D"
+    },
+    {
+     "option": 2,
+     "text": "A, D, B, C",
+     "html": "A, D, B, C"
+    },
+    {
+     "option": 3,
+     "text": "C, B, A, D",
+     "html": "C, B, A, D"
+    },
+    {
+     "option": 4,
+     "text": "D, C, B, A",
+     "html": "D, C, B, A"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "C, A, B, D",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Choose the correct chronological order of the following, for a student- A: examination, B: result, C: preparation, D: joining a job.",
+   "answer_html": "C, A, B, D",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 6,
+   "question_id": "701106",
+   "section": "Part A - General Aptitude",
+   "question": "How many 4-digit numbers can be generated from the digits 1, 2, 3, 4, 5 such that no digit appears more than once, in which 1 is always somewhere to the left of 2 which is always somewhere to the left of 3?",
+   "options": [
+    {
+     "option": 1,
+     "text": "8",
+     "html": "8"
+    },
+    {
+     "option": 2,
+     "text": "4",
+     "html": "4"
+    },
+    {
+     "option": 3,
+     "text": "6",
+     "html": "6"
+    },
+    {
+     "option": 4,
+     "text": "12",
+     "html": "12"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "8",
+   "explanation": "The digits 1,2,3 must appear in that order; choose the 4th digit from {4,5} (2 ways) and place it in any of 4 positions among the ordered 1,2,3 (4 ways): 2×4 = 8.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "How many 4-digit numbers can be generated from the digits 1, 2, 3, 4, 5 such that no digit appears more than once, in which 1 is always somewhere to the left of 2 which is always somewhere to the left of 3?",
+   "answer_html": "8",
+   "explanation_html": "The digits 1,2,3 must appear in that order; choose the 4th digit from {4,5} (2 ways) and place it in any of 4 positions among the ordered 1,2,3 (4 ways): 2×4 = 8.",
+   "equation_images": []
+  },
+  {
+   "question_number": 7,
+   "question_id": "701107",
+   "section": "Part A - General Aptitude",
+   "question": "The shortest distance on the surface between two opposite corners of a cube having side of 1 unit length is closest to ______ units.",
+   "options": [
+    {
+     "option": 1,
+     "text": "1.73",
+     "html": "1.73"
+    },
+    {
+     "option": 2,
+     "text": "1.41",
+     "html": "1.41"
+    },
+    {
+     "option": 3,
+     "text": "3.00",
+     "html": "3.00"
+    },
+    {
+     "option": 4,
+     "text": "2.24",
+     "html": "2.24"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "2.24",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The shortest distance on the surface between two opposite corners of a cube having side of 1 unit length is closest to ______ units.",
+   "answer_html": "2.24",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 8,
+   "question_id": "701108",
+   "section": "Part A - General Aptitude",
+   "question": "Classes A and B have equal strengths and equal numbers of boys and girls. All students from A are vegetarian and some students from B are vegetarian. Which one of the following statements is definitely FALSE?",
+   "options": [
+    {
+     "option": 1,
+     "text": "All boys are vegetarians",
+     "html": "All boys are vegetarians"
+    },
+    {
+     "option": 2,
+     "text": "All girls are vegetarians",
+     "html": "All girls are vegetarians"
+    },
+    {
+     "option": 3,
+     "text": "Majority of students are vegetarian",
+     "html": "Majority of students are vegetarian"
+    },
+    {
+     "option": 4,
+     "text": "Majority of students are non-vegetarian",
+     "html": "Majority of students are non-vegetarian"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "Majority of students are non-vegetarian",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Classes A and B have equal strengths and equal numbers of boys and girls. All students from A are vegetarian and some students from B are vegetarian. Which one of the following statements is definitely FALSE?",
+   "answer_html": "Majority of students are non-vegetarian",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 9,
+   "question_id": "701109",
+   "section": "Part A - General Aptitude",
+   "question": "A square sheet of paper is folded along its diagonal to form an isosceles right triangle, and then hypotenuses are folded successively two times to form isosceles right triangles. If the length of each equal side is 10 cm after the third folding, what was the initial area of the sheet?",
+   "options": [
+    {
+     "option": 1,
+     "text": "100 cm²",
+     "html": "100 cm<sup>2</sup>"
+    },
+    {
+     "option": 2,
+     "text": "200 cm²",
+     "html": "200 cm<sup>2</sup>"
+    },
+    {
+     "option": 3,
+     "text": "400 cm²",
+     "html": "400 cm<sup>2</sup>"
+    },
+    {
+     "option": 4,
+     "text": "800 cm²",
+     "html": "800 cm<sup>2</sup>"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "400 cm²",
+   "explanation": "Each fold of the right isosceles triangle onto its hypotenuse halves the leg length scale by √2 per fold of the hypotenuse; after the 3 folds the leg is a/2 = 10 cm, so side a = 20 cm and area = 400 cm².",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A square sheet of paper is folded along its diagonal to form an isosceles right triangle, and then hypotenuses are folded successively two times to form isosceles right triangles. If the length of each equal side is 10 cm after the third folding, what was the initial area of the sheet?",
+   "answer_html": "400 cm<sup>2</sup>",
+   "explanation_html": "Each fold of the right isosceles triangle onto its hypotenuse halves the leg length scale by √2 per fold of the hypotenuse; after the 3 folds the leg is a/2 = 10 cm, so side a = 20 cm and area = 400 cm<sup>2</sup>.",
+   "equation_images": []
+  },
+  {
+   "question_number": 10,
+   "question_id": "701110",
+   "section": "Part A - General Aptitude",
+   "question": "Within a steel frame of a window of 2 m width and 3 m height, steel rods are to be fixed parallel to its height at a uniform interval of 10 cm. What is the minimum total length of steel rod required?",
+   "options": [
+    {
+     "option": 1,
+     "text": "38 m",
+     "html": "38 m"
+    },
+    {
+     "option": 2,
+     "text": "40 m",
+     "html": "40 m"
+    },
+    {
+     "option": 3,
+     "text": "57 m",
+     "html": "57 m"
+    },
+    {
+     "option": 4,
+     "text": "60 m",
+     "html": "60 m"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "57 m",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Within a steel frame of a window of 2 m width and 3 m height, steel rods are to be fixed parallel to its height at a uniform interval of 10 cm. What is the minimum total length of steel rod required?",
+   "answer_html": "57 m",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 11,
+   "question_id": "701111",
+   "section": "Part A - General Aptitude",
+   "question": "The third smallest three-digit odd number using the digits 1 to 9 is",
+   "options": [
+    {
+     "option": 1,
+     "text": "105",
+     "html": "105"
+    },
+    {
+     "option": 2,
+     "text": "123",
+     "html": "123"
+    },
+    {
+     "option": 3,
+     "text": "113",
+     "html": "113"
+    },
+    {
+     "option": 4,
+     "text": "115",
+     "html": "115"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "115",
+   "explanation": "With digits 1–9 (repetition allowed) the odd three-digit numbers in increasing order are 111, 113, 115, … so the third smallest is 115.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The third smallest three-digit odd number using the digits 1 to 9 is",
+   "answer_html": "115",
+   "explanation_html": "With digits 1–9 (repetition allowed) the odd three-digit numbers in increasing order are 111, 113, 115, … so the third smallest is 115.",
+   "equation_images": []
+  },
+  {
+   "question_number": 12,
+   "question_id": "701112",
+   "section": "Part A - General Aptitude",
+   "question": "The bar-diagram shows the change in net-asset (in million dollars) of four candidates as declared in their nomination forms during two successive general elections in a country. Which of the following inferences is definitely true?",
+   "options": [
+    {
+     "option": 1,
+     "text": "Candidates 1 and 2 did equally well for their constituencies but spent different amounts as the percentage growth of their assets is the same.",
+     "html": "Candidates 1 and 2 did equally well for their constituencies but spent different amounts as the percentage growth of their assets is the same."
+    },
+    {
+     "option": 2,
+     "text": "Candidate 3 was the most enterprising as the percentage growth of his assets is the maximum.",
+     "html": "Candidate 3 was the most enterprising as the percentage growth of his assets is the maximum."
+    },
+    {
+     "option": 3,
+     "text": "The percentage decline in asset of candidate 4 is the same as the percentage increase in asset of candidate 3",
+     "html": "The percentage decline in asset of candidate 4 is the same as the percentage increase in asset of candidate 3"
+    },
+    {
+     "option": 4,
+     "text": "The constituency of candidate 4 is the largest.",
+     "html": "The constituency of candidate 4 is the largest."
+    }
+   ],
+   "correct_option": 3,
+   "answer": "The percentage decline in asset of candidate 4 is the same as the percentage increase in asset of candidate 3",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q012_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 12 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The bar-diagram shows the change in net-asset (in million dollars) of four candidates as declared in their nomination forms during two successive general elections in a country. Which of the following inferences is definitely true?",
+   "answer_html": "The percentage decline in asset of candidate 4 is the same as the percentage increase in asset of candidate 3",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 13,
+   "question_id": "701113",
+   "section": "Part A - General Aptitude",
+   "question": "A person cycling with a uniform speed covers one-fifth of the distance at 04:52 pm and half at 05:40 pm. At what time will he reach the destination?",
+   "options": [
+    {
+     "option": 1,
+     "text": "06:00 pm",
+     "html": "06:00 pm"
+    },
+    {
+     "option": 2,
+     "text": "06:40 pm",
+     "html": "06:40 pm"
+    },
+    {
+     "option": 3,
+     "text": "06:48 pm",
+     "html": "06:48 pm"
+    },
+    {
+     "option": 4,
+     "text": "07:00 pm",
+     "html": "07:00 pm"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "07:00 pm",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A person cycling with a uniform speed covers one-fifth of the distance at 04:52 pm and half at 05:40 pm. At what time will he reach the destination?",
+   "answer_html": "07:00 pm",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 14,
+   "question_id": "701114",
+   "section": "Part A - General Aptitude",
+   "question": "Among four playing cards, a Heart is to the immediate left of a Spade, a 9 is to the left of a J, a Diamond to the right of a Heart, a 7 is the left most card and a Club is the right most card. An 8 is to the left of a 9. Then the 9 is a",
+   "options": [
+    {
+     "option": 1,
+     "text": "Spade",
+     "html": "Spade"
+    },
+    {
+     "option": 2,
+     "text": "Heart",
+     "html": "Heart"
+    },
+    {
+     "option": 3,
+     "text": "Diamond",
+     "html": "Diamond"
+    },
+    {
+     "option": 4,
+     "text": "Club",
+     "html": "Club"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Diamond",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Among four playing cards, a Heart is to the immediate left of a Spade, a 9 is to the left of a J, a Diamond to the right of a Heart, a 7 is the left most card and a Club is the right most card. An 8 is to the left of a 9. Then the 9 is a",
+   "answer_html": "Diamond",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 15,
+   "question_id": "701115",
+   "section": "Part A - General Aptitude",
+   "question": "The letters in the word JOKER represent the numbers 1, 2, 3, 4, 5 but not necessarily in that order. J is an odd number, O is neither 4 nor 5, K is 1, E is either 4 or 5, R is none of 2, 3, and 4. What is J?",
+   "options": [
+    {
+     "option": 1,
+     "text": "2",
+     "html": "2"
+    },
+    {
+     "option": 2,
+     "text": "3",
+     "html": "3"
+    },
+    {
+     "option": 3,
+     "text": "4",
+     "html": "4"
+    },
+    {
+     "option": 4,
+     "text": "5",
+     "html": "5"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "3",
+   "explanation": "K = 1. J is odd (3 or 5); R is not 2, 3, 4 so R = 5 (1 is taken); hence J = 3.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The letters in the word JOKER represent the numbers 1, 2, 3, 4, 5 but not necessarily in that order. J is an odd number, O is neither 4 nor 5, K is 1, E is either 4 or 5, R is none of 2, 3, and 4. What is J?",
+   "answer_html": "3",
+   "explanation_html": "K = 1. J is odd (3 or 5); R is not 2, 3, 4 so R = 5 (1 is taken); hence J = 3.",
+   "equation_images": []
+  },
+  {
+   "question_number": 16,
+   "question_id": "701116",
+   "section": "Part A - General Aptitude",
+   "question": "From a starting point, A walks 5 km along a direction between north and east and B walks 4 km towards west. A then walks 4 km towards west in such a way that she reaches exactly north of her starting point. B turns to her right and walks 3 km. Now B is at",
+   "options": [
+    {
+     "option": 1,
+     "text": "the same place as A is",
+     "html": "the same place as A is"
+    },
+    {
+     "option": 2,
+     "text": "1 km south of A",
+     "html": "1 km south of A"
+    },
+    {
+     "option": 3,
+     "text": "1 km southwest of A",
+     "html": "1 km southwest of A"
+    },
+    {
+     "option": 4,
+     "text": "4 km west of A",
+     "html": "4 km west of A"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "4 km west of A",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "From a starting point, A walks 5 km along a direction between north and east and B walks 4 km towards west. A then walks 4 km towards west in such a way that she reaches exactly north of her starting point. B turns to her right and walks 3 km. Now B is at",
+   "answer_html": "4 km west of A",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 17,
+   "question_id": "701117",
+   "section": "Part A - General Aptitude",
+   "question": "A certain number of apples are distributed without cutting in such a way that A gets one-fourth of the total and each of the remaining people gets an equal number. If A gets thrice each of the others, then which of the following could NOT be a possible number of apples?",
+   "options": [
+    {
+     "option": 1,
+     "text": "16",
+     "html": "16"
+    },
+    {
+     "option": 2,
+     "text": "12",
+     "html": "12"
+    },
+    {
+     "option": 3,
+     "text": "24",
+     "html": "24"
+    },
+    {
+     "option": 4,
+     "text": "36",
+     "html": "36"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "16",
+   "explanation": "If A gets 3x and total is 12x, the total must be a multiple of 12 (12, 24, 36 possible); 16 is not.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A certain number of apples are distributed without cutting in such a way that A gets one-fourth of the total and each of the remaining people gets an equal number. If A gets thrice each of the others, then which of the following could NOT be a possible number of apples?",
+   "answer_html": "16",
+   "explanation_html": "If A gets 3x and total is 12x, the total must be a multiple of 12 (12, 24, 36 possible); 16 is not.",
+   "equation_images": []
+  },
+  {
+   "question_number": 18,
+   "question_id": "701118",
+   "section": "Part A - General Aptitude",
+   "question": "From a circular pizza of radius r, a circular pizza of half its area is to be cut. Which one of the following diagrams helps to identify the smaller pizza (inner circle) correctly? The lines are guides to arrive at the correct circle.",
+   "options": [
+    {
+     "option": 1,
+     "text": "Diagram 1",
+     "html": "Diagram 1"
+    },
+    {
+     "option": 2,
+     "text": "Diagram 2",
+     "html": "Diagram 2"
+    },
+    {
+     "option": 3,
+     "text": "Diagram 3",
+     "html": "Diagram 3"
+    },
+    {
+     "option": 4,
+     "text": "Diagram 4",
+     "html": "Diagram 4"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Diagram 2",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q018_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 18 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "From a circular pizza of radius r, a circular pizza of half its area is to be cut. Which one of the following diagrams helps to identify the smaller pizza (inner circle) correctly? The lines are guides to arrive at the correct circle.",
+   "answer_html": "Diagram 2",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 19,
+   "question_id": "701119",
+   "section": "Part A - General Aptitude",
+   "question": "In a region, earthquakes are the only cause behind landslides, landslides are one of the causes behind accidents, and deaths are one of the possible results of accidents. If there was no earthquake in the region during a year, which of the following would definitely hold true for that year?",
+   "options": [
+    {
+     "option": 1,
+     "text": "There were no accidents",
+     "html": "There were no accidents"
+    },
+    {
+     "option": 2,
+     "text": "There could have been accidents, but no deaths",
+     "html": "There could have been accidents, but no deaths"
+    },
+    {
+     "option": 3,
+     "text": "There were no landslides",
+     "html": "There were no landslides"
+    },
+    {
+     "option": 4,
+     "text": "There could have been landslides, but no accidents",
+     "html": "There could have been landslides, but no accidents"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "There were no landslides",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In a region, earthquakes are the only cause behind landslides, landslides are one of the causes behind accidents, and deaths are one of the possible results of accidents. If there was no earthquake in the region during a year, which of the following would definitely hold true for that year?",
+   "answer_html": "There were no landslides",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 20,
+   "question_id": "701120",
+   "section": "Part A - General Aptitude",
+   "question": "Betty, Helen, Samantha and Valerie each plays exactly one unique game out of Basketball, Hockey, Soccer and Volleyball, but no one plays a game with same initial as her name. If Valerie plays Basketball and Helen does not play Soccer, then",
+   "options": [
+    {
+     "option": 1,
+     "text": "Helen plays Basketball",
+     "html": "Helen plays Basketball"
+    },
+    {
+     "option": 2,
+     "text": "Betty plays Soccer",
+     "html": "Betty plays Soccer"
+    },
+    {
+     "option": 3,
+     "text": "Samantha plays Volleyball",
+     "html": "Samantha plays Volleyball"
+    },
+    {
+     "option": 4,
+     "text": "Valerie plays Hockey",
+     "html": "Valerie plays Hockey"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Betty plays Soccer",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Betty, Helen, Samantha and Valerie each plays exactly one unique game out of Basketball, Hockey, Soccer and Volleyball, but no one plays a game with same initial as her name. If Valerie plays Basketball and Helen does not play Soccer, then",
+   "answer_html": "Betty plays Soccer",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 21,
+   "question_id": "701121",
+   "section": "Part B - Chemical Sciences",
+   "question": "In the absence of nitrogen, the enzyme nitrogenase functions as",
+   "options": [
+    {
+     "option": 1,
+     "text": "nitrile hydratase",
+     "html": "nitrile hydratase"
+    },
+    {
+     "option": 2,
+     "text": "carboxypeptidase",
+     "html": "carboxypeptidase"
+    },
+    {
+     "option": 3,
+     "text": "urease",
+     "html": "urease"
+    },
+    {
+     "option": 4,
+     "text": "hydrogenase",
+     "html": "hydrogenase"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "hydrogenase",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In the absence of nitrogen, the enzyme nitrogenase functions as",
+   "answer_html": "hydrogenase",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 22,
+   "question_id": "701122",
+   "section": "Part B - Chemical Sciences",
+   "question": "In the following reaction, A and B, respectively, are: B₂H₆ + NH₂CH₃ → A; B₂H₆ + NMe₃ → B",
+   "options": [
+    {
+     "option": 1,
+     "text": "H₃BNH₂CH₃ and H₃BNMe₃",
+     "html": "H<sub>3</sub>BNH<sub>2</sub>CH<sub>3</sub> and H<sub>3</sub>BNMe<sub>3</sub>"
+    },
+    {
+     "option": 2,
+     "text": "[BH₂(NH₂CH₃)₂]⁺[BH₄]⁻ and H₃BNMe₃",
+     "html": "[BH<sub>2</sub>(NH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>[BH<sub>4</sub>]<sup>−</sup> and H<sub>3</sub>BNMe<sub>3</sub>"
+    },
+    {
+     "option": 3,
+     "text": "H₃BNH₂CH₃ and [BH₂(NMe₃)₂]⁺[BH₄]⁻",
+     "html": "H<sub>3</sub>BNH<sub>2</sub>CH<sub>3</sub> and [BH<sub>2</sub>(NMe<sub>3</sub>)<sub>2</sub>]<sup>+</sup>[BH<sub>4</sub>]<sup>−</sup>"
+    },
+    {
+     "option": 4,
+     "text": "[BH₂(NH₂CH₃)₂]⁺[BH₄]⁻ and [BH₂(NMe₃)₂]⁺[BH₄]⁻",
+     "html": "[BH<sub>2</sub>(NH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>[BH<sub>4</sub>]<sup>−</sup> and [BH<sub>2</sub>(NMe<sub>3</sub>)<sub>2</sub>]<sup>+</sup>[BH<sub>4</sub>]<sup>−</sup>"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "[BH₂(NH₂CH₃)₂]⁺[BH₄]⁻ and H₃BNMe₃",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In the following reaction, A and B, respectively, are: B<sub>2</sub>H<sub>6</sub> + NH<sub>2</sub>CH<sub>3</sub> → A; B<sub>2</sub>H<sub>6</sub> + NMe<sub>3</sub> → B",
+   "answer_html": "[BH<sub>2</sub>(NH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>[BH<sub>4</sub>]<sup>−</sup> and H<sub>3</sub>BNMe<sub>3</sub>",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 23,
+   "question_id": "701123",
+   "section": "Part B - Chemical Sciences",
+   "question": "The enzyme nitrogenase converts one mole of N₂ to x mole of NH₃ and y mole of H₂ using z mole of protons and w mole of electrons. The values of x, y, z, and w, respectively, are",
+   "options": [
+    {
+     "option": 1,
+     "text": "2, 0, 6, and 6",
+     "html": "2, 0, 6, and 6"
+    },
+    {
+     "option": 2,
+     "text": "1, 0, 6, and 6",
+     "html": "1, 0, 6, and 6"
+    },
+    {
+     "option": 3,
+     "text": "1, 2, 8, and 8",
+     "html": "1, 2, 8, and 8"
+    },
+    {
+     "option": 4,
+     "text": "2, 1, 8, and 8",
+     "html": "2, 1, 8, and 8"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "2, 1, 8, and 8",
+   "explanation": "N₂ + 8H⁺ + 8e⁻ → 2NH₃ + H₂: x = 2, y = 1, z = 8, w = 8.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The enzyme nitrogenase converts one mole of N<sub>2</sub> to x mole of NH<sub>3</sub> and y mole of H<sub>2</sub> using z mole of protons and w mole of electrons. The values of x, y, z, and w, respectively, are",
+   "answer_html": "2, 1, 8, and 8",
+   "explanation_html": "N<sub>2</sub> + 8H<sup>+</sup> + 8e<sup>−</sup> → 2NH<sub>3</sub> + H<sub>2</sub>: x = 2, y = 1, z = 8, w = 8.",
+   "equation_images": []
+  },
+  {
+   "question_number": 24,
+   "question_id": "701124",
+   "section": "Part B - Chemical Sciences",
+   "question": "The solvent that shifts the Schlenk equilibrium to the right side is: 2 RMgX ⇌ MgR₂ + MgX₂ (R = isopropyl)",
+   "options": [
+    {
+     "option": 1,
+     "text": "hexane",
+     "html": "hexane"
+    },
+    {
+     "option": 2,
+     "text": "tetrahydrofuran",
+     "html": "tetrahydrofuran"
+    },
+    {
+     "option": 3,
+     "text": "dioxane",
+     "html": "dioxane"
+    },
+    {
+     "option": 4,
+     "text": "diethyl ether",
+     "html": "diethyl ether"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "dioxane",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The solvent that shifts the Schlenk equilibrium to the right side is: 2 RMgX ⇌ MgR<sub>2</sub> + MgX<sub>2</sub> (R = isopropyl)",
+   "answer_html": "dioxane",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 25,
+   "question_id": "701125",
+   "section": "Part B - Chemical Sciences",
+   "question": "The order of polarity of the B–C bond for the following compounds is B(C≡CH)₃ (P); B(CH=CH₂)₃ (Q); B(CH₂-CH₃)₃ (R); B(CH₂-C₆H₅)₃ (S)",
+   "options": [
+    {
+     "option": 1,
+     "text": "R < S < Q < P",
+     "html": "R &lt; S &lt; Q &lt; P"
+    },
+    {
+     "option": 2,
+     "text": "S < R < Q < P",
+     "html": "S &lt; R &lt; Q &lt; P"
+    },
+    {
+     "option": 3,
+     "text": "R < S < P < Q",
+     "html": "R &lt; S &lt; P &lt; Q"
+    },
+    {
+     "option": 4,
+     "text": "P < Q < R < S",
+     "html": "P &lt; Q &lt; R &lt; S"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "R < S < Q < P",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The order of polarity of the B–C bond for the following compounds is B(C≡CH)<sub>3</sub> (P); B(CH=CH<sub>2</sub>)<sub>3</sub> (Q); B(CH<sub>2</sub>-CH<sub>3</sub>)<sub>3</sub> (R); B(CH<sub>2</sub>-C<sub>6</sub>H<sub>5</sub>)<sub>3</sub> (S)",
+   "answer_html": "R &lt; S &lt; Q &lt; P",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 26,
+   "question_id": "701126",
+   "section": "Part B - Chemical Sciences",
+   "question": "Consider the statements for the complexes [RhCl₃(H₂O)₃] (X) and [Ir(CO)(Cl)(PPh₃)₂] (Y). A. X has two isomers; B. Y has two isomers; C. Both X and Y are prone to oxidative addition; D. dz² orbital is most destabilized in Y. The correct option is",
+   "options": [
+    {
+     "option": 1,
+     "text": "A, B and C only",
+     "html": "A, B and C only"
+    },
+    {
+     "option": 2,
+     "text": "B, C and D only",
+     "html": "B, C and D only"
+    },
+    {
+     "option": 3,
+     "text": "A and B only",
+     "html": "A and B only"
+    },
+    {
+     "option": 4,
+     "text": "A and C only",
+     "html": "A and C only"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "A and B only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Consider the statements for the complexes [RhCl<sub>3</sub>(H<sub>2</sub>O)<sub>3</sub>] (X) and [Ir(CO)(Cl)(PPh<sub>3</sub>)<sub>2</sub>] (Y). A. X has two isomers; B. Y has two isomers; C. Both X and Y are prone to oxidative addition; D. dz<sup>2</sup> orbital is most destabilized in Y. The correct option is",
+   "answer_html": "A and B only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 27,
+   "question_id": "701127",
+   "section": "Part B - Chemical Sciences",
+   "question": "The standard reduction potentials of lanthanides (Ln³⁺/Ln) are",
+   "options": [
+    {
+     "option": 1,
+     "text": "similar to each other and also similar to those of late transition metals",
+     "html": "similar to each other and also similar to those of late transition metals"
+    },
+    {
+     "option": 2,
+     "text": "different from each other but similar to lighter p-block elements",
+     "html": "different from each other but similar to lighter p-block elements"
+    },
+    {
+     "option": 3,
+     "text": "similar to each other and also similar to those of s-block elements",
+     "html": "similar to each other and also similar to those of s-block elements"
+    },
+    {
+     "option": 4,
+     "text": "different from each other but similar to those of s-block elements",
+     "html": "different from each other but similar to those of s-block elements"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "similar to each other and also similar to those of s-block elements",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The standard reduction potentials of lanthanides (Ln<sup>3+</sup>/Ln) are",
+   "answer_html": "similar to each other and also similar to those of s-block elements",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 28,
+   "question_id": "701128",
+   "section": "Part B - Chemical Sciences",
+   "question": "The option showing the correct structural types for ZnFe₂O₄ and KMnF₃, respectively, is",
+   "options": [
+    {
+     "option": 1,
+     "text": "Perovskite and Fluorite",
+     "html": "Perovskite and Fluorite"
+    },
+    {
+     "option": 2,
+     "text": "Perovskite and Antifluorite",
+     "html": "Perovskite and Antifluorite"
+    },
+    {
+     "option": 3,
+     "text": "Spinel and Perovskite",
+     "html": "Spinel and Perovskite"
+    },
+    {
+     "option": 4,
+     "text": "Spinel and Fluorite",
+     "html": "Spinel and Fluorite"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Spinel and Perovskite",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The option showing the correct structural types for ZnFe<sub>2</sub>O<sub>4</sub> and KMnF<sub>3</sub>, respectively, is",
+   "answer_html": "Spinel and Perovskite",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 29,
+   "question_id": "701129",
+   "section": "Part B - Chemical Sciences",
+   "question": "The order of acceptor strength towards Me₂S donor is",
+   "options": [
+    {
+     "option": 1,
+     "text": "AlCl₃ > BCl₃ > GaCl₃",
+     "html": "AlCl<sub>3</sub> &gt; BCl<sub>3</sub> &gt; GaCl<sub>3</sub>"
+    },
+    {
+     "option": 2,
+     "text": "BCl₃ > GaCl₃ > AlCl₃",
+     "html": "BCl<sub>3</sub> &gt; GaCl<sub>3</sub> &gt; AlCl<sub>3</sub>"
+    },
+    {
+     "option": 3,
+     "text": "GaCl₃ > AlCl₃ > BCl₃",
+     "html": "GaCl<sub>3</sub> &gt; AlCl<sub>3</sub> &gt; BCl<sub>3</sub>"
+    },
+    {
+     "option": 4,
+     "text": "AlCl₃ > GaCl₃ > BCl₃",
+     "html": "AlCl<sub>3</sub> &gt; GaCl<sub>3</sub> &gt; BCl<sub>3</sub>"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "GaCl₃ > AlCl₃ > BCl₃",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The order of acceptor strength towards Me<sub>2</sub>S donor is",
+   "answer_html": "GaCl<sub>3</sub> &gt; AlCl<sub>3</sub> &gt; BCl<sub>3</sub>",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 30,
+   "question_id": "701130",
+   "section": "Part B - Chemical Sciences",
+   "question": "Quantum confinement leads to",
+   "options": [
+    {
+     "option": 1,
+     "text": "increase in the band gap of the semiconductors",
+     "html": "increase in the band gap of the semiconductors"
+    },
+    {
+     "option": 2,
+     "text": "decrease in the band gap of the metal nanoparticles",
+     "html": "decrease in the band gap of the metal nanoparticles"
+    },
+    {
+     "option": 3,
+     "text": "decrease in the band gap of the semiconductors",
+     "html": "decrease in the band gap of the semiconductors"
+    },
+    {
+     "option": 4,
+     "text": "no change in the band gap of the quantum dots",
+     "html": "no change in the band gap of the quantum dots"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "increase in the band gap of the semiconductors",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Quantum confinement leads to",
+   "answer_html": "increase in the band gap of the semiconductors",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 31,
+   "question_id": "701131",
+   "section": "Part B - Chemical Sciences",
+   "question": "For a given metal ion, the correct order of the nephelauxetic effect of ligands is (en = ethylene diamine)",
+   "options": [
+    {
+     "option": 1,
+     "text": "CN⁻ > en > NH₃ > I⁻",
+     "html": "CN<sup>−</sup> &gt; en &gt; NH<sub>3</sub> &gt; I<sup>−</sup>"
+    },
+    {
+     "option": 2,
+     "text": "I⁻ > CN⁻ > NH₃ > en",
+     "html": "I<sup>−</sup> &gt; CN<sup>−</sup> &gt; NH<sub>3</sub> &gt; en"
+    },
+    {
+     "option": 3,
+     "text": "CN⁻ > I⁻ > en > NH₃",
+     "html": "CN<sup>−</sup> &gt; I<sup>−</sup> &gt; en &gt; NH<sub>3</sub>"
+    },
+    {
+     "option": 4,
+     "text": "I⁻ > CN⁻ > en > NH₃",
+     "html": "I<sup>−</sup> &gt; CN<sup>−</sup> &gt; en &gt; NH<sub>3</sub>"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "I⁻ > CN⁻ > en > NH₃",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "For a given metal ion, the correct order of the nephelauxetic effect of ligands is (en = ethylene diamine)",
+   "answer_html": "I<sup>−</sup> &gt; CN<sup>−</sup> &gt; en &gt; NH<sub>3</sub>",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 32,
+   "question_id": "701132",
+   "section": "Part B - Chemical Sciences",
+   "question": "Nanoparticles have length scales",
+   "options": [
+    {
+     "option": 1,
+     "text": "between 0.1 to 1000 nm in any dimension",
+     "html": "between 0.1 to 1000 nm in any dimension"
+    },
+    {
+     "option": 2,
+     "text": "in any nanometer scale and always in one particular dimension",
+     "html": "in any nanometer scale and always in one particular dimension"
+    },
+    {
+     "option": 3,
+     "text": "between 1 to 500 nm and always in one particular dimension",
+     "html": "between 1 to 500 nm and always in one particular dimension"
+    },
+    {
+     "option": 4,
+     "text": "between 1 to 100 nm in any dimension",
+     "html": "between 1 to 100 nm in any dimension"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "between 1 to 100 nm in any dimension",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Nanoparticles have length scales",
+   "answer_html": "between 1 to 100 nm in any dimension",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 33,
+   "question_id": "701133",
+   "section": "Part B - Chemical Sciences",
+   "question": "The correct statement is (en = ethylene diamine)",
+   "options": [
+    {
+     "option": 1,
+     "text": "K₃[CuF₆] is paramagnetic and sodium nitroprusside is diamagnetic",
+     "html": "K<sub>3</sub>[CuF<sub>6</sub>] is paramagnetic and sodium nitroprusside is diamagnetic"
+    },
+    {
+     "option": 2,
+     "text": "Both K[AgF₄] and K₃[CuF₆] are diamagnetic",
+     "html": "Both K[AgF<sub>4</sub>] and K<sub>3</sub>[CuF<sub>6</sub>] are diamagnetic"
+    },
+    {
+     "option": 3,
+     "text": "Both [Co(en)₃]Cl₃ and K₃[CuF₆] are paramagnetic",
+     "html": "Both [Co(en)<sub>3</sub>]Cl<sub>3</sub> and K<sub>3</sub>[CuF<sub>6</sub>] are paramagnetic"
+    },
+    {
+     "option": 4,
+     "text": "Sodium nitroprusside is paramagnetic and [Co(en)₃]Cl₃ is diamagnetic",
+     "html": "Sodium nitroprusside is paramagnetic and [Co(en)<sub>3</sub>]Cl<sub>3</sub> is diamagnetic"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "K₃[CuF₆] is paramagnetic and sodium nitroprusside is diamagnetic",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The correct statement is (en = ethylene diamine)",
+   "answer_html": "K<sub>3</sub>[CuF<sub>6</sub>] is paramagnetic and sodium nitroprusside is diamagnetic",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 34,
+   "question_id": "701134",
+   "section": "Part B - Chemical Sciences",
+   "question": "The correct option for the pKa of following pairs of compounds is (I = imidazole, II = benzimidazole, III = pyrrole, IV = indole; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "I > II and III > IV",
+     "html": "I &gt; II and III &gt; IV"
+    },
+    {
+     "option": 2,
+     "text": "I > II and IV > III",
+     "html": "I &gt; II and IV &gt; III"
+    },
+    {
+     "option": 3,
+     "text": "II > I and III > IV",
+     "html": "II &gt; I and III &gt; IV"
+    },
+    {
+     "option": 4,
+     "text": "II > I and IV > III",
+     "html": "II &gt; I and IV &gt; III"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "I > II and III > IV",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q034_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 34 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct option for the pKa of following pairs of compounds is (I = imidazole, II = benzimidazole, III = pyrrole, IV = indole; structures shown)",
+   "answer_html": "I &gt; II and III &gt; IV",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 35,
+   "question_id": "701135",
+   "section": "Part B - Chemical Sciences",
+   "question": "For the reaction of RBr with EtONa/EtOH, the correct match for the R groups in Column P with the relative rates in Column Q is (for R = CH₃CH₂, relative rate = 1). Column P: A. CH₃; B. CH₃CH₂CH₂; C. (CH₃)₂CHCH₂; D. (CH₃)₃CCH₂. Column Q: i. 4.2 × 10⁻⁶; ii. 0.03; iii. 0.28; iv. 17",
+   "options": [
+    {
+     "option": 1,
+     "text": "A – iv; B – iii; C – ii; D – i",
+     "html": "A – iv; B – iii; C – ii; D – i"
+    },
+    {
+     "option": 2,
+     "text": "A – iv; B – i; C – iii; D – ii",
+     "html": "A – iv; B – i; C – iii; D – ii"
+    },
+    {
+     "option": 3,
+     "text": "A – iii; B – ii; C – iv; D – i",
+     "html": "A – iii; B – ii; C – iv; D – i"
+    },
+    {
+     "option": 4,
+     "text": "A – ii; B – iii; C – i; D – iv",
+     "html": "A – ii; B – iii; C – i; D – iv"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "A – iv; B – iii; C – ii; D – i",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q035_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 35 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "For the reaction of RBr with EtONa/EtOH, the correct match for the R groups in Column P with the relative rates in Column Q is (for R = CH<sub>3</sub>CH<sub>2</sub>, relative rate = 1). Column P: A. CH<sub>3</sub>; B. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>; C. (CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>; D. (CH<sub>3</sub>)<sub>3</sub>CCH<sub>2</sub>. Column Q: i. 4.2 × 10<sup>−6</sup>; ii. 0.03; iii. 0.28; iv. 17",
+   "answer_html": "A – iv; B – iii; C – ii; D – i",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 36,
+   "question_id": "701136",
+   "section": "Part B - Chemical Sciences",
+   "question": "The following reaction occurs under (a cyclobutene fused between two cyclohexane rings, with trans H, H at the ring junction, converts to a conjugated bis(cyclohexenylidene) diene; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "photochemical conditions via a disrotatory ring-opening",
+     "html": "photochemical conditions via a disrotatory ring-opening"
+    },
+    {
+     "option": 2,
+     "text": "photochemical conditions via a conrotatory ring-opening",
+     "html": "photochemical conditions via a conrotatory ring-opening"
+    },
+    {
+     "option": 3,
+     "text": "thermal conditions via a disrotatory ring-opening",
+     "html": "thermal conditions via a disrotatory ring-opening"
+    },
+    {
+     "option": 4,
+     "text": "thermal conditions via a conrotatory ring-opening",
+     "html": "thermal conditions via a conrotatory ring-opening"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "thermal conditions via a conrotatory ring-opening",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q036_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 36 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The following reaction occurs under (a cyclobutene fused between two cyclohexane rings, with trans H, H at the ring junction, converts to a conjugated bis(cyclohexenylidene) diene; structures shown)",
+   "answer_html": "thermal conditions via a conrotatory ring-opening",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 37,
+   "question_id": "701137",
+   "section": "Part B - Chemical Sciences",
+   "question": "The HOMO of the intermediate involved in the following reaction is (cycloocta-1,5-diene on treatment with n-BuLi then H₃O⁺ gives a cis-fused bicyclo[3.3.0]octene; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Orbital diagram 1",
+     "html": "Orbital diagram 1"
+    },
+    {
+     "option": 2,
+     "text": "Orbital diagram 2",
+     "html": "Orbital diagram 2"
+    },
+    {
+     "option": 3,
+     "text": "Orbital diagram 3",
+     "html": "Orbital diagram 3"
+    },
+    {
+     "option": 4,
+     "text": "Orbital diagram 4",
+     "html": "Orbital diagram 4"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Orbital diagram 2",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q037_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 37 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The HOMO of the intermediate involved in the following reaction is (cycloocta-1,5-diene on treatment with n-BuLi then H<sub>3</sub>O<sup>+</sup> gives a cis-fused bicyclo[3.3.0]octene; structures shown)",
+   "answer_html": "Orbital diagram 2",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 38,
+   "question_id": "701138",
+   "section": "Part B - Chemical Sciences",
+   "question": "The following structures are (a 1-bromo-3-chloro-4-ethyl-substituted cyclohexane drawn in planar form and in chair form; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "identical",
+     "html": "identical"
+    },
+    {
+     "option": 2,
+     "text": "enantiomers",
+     "html": "enantiomers"
+    },
+    {
+     "option": 3,
+     "text": "diastereomers",
+     "html": "diastereomers"
+    },
+    {
+     "option": 4,
+     "text": "constitutional isomers",
+     "html": "constitutional isomers"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "identical",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q038_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 38 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The following structures are (a 1-bromo-3-chloro-4-ethyl-substituted cyclohexane drawn in planar form and in chair form; structures shown)",
+   "answer_html": "identical",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 39,
+   "question_id": "701139",
+   "section": "Part B - Chemical Sciences",
+   "question": "The correct order for the rate of acidic hydrolysis of the following cyclic acetals (I, II, III; each bearing a p-nitrophenoxy group; structures shown) is",
+   "options": [
+    {
+     "option": 1,
+     "text": "III > II > I",
+     "html": "III &gt; II &gt; I"
+    },
+    {
+     "option": 2,
+     "text": "I > III > II",
+     "html": "I &gt; III &gt; II"
+    },
+    {
+     "option": 3,
+     "text": "I > II > III",
+     "html": "I &gt; II &gt; III"
+    },
+    {
+     "option": 4,
+     "text": "II > I > III",
+     "html": "II &gt; I &gt; III"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "I > III > II",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q039_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 39 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct order for the rate of acidic hydrolysis of the following cyclic acetals (I, II, III; each bearing a p-nitrophenoxy group; structures shown) is",
+   "answer_html": "I &gt; III &gt; II",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 40,
+   "question_id": "701140",
+   "section": "Part B - Chemical Sciences",
+   "question": "The correct order for the relative rate of addition of •CCl₃ to 2-methylpropene (A), styrene (B) and 2-methylbut-2-ene (C) is",
+   "options": [
+    {
+     "option": 1,
+     "text": "A > B > C",
+     "html": "A &gt; B &gt; C"
+    },
+    {
+     "option": 2,
+     "text": "B > A > C",
+     "html": "B &gt; A &gt; C"
+    },
+    {
+     "option": 3,
+     "text": "B > C > A",
+     "html": "B &gt; C &gt; A"
+    },
+    {
+     "option": 4,
+     "text": "C > B > A",
+     "html": "C &gt; B &gt; A"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "B > A > C",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The correct order for the relative rate of addition of •CCl<sub>3</sub> to 2-methylpropene (A), styrene (B) and 2-methylbut-2-ene (C) is",
+   "answer_html": "B &gt; A &gt; C",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 41,
+   "question_id": "701141",
+   "section": "Part B - Chemical Sciences",
+   "question": "The reaction of dipeptide, H₂N-Gly-Ala-CO₂H, with PhNCS at pH 8 followed by treatment with CF₃CO₂H produces (structures A–D shown: A = 3-phenyl-2-thiohydantoin/thiazolone from Gly, B = the Ala-derived ring product, C = glycine zwitterion, D = alanine zwitterion)",
+   "options": [
+    {
+     "option": 1,
+     "text": "A and D",
+     "html": "A and D"
+    },
+    {
+     "option": 2,
+     "text": "B and C",
+     "html": "B and C"
+    },
+    {
+     "option": 3,
+     "text": "A and B",
+     "html": "A and B"
+    },
+    {
+     "option": 4,
+     "text": "C and D",
+     "html": "C and D"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "A and D",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q041_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 41 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The reaction of dipeptide, H<sub>2</sub>N-Gly-Ala-CO<sub>2</sub>H, with PhNCS at pH 8 followed by treatment with CF<sub>3</sub>CO<sub>2</sub>H produces (structures A–D shown: A = 3-phenyl-2-thiohydantoin/thiazolone from Gly, B = the Ala-derived ring product, C = glycine zwitterion, D = alanine zwitterion)",
+   "answer_html": "A and D",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 42,
+   "question_id": "701142",
+   "section": "Part B - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (substrate: Me–C≡C–CH₂CH₂–CH₂–C≡C–SiMe₃ type diyne; reagents H₂ (1 atm), Lindlar's catalyst, quinoline, hexane, 0 °C; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Product 3",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q042_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 42 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (substrate: Me–C≡C–CH<sub>2</sub>CH<sub>2</sub>–CH<sub>2</sub>–C≡C–SiMe<sub>3</sub> type diyne; reagents H<sub>2</sub> (1 atm), Lindlar's catalyst, quinoline, hexane, 0 °C; structures shown)",
+   "answer_html": "Product 3",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 43,
+   "question_id": "701143",
+   "section": "Part B - Chemical Sciences",
+   "question": "In the ¹H NMR, the methylene protons of ClCH₂–C(Cl)(Br)CH₃ (X) and CH₃CH₂–C(Cl₂)CH₃ (Y) appear as",
+   "options": [
+    {
+     "option": 1,
+     "text": "X = Y = AB quartet",
+     "html": "X = Y = AB quartet"
+    },
+    {
+     "option": 2,
+     "text": "X = Y = quartet",
+     "html": "X = Y = quartet"
+    },
+    {
+     "option": 3,
+     "text": "X = AB quartet; Y = quartet",
+     "html": "X = AB quartet; Y = quartet"
+    },
+    {
+     "option": 4,
+     "text": "X = quartet; Y = AB quartet",
+     "html": "X = quartet; Y = AB quartet"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "X = AB quartet; Y = quartet",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In the <sup>1</sup>H NMR, the methylene protons of ClCH<sub>2</sub>–C(Cl)(Br)CH<sub>3</sub> (X) and CH<sub>3</sub>CH<sub>2</sub>–C(Cl<sub>2</sub>)CH<sub>3</sub> (Y) appear as",
+   "answer_html": "X = AB quartet; Y = quartet",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 44,
+   "question_id": "701144",
+   "section": "Part B - Chemical Sciences",
+   "question": "The steps involved in the reaction of acetaldehyde with formaldehyde in the presence of NaOH to produce pentaerythritol [C(CH₂OH)₄] are",
+   "options": [
+    {
+     "option": 1,
+     "text": "Claisen condensation followed by Knoevenagel condensation",
+     "html": "Claisen condensation followed by Knoevenagel condensation"
+    },
+    {
+     "option": 2,
+     "text": "Cannizzaro reaction followed by Claisen condensation",
+     "html": "Cannizzaro reaction followed by Claisen condensation"
+    },
+    {
+     "option": 3,
+     "text": "Knoevenagel condensation followed by aldol reactions",
+     "html": "Knoevenagel condensation followed by aldol reactions"
+    },
+    {
+     "option": 4,
+     "text": "aldol reactions followed by Cannizzaro reaction",
+     "html": "aldol reactions followed by Cannizzaro reaction"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "aldol reactions followed by Cannizzaro reaction",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The steps involved in the reaction of acetaldehyde with formaldehyde in the presence of NaOH to produce pentaerythritol [C(CH<sub>2</sub>OH)<sub>4</sub>] are",
+   "answer_html": "aldol reactions followed by Cannizzaro reaction",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 45,
+   "question_id": "701145",
+   "section": "Part B - Chemical Sciences",
+   "question": "The correct order for the X–H bond dissociation energies (BDE) in the following compounds is",
+   "options": [
+    {
+     "option": 1,
+     "text": "Me₃Si–H > Me₃C–H > Me₃Sn–H",
+     "html": "Me<sub>3</sub>Si–H &gt; Me<sub>3</sub>C–H &gt; Me<sub>3</sub>Sn–H"
+    },
+    {
+     "option": 2,
+     "text": "Me₃C–H > Me₃Si–H > Me₃Sn–H",
+     "html": "Me<sub>3</sub>C–H &gt; Me<sub>3</sub>Si–H &gt; Me<sub>3</sub>Sn–H"
+    },
+    {
+     "option": 3,
+     "text": "Me₃C–H > Me₃Sn–H > Me₃Si–H",
+     "html": "Me<sub>3</sub>C–H &gt; Me<sub>3</sub>Sn–H &gt; Me<sub>3</sub>Si–H"
+    },
+    {
+     "option": 4,
+     "text": "Me₃Sn–H > Me₃C–H > Me₃Si–H",
+     "html": "Me<sub>3</sub>Sn–H &gt; Me<sub>3</sub>C–H &gt; Me<sub>3</sub>Si–H"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Me₃C–H > Me₃Si–H > Me₃Sn–H",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The correct order for the X–H bond dissociation energies (BDE) in the following compounds is",
+   "answer_html": "Me<sub>3</sub>C–H &gt; Me<sub>3</sub>Si–H &gt; Me<sub>3</sub>Sn–H",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 46,
+   "question_id": "701146",
+   "section": "Part B - Chemical Sciences",
+   "question": "For the following equilibrium (R₂C=O + H₂O ⇌ R₂C(OH)₂, equilibrium constant K), the correct match for the carbonyl compounds in Column P with the equilibrium constant K in Column Q is. Column P: A. CH₃CHO; B. Cl₃CCHO; C. CF₃C(O)CF₃. Column Q: i. 1.2 × 10⁶; ii. 1.06; iii. 2000",
+   "options": [
+    {
+     "option": 1,
+     "text": "A – iii; B – ii; C – i",
+     "html": "A – iii; B – ii; C – i"
+    },
+    {
+     "option": 2,
+     "text": "A – ii; B – iii; C – i",
+     "html": "A – ii; B – iii; C – i"
+    },
+    {
+     "option": 3,
+     "text": "A – ii; B – i; C – iii",
+     "html": "A – ii; B – i; C – iii"
+    },
+    {
+     "option": 4,
+     "text": "A – i; B – iii; C – ii",
+     "html": "A – i; B – iii; C – ii"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "A – ii; B – iii; C – i",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "For the following equilibrium (R<sub>2</sub>C=O + H<sub>2</sub>O ⇌ R<sub>2</sub>C(OH)<sub>2</sub>, equilibrium constant K), the correct match for the carbonyl compounds in Column P with the equilibrium constant K in Column Q is. Column P: A. CH<sub>3</sub>CHO; B. Cl<sub>3</sub>CCHO; C. CF<sub>3</sub>C(O)CF<sub>3</sub>. Column Q: i. 1.2 × 10<sup>6</sup>; ii. 1.06; iii. 2000",
+   "answer_html": "A – ii; B – iii; C – i",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 47,
+   "question_id": "701147",
+   "section": "Part B - Chemical Sciences",
+   "question": "For an electron in a hydrogen atom, with azimuthal quantum number, l = 1 and magnetic quantum number, m = 1, the angle (in degrees) between the z-axis and the orbital angular momentum vector is",
+   "options": [
+    {
+     "option": 1,
+     "text": "0",
+     "html": "0"
+    },
+    {
+     "option": 2,
+     "text": "45",
+     "html": "45"
+    },
+    {
+     "option": 3,
+     "text": "54.7",
+     "html": "54.7"
+    },
+    {
+     "option": 4,
+     "text": "90",
+     "html": "90"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "45",
+   "explanation": "cos θ = m/√(l(l+1)) = 1/√2 → θ = 45°.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "For an electron in a hydrogen atom, with azimuthal quantum number, l = 1 and magnetic quantum number, m = 1, the angle (in degrees) between the z-axis and the orbital angular momentum vector is",
+   "answer_html": "45",
+   "explanation_html": "cos θ = m/√(l(l+1)) = 1/√2 → θ = 45°.",
+   "equation_images": []
+  },
+  {
+   "question_number": 48,
+   "question_id": "701148",
+   "section": "Part B - Chemical Sciences",
+   "question": "In a 3-dimensional isotropic harmonic oscillator, the degeneracy of the state with energy equal to (9/2) ħω is [ω is the angular frequency]",
+   "options": [
+    {
+     "option": 1,
+     "text": "3",
+     "html": "3"
+    },
+    {
+     "option": 2,
+     "text": "9",
+     "html": "9"
+    },
+    {
+     "option": 3,
+     "text": "6",
+     "html": "6"
+    },
+    {
+     "option": 4,
+     "text": "10",
+     "html": "10"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "10",
+   "explanation": "E = (n + 3/2)ħω = 9/2 ħω → n = 3; degeneracy = (n+1)(n+2)/2 = 10.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In a 3-dimensional isotropic harmonic oscillator, the degeneracy of the state with energy equal to (9/2) ħω is [ω is the angular frequency]",
+   "answer_html": "10",
+   "explanation_html": "E = (n + 3/2)ħω = 9/2 ħω → n = 3; degeneracy = (n+1)(n+2)/2 = 10.",
+   "equation_images": []
+  },
+  {
+   "question_number": 49,
+   "question_id": "701149",
+   "section": "Part B - Chemical Sciences",
+   "question": "The number of D and P terms that arise from p³ electronic configuration of an atom, respectively, are",
+   "options": [
+    {
+     "option": 1,
+     "text": "3 and 2",
+     "html": "3 and 2"
+    },
+    {
+     "option": 2,
+     "text": "2 and 3",
+     "html": "2 and 3"
+    },
+    {
+     "option": 3,
+     "text": "2 and 2",
+     "html": "2 and 2"
+    },
+    {
+     "option": 4,
+     "text": "1 and 1",
+     "html": "1 and 1"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "1 and 1",
+   "explanation": "p³ gives terms ⁴S, ²D and ²P, i.e. one D and one P term.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The number of D and P terms that arise from p<sup>3</sup> electronic configuration of an atom, respectively, are",
+   "answer_html": "1 and 1",
+   "explanation_html": "p<sup>3</sup> gives terms <sup>4</sup>S, <sup>2</sup>D and <sup>2</sup>P, i.e. one D and one P term.",
+   "equation_images": []
+  },
+  {
+   "question_number": 50,
+   "question_id": "701150",
+   "section": "Part B - Chemical Sciences",
+   "question": "The lowest energy π-MO of butadiene has an energy of [β is resonance energy]",
+   "options": [
+    {
+     "option": 1,
+     "text": "−1.61804β",
+     "html": "−1.61804β"
+    },
+    {
+     "option": 2,
+     "text": "−0.61804β",
+     "html": "−0.61804β"
+    },
+    {
+     "option": 3,
+     "text": "0.61804β",
+     "html": "0.61804β"
+    },
+    {
+     "option": 4,
+     "text": "1.61804β",
+     "html": "1.61804β"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "1.61804β",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The lowest energy π-MO of butadiene has an energy of [β is resonance energy]",
+   "answer_html": "1.61804β",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 51,
+   "question_id": "701151",
+   "section": "Part B - Chemical Sciences",
+   "question": "Product of two reflection operations σᵥσᵥ′ is equivalent to",
+   "options": [
+    {
+     "option": 1,
+     "text": "i",
+     "html": "i"
+    },
+    {
+     "option": 2,
+     "text": "Cₙ",
+     "html": "Cₙ"
+    },
+    {
+     "option": 3,
+     "text": "σₕ",
+     "html": "σₕ"
+    },
+    {
+     "option": 4,
+     "text": "σ_d",
+     "html": "σ_d"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Cₙ",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Product of two reflection operations σᵥσᵥ′ is equivalent to",
+   "answer_html": "Cₙ",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 52,
+   "question_id": "701152",
+   "section": "Part B - Chemical Sciences",
+   "question": "The rotational quantum number associated with the most intense transition in the microwave spectrum of a diatomic molecule varies with temperature (T) as",
+   "options": [
+    {
+     "option": 1,
+     "text": "T",
+     "html": "T"
+    },
+    {
+     "option": 2,
+     "text": "√T",
+     "html": "√T"
+    },
+    {
+     "option": 3,
+     "text": "T²",
+     "html": "T<sup>2</sup>"
+    },
+    {
+     "option": 4,
+     "text": "1/√T",
+     "html": "1/√T"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "√T",
+   "explanation": "J_max = √(kT/2hcB) − 1/2, so it varies as √T.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The rotational quantum number associated with the most intense transition in the microwave spectrum of a diatomic molecule varies with temperature (T) as",
+   "answer_html": "√T",
+   "explanation_html": "J_max = √(kT/2hcB) − 1/2, so it varies as √T.",
+   "equation_images": []
+  },
+  {
+   "question_number": 53,
+   "question_id": "701153",
+   "section": "Part B - Chemical Sciences",
+   "question": "At T = 0 K, the entropy (in J K⁻¹) of 2 moles of CO is closest to",
+   "options": [
+    {
+     "option": 1,
+     "text": "0",
+     "html": "0"
+    },
+    {
+     "option": 2,
+     "text": "5.76",
+     "html": "5.76"
+    },
+    {
+     "option": 3,
+     "text": "11.53",
+     "html": "11.53"
+    },
+    {
+     "option": 4,
+     "text": "23.05",
+     "html": "23.05"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "11.53",
+   "explanation": "Residual entropy of CO (CO/OC disorder) is R ln 2 per mole; for 2 mol = 2 × 8.314 × 0.693 = 11.53 J K⁻¹.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "At T = 0 K, the entropy (in J K<sup>−1</sup>) of 2 moles of CO is closest to",
+   "answer_html": "11.53",
+   "explanation_html": "Residual entropy of CO (CO/OC disorder) is R ln 2 per mole; for 2 mol = 2 × 8.314 × 0.693 = 11.53 J K<sup>−1</sup>.",
+   "equation_images": []
+  },
+  {
+   "question_number": 54,
+   "question_id": "701154",
+   "section": "Part B - Chemical Sciences",
+   "question": "A two-level system consists of a double degenerate excited state which is ε energy above the ground state. The y-intercept of the ln(Pₑ/P_g) vs. 1/T plot is (Pₑ and P_g are the probabilities associated with the excited and ground states, respectively.)",
+   "options": [
+    {
+     "option": 1,
+     "text": "0",
+     "html": "0"
+    },
+    {
+     "option": 2,
+     "text": "2",
+     "html": "2"
+    },
+    {
+     "option": 3,
+     "text": "2 ln 2",
+     "html": "2 ln 2"
+    },
+    {
+     "option": 4,
+     "text": "ln 2",
+     "html": "ln 2"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "ln 2",
+   "explanation": "P_e/P_g = g·exp(−ε/kT) with g = 2, so ln(P_e/P_g) = ln 2 − ε/kT; the intercept is ln 2.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A two-level system consists of a double degenerate excited state which is ε energy above the ground state. The y-intercept of the ln(Pₑ/P_g) vs. 1/T plot is (Pₑ and P_g are the probabilities associated with the excited and ground states, respectively.)",
+   "answer_html": "ln 2",
+   "explanation_html": "P_e/P_g = g·exp(−ε/kT) with g = 2, so ln(P_e/P_g) = ln 2 − ε/kT; the intercept is ln 2.",
+   "equation_images": []
+  },
+  {
+   "question_number": 55,
+   "question_id": "701155",
+   "section": "Part B - Chemical Sciences",
+   "question": "The ionic strength (in mol kg⁻¹) of an aqueous solution of 0.03 mol kg⁻¹ K₃[Fe(CN)₆] is closest to",
+   "options": [
+    {
+     "option": 1,
+     "text": "0.27",
+     "html": "0.27"
+    },
+    {
+     "option": 2,
+     "text": "0.18",
+     "html": "0.18"
+    },
+    {
+     "option": 3,
+     "text": "0.12",
+     "html": "0.12"
+    },
+    {
+     "option": 4,
+     "text": "0.15",
+     "html": "0.15"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "0.18",
+   "explanation": "I = ½ Σ m z² = ½[3(0.03)(1)² + 0.03(3)²] = 0.18 mol kg⁻¹.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The ionic strength (in mol kg<sup>−1</sup>) of an aqueous solution of 0.03 mol kg<sup>−1</sup> K<sub>3</sub>[Fe(CN)<sub>6</sub>] is closest to",
+   "answer_html": "0.18",
+   "explanation_html": "I = ½ Σ m z<sup>2</sup> = ½[3(0.03)(1)<sup>2</sup> + 0.03(3)<sup>2</sup>] = 0.18 mol kg<sup>−1</sup>.",
+   "equation_images": []
+  },
+  {
+   "question_number": 56,
+   "question_id": "701156",
+   "section": "Part B - Chemical Sciences",
+   "question": "The half-lives for the forward and reverse reactions that are first order in both directions, are 24 ms and 39 ms, respectively. The relaxation time for return to equilibrium after a temperature jump is closest to",
+   "options": [
+    {
+     "option": 1,
+     "text": "21 ms",
+     "html": "21 ms"
+    },
+    {
+     "option": 2,
+     "text": "32 ms",
+     "html": "32 ms"
+    },
+    {
+     "option": 3,
+     "text": "43 ms",
+     "html": "43 ms"
+    },
+    {
+     "option": 4,
+     "text": "11 ms",
+     "html": "11 ms"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "21 ms",
+   "explanation": "k_f = ln2/24 ms⁻¹ = 0.0289, k_r = ln2/39 = 0.0178; τ = 1/(k_f + k_r) ≈ 21 ms.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The half-lives for the forward and reverse reactions that are first order in both directions, are 24 ms and 39 ms, respectively. The relaxation time for return to equilibrium after a temperature jump is closest to",
+   "answer_html": "21 ms",
+   "explanation_html": "k_f = ln2/24 ms<sup>−1</sup> = 0.0289, k_r = ln2/39 = 0.0178; τ = 1/(k_f + k_r) ≈ 21 ms.",
+   "equation_images": []
+  },
+  {
+   "question_number": 57,
+   "question_id": "701157",
+   "section": "Part B - Chemical Sciences",
+   "question": "Consider the statements: a. Decomposition of H₂O₂ in aqueous solution catalyzed by bromide ion is a homogeneous catalytic reaction. b. Hydrogeneration of ethene to ethane accelerated by Pd or Ni particles is a heterogeneous catalytic reaction. c. Enzymes increase the equilibrium constants of the reactions. d. Turnover number is the number of catalytic cycles till the catalyst becomes inactive. The set of correct statements is",
+   "options": [
+    {
+     "option": 1,
+     "text": "a, b and c only",
+     "html": "a, b and c only"
+    },
+    {
+     "option": 2,
+     "text": "b, c and d only",
+     "html": "b, c and d only"
+    },
+    {
+     "option": 3,
+     "text": "a, b, and d only",
+     "html": "a, b, and d only"
+    },
+    {
+     "option": 4,
+     "text": "c, d and a only",
+     "html": "c, d and a only"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "a, b, and d only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Consider the statements: a. Decomposition of H<sub>2</sub>O<sub>2</sub> in aqueous solution catalyzed by bromide ion is a homogeneous catalytic reaction. b. Hydrogeneration of ethene to ethane accelerated by Pd or Ni particles is a heterogeneous catalytic reaction. c. Enzymes increase the equilibrium constants of the reactions. d. Turnover number is the number of catalytic cycles till the catalyst becomes inactive. The set of correct statements is",
+   "answer_html": "a, b, and d only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 58,
+   "question_id": "701158",
+   "section": "Part B - Chemical Sciences",
+   "question": "The radii of the cation and anion of an ionic compound are 74 pm and 170 pm, respectively. The coordination number of the cation and the best possible geometry of the compound are, respectively",
+   "options": [
+    {
+     "option": 1,
+     "text": "4, tetrahedral",
+     "html": "4, tetrahedral"
+    },
+    {
+     "option": 2,
+     "text": "6, octahedral",
+     "html": "6, octahedral"
+    },
+    {
+     "option": 3,
+     "text": "8, cubic",
+     "html": "8, cubic"
+    },
+    {
+     "option": 4,
+     "text": "4, square planar",
+     "html": "4, square planar"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "6, octahedral",
+   "explanation": "Radius ratio 74/170 = 0.435, which lies in the 0.414–0.732 range: coordination number 6, octahedral.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The radii of the cation and anion of an ionic compound are 74 pm and 170 pm, respectively. The coordination number of the cation and the best possible geometry of the compound are, respectively",
+   "answer_html": "6, octahedral",
+   "explanation_html": "Radius ratio 74/170 = 0.435, which lies in the 0.414–0.732 range: coordination number 6, octahedral.",
+   "equation_images": []
+  },
+  {
+   "question_number": 59,
+   "question_id": "701159",
+   "section": "Part B - Chemical Sciences",
+   "question": "Correct statement about polymerization is",
+   "options": [
+    {
+     "option": 1,
+     "text": "The average molar mass of the polymer product does not depend upon the time length of stepwise polymerization",
+     "html": "The average molar mass of the polymer product does not depend upon the time length of stepwise polymerization"
+    },
+    {
+     "option": 2,
+     "text": "The slower the initiation of the chain, the higher the average molar mass of the polymer in chain polymerization",
+     "html": "The slower the initiation of the chain, the higher the average molar mass of the polymer in chain polymerization"
+    },
+    {
+     "option": 3,
+     "text": "In chain polymerization, an activated monomer attacks a minimum of three other monomers to link",
+     "html": "In chain polymerization, an activated monomer attacks a minimum of three other monomers to link"
+    },
+    {
+     "option": 4,
+     "text": "The average chain length of a polymer in stepwise polymerization is linearly dependent on the fraction of the reacted monomers",
+     "html": "The average chain length of a polymer in stepwise polymerization is linearly dependent on the fraction of the reacted monomers"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "The slower the initiation of the chain, the higher the average molar mass of the polymer in chain polymerization",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Correct statement about polymerization is",
+   "answer_html": "The slower the initiation of the chain, the higher the average molar mass of the polymer in chain polymerization",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 60,
+   "question_id": "701160",
+   "section": "Part B - Chemical Sciences",
+   "question": "The co-enzymes involved in the following biosynthesis (histidine → N-methylhistamine; structures shown) are: A. Pyridoxal phosphate (PLP); B. S-Adenosylmethionine (SAM); C. Pyridoxamine phosphate (PMP); D. Adenosine triphosphate (ATP)",
+   "options": [
+    {
+     "option": 1,
+     "text": "A and B",
+     "html": "A and B"
+    },
+    {
+     "option": 2,
+     "text": "B and C",
+     "html": "B and C"
+    },
+    {
+     "option": 3,
+     "text": "A and D",
+     "html": "A and D"
+    },
+    {
+     "option": 4,
+     "text": "C and D",
+     "html": "C and D"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "A and B",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q060_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 60 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The co-enzymes involved in the following biosynthesis (histidine → N-methylhistamine; structures shown) are: A. Pyridoxal phosphate (PLP); B. S-Adenosylmethionine (SAM); C. Pyridoxamine phosphate (PMP); D. Adenosine triphosphate (ATP)",
+   "answer_html": "A and B",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 61,
+   "question_id": "701161",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the following reactions: A. SbCl₅ + AlCl₃ → [AlCl₄]⁻[SbCl₄]⁺; B. AsF₃ + SbF₅ → [AsF₂]⁺[SbF₆]⁻; C. NOF + SbF₅ → [NO]⁺[SbF₆]⁻; D. HF + SbF₅ → [SbF₄]⁺[HF₂]⁻. The correct option is",
+   "options": [
+    {
+     "option": 1,
+     "text": "A and B only",
+     "html": "A and B only"
+    },
+    {
+     "option": 2,
+     "text": "B and C only",
+     "html": "B and C only"
+    },
+    {
+     "option": 3,
+     "text": "C and D only",
+     "html": "C and D only"
+    },
+    {
+     "option": 4,
+     "text": "A and D only",
+     "html": "A and D only"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "B and C only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Consider the following reactions: A. SbCl<sub>5</sub> + AlCl<sub>3</sub> → [AlCl<sub>4</sub>]<sup>−</sup>[SbCl<sub>4</sub>]<sup>+</sup>; B. AsF<sub>3</sub> + SbF<sub>5</sub> → [AsF<sub>2</sub>]<sup>+</sup>[SbF<sub>6</sub>]<sup>−</sup>; C. NOF + SbF<sub>5</sub> → [NO]<sup>+</sup>[SbF<sub>6</sub>]<sup>−</sup>; D. HF + SbF<sub>5</sub> → [SbF<sub>4</sub>]<sup>+</sup>[HF<sub>2</sub>]<sup>−</sup>. The correct option is",
+   "answer_html": "B and C only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 62,
+   "question_id": "701162",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct option of the Isomer Shifts in ¹¹⁹Sn Mössbauer Spectra for the following compounds is (W = Cy₃P→Sn(H)₂→W(CO)₅; X = Dipp-NHC→SnCl₂; Y = Dipp-NHC→Sn(Cl)₂→W(CO)₅; Z = Cy₃P→SnCl₂→W(CO)₅; Dipp = Diisopropylphenyl; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Z > Y",
+     "html": "Z &gt; Y"
+    },
+    {
+     "option": 2,
+     "text": "W > Y",
+     "html": "W &gt; Y"
+    },
+    {
+     "option": 3,
+     "text": "Y > X",
+     "html": "Y &gt; X"
+    },
+    {
+     "option": 4,
+     "text": "W > X",
+     "html": "W &gt; X"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "Z > Y",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q062_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 62 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct option of the Isomer Shifts in <sup>119</sup>Sn Mössbauer Spectra for the following compounds is (W = Cy<sub>3</sub>P→Sn(H)<sub>2</sub>→W(CO)<sub>5</sub>; X = Dipp-NHC→SnCl<sub>2</sub>; Y = Dipp-NHC→Sn(Cl)<sub>2</sub>→W(CO)<sub>5</sub>; Z = Cy<sub>3</sub>P→SnCl<sub>2</sub>→W(CO)<sub>5</sub>; Dipp = Diisopropylphenyl; structures shown)",
+   "answer_html": "Z &gt; Y",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 63,
+   "question_id": "701163",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the moieties in the enzymes that engage in hydrogen bonding with the substrates. Table (enzymes → Haemoglobin | Nickel-superoxide dismutase | [FeFe] hydrogenase | Hemerythrin; moieties ↓): A = tyrosine | μ-hydroxo | histidine | aza(dithiolato); B = histidine | μ-hydroxo | aza(dithiolato) | tyrosine; C = histidine | tyrosine | aza(dithiolato) | μ-hydroxo; D = μ-hydroxo | aza(dithiolato) | histidine | tyrosine. The correct option is",
+   "options": [
+    {
+     "option": 1,
+     "text": "A",
+     "html": "A"
+    },
+    {
+     "option": 2,
+     "text": "B",
+     "html": "B"
+    },
+    {
+     "option": 3,
+     "text": "C",
+     "html": "C"
+    },
+    {
+     "option": 4,
+     "text": "D",
+     "html": "D"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "C",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q063_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 63 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "Consider the moieties in the enzymes that engage in hydrogen bonding with the substrates. Table (enzymes → Haemoglobin | Nickel-superoxide dismutase | [FeFe] hydrogenase | Hemerythrin; moieties ↓): A = tyrosine | μ-hydroxo | histidine | aza(dithiolato); B = histidine | μ-hydroxo | aza(dithiolato) | tyrosine; C = histidine | tyrosine | aza(dithiolato) | μ-hydroxo; D = μ-hydroxo | aza(dithiolato) | histidine | tyrosine. The correct option is",
+   "answer_html": "C",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 64,
+   "question_id": "701164",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the reactions in List I and related enzymes in List II. List I: a. superoxide to oxygen; b. hydrolysis of peptide; c. hydroxylation of camphor; d. primary amine to aldehyde. List II: i. amine oxidase; ii. Ni-superoxide dismutase; iii. carboxypeptidase; iv. cytochrome P450. The option showing the correct match is",
+   "options": [
+    {
+     "option": 1,
+     "text": "a-ii, b-iii, c-iv, d-i",
+     "html": "a-ii, b-iii, c-iv, d-i"
+    },
+    {
+     "option": 2,
+     "text": "a-iv, b-i, c-ii, d-iii",
+     "html": "a-iv, b-i, c-ii, d-iii"
+    },
+    {
+     "option": 3,
+     "text": "a-iii, b-ii, c-i, d-iv",
+     "html": "a-iii, b-ii, c-i, d-iv"
+    },
+    {
+     "option": 4,
+     "text": "a-ii, b-i, c-iv, d-iii",
+     "html": "a-ii, b-i, c-iv, d-iii"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "a-ii, b-iii, c-iv, d-i",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q064_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 64 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "Consider the reactions in List I and related enzymes in List II. List I: a. superoxide to oxygen; b. hydrolysis of peptide; c. hydroxylation of camphor; d. primary amine to aldehyde. List II: i. amine oxidase; ii. Ni-superoxide dismutase; iii. carboxypeptidase; iv. cytochrome P450. The option showing the correct match is",
+   "answer_html": "a-ii, b-iii, c-iv, d-i",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 65,
+   "question_id": "701165",
+   "section": "Part C - Chemical Sciences",
+   "question": "Given are the statements regarding the overall stability constants (logβ) for the formation of [M(en)₃]²⁺ and [M(EDTA)]²⁻ (en = ethylene diamine, EDTA = ethylenediamine tetraacetate), where M²⁺ is a divalent metal ion (M²⁺ = Mn²⁺, Fe²⁺, Co²⁺, Ni²⁺, Cu²⁺, Zn²⁺). A. The logβ is lowest for Mn²⁺ in both [M(en)₃]²⁺ and [M(EDTA)]²⁻ series (Mn²⁺ to Zn²⁺). B. The logβ value for [Mn(EDTA)]²⁻ is lower than [Mn(en)₃]²⁺. C. The logβ values increase in the series (Mn²⁺ to Zn²⁺) for both EDTA and “en” complexes. D. ΔS° remains nearly constant along the series. The option with the correct statements is",
+   "options": [
+    {
+     "option": 1,
+     "text": "B and C only",
+     "html": "B and C only"
+    },
+    {
+     "option": 2,
+     "text": "A, B and D only",
+     "html": "A, B and D only"
+    },
+    {
+     "option": 3,
+     "text": "A and D only",
+     "html": "A and D only"
+    },
+    {
+     "option": 4,
+     "text": "A, B and C only",
+     "html": "A, B and C only"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "A and D only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Given are the statements regarding the overall stability constants (logβ) for the formation of [M(en)<sub>3</sub>]<sup>2+</sup> and [M(EDTA)]<sup>2−</sup> (en = ethylene diamine, EDTA = ethylenediamine tetraacetate), where M<sup>2+</sup> is a divalent metal ion (M<sup>2+</sup> = Mn<sup>2+</sup>, Fe<sup>2+</sup>, Co<sup>2+</sup>, Ni<sup>2+</sup>, Cu<sup>2+</sup>, Zn<sup>2+</sup>). A. The logβ is lowest for Mn<sup>2+</sup> in both [M(en)<sub>3</sub>]<sup>2+</sup> and [M(EDTA)]<sup>2−</sup> series (Mn<sup>2+</sup> to Zn<sup>2+</sup>). B. The logβ value for [Mn(EDTA)]<sup>2−</sup> is lower than [Mn(en)<sub>3</sub>]<sup>2+</sup>. C. The logβ values increase in the series (Mn<sup>2+</sup> to Zn<sup>2+</sup>) for both EDTA and “en” complexes. D. ΔS° remains nearly constant along the series. The option with the correct statements is",
+   "answer_html": "A and D only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 66,
+   "question_id": "701166",
+   "section": "Part C - Chemical Sciences",
+   "question": "To an aqueous solution of NaX and NaY, the addition of sulphamic acid (H₂NSO₃H) followed by acidification releases a nitrogen-containing gas P. Addition of KI and a starch solution does not yield a blue color, indicating complete removal of NaX. However, the blue color appears when a piece of granulated Zn is added. The reaction proceeds with the evolution of a nitrogen containing gas Q. The correct option of X, Y, P and Q, respectively, is",
+   "options": [
+    {
+     "option": 1,
+     "text": "[NO₂]⁻, [NO₃]⁻, N₂, NO",
+     "html": "[NO<sub>2</sub>]<sup>−</sup>, [NO<sub>3</sub>]<sup>−</sup>, N<sub>2</sub>, NO"
+    },
+    {
+     "option": 2,
+     "text": "[NO₃]⁻, [NO₂]⁻, N₂, NO",
+     "html": "[NO<sub>3</sub>]<sup>−</sup>, [NO<sub>2</sub>]<sup>−</sup>, N<sub>2</sub>, NO"
+    },
+    {
+     "option": 3,
+     "text": "[NO₃]⁻, [NO₂]⁻, NO, N₂",
+     "html": "[NO<sub>3</sub>]<sup>−</sup>, [NO<sub>2</sub>]<sup>−</sup>, NO, N<sub>2</sub>"
+    },
+    {
+     "option": 4,
+     "text": "[NO₂]⁻, [NO₃]⁻, NO, N₂",
+     "html": "[NO<sub>2</sub>]<sup>−</sup>, [NO<sub>3</sub>]<sup>−</sup>, NO, N<sub>2</sub>"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "[NO₂]⁻, [NO₃]⁻, N₂, NO",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "To an aqueous solution of NaX and NaY, the addition of sulphamic acid (H<sub>2</sub>NSO<sub>3</sub>H) followed by acidification releases a nitrogen-containing gas P. Addition of KI and a starch solution does not yield a blue color, indicating complete removal of NaX. However, the blue color appears when a piece of granulated Zn is added. The reaction proceeds with the evolution of a nitrogen containing gas Q. The correct option of X, Y, P and Q, respectively, is",
+   "answer_html": "[NO<sub>2</sub>]<sup>−</sup>, [NO<sub>3</sub>]<sup>−</sup>, N<sub>2</sub>, NO",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 67,
+   "question_id": "701167",
+   "section": "Part C - Chemical Sciences",
+   "question": "List I and List II give the molecular formula and the geometry of the species, respectively. List I: a. [Zn{N(CH₂CH₂NH₂)₃}Cl]⁺; b. [Cu(2,2-bpy){NH(CH₂COO)₂}]; c. [ZrF₇]³⁻; d. [AgTe₇]³⁻. List II: i. Trigonal bipyramidal; ii. Square pyramidal; iii. Monocapped trigonal prism; iv. Trigonal planar. The option showing the correct match of species in List I and metal geometry in List II is",
+   "options": [
+    {
+     "option": 1,
+     "text": "a-i, b-ii, c-iii, d-iv",
+     "html": "a-i, b-ii, c-iii, d-iv"
+    },
+    {
+     "option": 2,
+     "text": "a-i, b-ii, c-iv, d-iii",
+     "html": "a-i, b-ii, c-iv, d-iii"
+    },
+    {
+     "option": 3,
+     "text": "a-i, b-iii, c-ii, d-iv",
+     "html": "a-i, b-iii, c-ii, d-iv"
+    },
+    {
+     "option": 4,
+     "text": "a-ii, b-i, c-iii, d-iv",
+     "html": "a-ii, b-i, c-iii, d-iv"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "a-i, b-ii, c-iii, d-iv",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "List I and List II give the molecular formula and the geometry of the species, respectively. List I: a. [Zn{N(CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>)<sub>3</sub>}Cl]<sup>+</sup>; b. [Cu(2,2-bpy){NH(CH<sub>2</sub>COO)<sub>2</sub>}]; c. [ZrF<sub>7</sub>]<sup>3−</sup>; d. [AgTe<sub>7</sub>]<sup>3−</sup>. List II: i. Trigonal bipyramidal; ii. Square pyramidal; iii. Monocapped trigonal prism; iv. Trigonal planar. The option showing the correct match of species in List I and metal geometry in List II is",
+   "answer_html": "a-i, b-ii, c-iii, d-iv",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 68,
+   "question_id": "701168",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the following table (complexes a, b, c are quadruply-bridged dimolybdenum paddlewheel structures with sulfate/phosphate ligands, shown in the figure: a = 4− charge, b = 2− charge, c = 3− charge; Configuration: i. σ²π⁴; ii. σ²π⁴δ¹; iii. σ²π⁴δ²; M–M Bond order: p. 3; q. 4; r. 3.5). The option showing complexes with their correct electronic configuration and bond order is",
+   "options": [
+    {
+     "option": 1,
+     "text": "a-iii-q; b-i-p; c-ii-r",
+     "html": "a-iii-q; b-i-p; c-ii-r"
+    },
+    {
+     "option": 2,
+     "text": "a-i-p; b-iii-r; c-ii-q",
+     "html": "a-i-p; b-iii-r; c-ii-q"
+    },
+    {
+     "option": 3,
+     "text": "a-ii-r; b-iii-q; c-i-p",
+     "html": "a-ii-r; b-iii-q; c-i-p"
+    },
+    {
+     "option": 4,
+     "text": "a-ii-q; b-i-r; c-iii-p",
+     "html": "a-ii-q; b-i-r; c-iii-p"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "a-iii-q; b-i-p; c-ii-r",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q068_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 68 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "Consider the following table (complexes a, b, c are quadruply-bridged dimolybdenum paddlewheel structures with sulfate/phosphate ligands, shown in the figure: a = 4− charge, b = 2− charge, c = 3− charge; Configuration: i. σ<sup>2</sup>π<sup>4</sup>; ii. σ<sup>2</sup>π<sup>4</sup>δ<sup>1</sup>; iii. σ<sup>2</sup>π<sup>4</sup>δ<sup>2</sup>; M–M Bond order: p. 3; q. 4; r. 3.5). The option showing complexes with their correct electronic configuration and bond order is",
+   "answer_html": "a-iii-q; b-i-p; c-ii-r",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 69,
+   "question_id": "701169",
+   "section": "Part C - Chemical Sciences",
+   "question": "In the extraction of lanthanides, when an aqueous solution of Ln³⁺ is poured into a cation exchange resin column, the Ln³⁺ that moves fastest through the resin is",
+   "options": [
+    {
+     "option": 1,
+     "text": "Lu³⁺",
+     "html": "Lu<sup>3+</sup>"
+    },
+    {
+     "option": 2,
+     "text": "La³⁺",
+     "html": "La<sup>3+</sup>"
+    },
+    {
+     "option": 3,
+     "text": "Gd³⁺",
+     "html": "Gd<sup>3+</sup>"
+    },
+    {
+     "option": 4,
+     "text": "Sm³⁺",
+     "html": "Sm<sup>3+</sup>"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "Lu³⁺",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In the extraction of lanthanides, when an aqueous solution of Ln<sup>3+</sup> is poured into a cation exchange resin column, the Ln<sup>3+</sup> that moves fastest through the resin is",
+   "answer_html": "Lu<sup>3+</sup>",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 70,
+   "question_id": "701170",
+   "section": "Part C - Chemical Sciences",
+   "question": "Assuming the molecules are static, the ¹⁹F NMR spectra of ClF₃ (X) and ClF₅ (Y) consists of",
+   "options": [
+    {
+     "option": 1,
+     "text": "X: doublet and triplet; Y: singlet",
+     "html": "X: doublet and triplet; Y: singlet"
+    },
+    {
+     "option": 2,
+     "text": "X: singlet; Y: singlet",
+     "html": "X: singlet; Y: singlet"
+    },
+    {
+     "option": 3,
+     "text": "X: doublet and triplet; Y: doublet and quintet",
+     "html": "X: doublet and triplet; Y: doublet and quintet"
+    },
+    {
+     "option": 4,
+     "text": "X: singlet; Y: triplet and quartet",
+     "html": "X: singlet; Y: triplet and quartet"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "X: doublet and triplet; Y: doublet and quintet",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Assuming the molecules are static, the <sup>19</sup>F NMR spectra of ClF<sub>3</sub> (X) and ClF<sub>5</sub> (Y) consists of",
+   "answer_html": "X: doublet and triplet; Y: doublet and quintet",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 71,
+   "question_id": "701171",
+   "section": "Part C - Chemical Sciences",
+   "question": "A molybdenum compound A is obtained by the CO displacement reaction of Mo(CO)₆ with PⁱPr₃. A reacts with H₂ to give compound B. Compounds A and B are",
+   "options": [
+    {
+     "option": 1,
+     "text": "[Mo(PⁱPr₃)₆] and [Mo(PⁱPr₃)₅(η²-H₂)]",
+     "html": "[Mo(PⁱPr<sub>3</sub>)<sub>6</sub>] and [Mo(PⁱPr<sub>3</sub>)<sub>5</sub>(η<sup>2</sup>-H<sub>2</sub>)]"
+    },
+    {
+     "option": 2,
+     "text": "[Mo(CO)₃(PⁱPr₃)₂] and [Mo(CO)₃(PⁱPr₃)₂(η²-H₂)]",
+     "html": "[Mo(CO)<sub>3</sub>(PⁱPr<sub>3</sub>)<sub>2</sub>] and [Mo(CO)<sub>3</sub>(PⁱPr<sub>3</sub>)<sub>2</sub>(η<sup>2</sup>-H<sub>2</sub>)]"
+    },
+    {
+     "option": 3,
+     "text": "[Mo(CO)₃(PⁱPr₃)₃] and [Mo(CO)₃(PⁱPr₃)₂(η²-H₂)]",
+     "html": "[Mo(CO)<sub>3</sub>(PⁱPr<sub>3</sub>)<sub>3</sub>] and [Mo(CO)<sub>3</sub>(PⁱPr<sub>3</sub>)<sub>2</sub>(η<sup>2</sup>-H<sub>2</sub>)]"
+    },
+    {
+     "option": 4,
+     "text": "[Mo(CO)₄(PⁱPr₃)₂] and [Mo(CO)₄(PⁱPr₃)(H)₂]",
+     "html": "[Mo(CO)<sub>4</sub>(PⁱPr<sub>3</sub>)<sub>2</sub>] and [Mo(CO)<sub>4</sub>(PⁱPr<sub>3</sub>)(H)<sub>2</sub>]"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "[Mo(CO)₃(PⁱPr₃)₂] and [Mo(CO)₃(PⁱPr₃)₂(η²-H₂)]",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A molybdenum compound A is obtained by the CO displacement reaction of Mo(CO)<sub>6</sub> with PⁱPr<sub>3</sub>. A reacts with H<sub>2</sub> to give compound B. Compounds A and B are",
+   "answer_html": "[Mo(CO)<sub>3</sub>(PⁱPr<sub>3</sub>)<sub>2</sub>] and [Mo(CO)<sub>3</sub>(PⁱPr<sub>3</sub>)<sub>2</sub>(η<sup>2</sup>-H<sub>2</sub>)]",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 72,
+   "question_id": "701172",
+   "section": "Part C - Chemical Sciences",
+   "question": "A chromium carbonyl compound Cr(CO)₆ reacts with NaBH₄ to give A. The Lewis base A reacts with another molecule of Cr(CO)₆ to form compound B with the release of CO. In another reaction, compound A reacts with BH₃ to produce C. Compounds A, B and C, respectively, are",
+   "options": [
+    {
+     "option": 1,
+     "text": "[Cr(CO)₅(BH₄)]⁻, [(CO)₅Cr(BH₄)-Cr(CO)₅]⁻ and [Cr(CO)₄B₂H₇]⁻",
+     "html": "[Cr(CO)<sub>5</sub>(BH<sub>4</sub>)]<sup>−</sup>, [(CO)<sub>5</sub>Cr(BH<sub>4</sub>)-Cr(CO)<sub>5</sub>]<sup>−</sup> and [Cr(CO)<sub>4</sub>B<sub>2</sub>H<sub>7</sub>]<sup>−</sup>"
+    },
+    {
+     "option": 2,
+     "text": "[Cr(CO)₅H]⁻, [(CO)₅Cr-H-Cr(CO)₅]⁻ and [Cr(CO)₄BH₄]⁻",
+     "html": "[Cr(CO)<sub>5</sub>H]<sup>−</sup>, [(CO)<sub>5</sub>Cr-H-Cr(CO)<sub>5</sub>]<sup>−</sup> and [Cr(CO)<sub>4</sub>BH<sub>4</sub>]<sup>−</sup>"
+    },
+    {
+     "option": 3,
+     "text": "[Cr(CO)₅(BH₄)]⁻, [(CO)₅Cr-BH₄-Cr(CO)₅]⁻ and [Cr(CO)₅BH₄]⁻",
+     "html": "[Cr(CO)<sub>5</sub>(BH<sub>4</sub>)]<sup>−</sup>, [(CO)<sub>5</sub>Cr-BH<sub>4</sub>-Cr(CO)<sub>5</sub>]<sup>−</sup> and [Cr(CO)<sub>5</sub>BH<sub>4</sub>]<sup>−</sup>"
+    },
+    {
+     "option": 4,
+     "text": "[Cr(CO)₅H]⁻, [(CO)₄Cr-H-Cr(CO)₆]⁻ and [Cr(CO)₅BH₄]⁻",
+     "html": "[Cr(CO)<sub>5</sub>H]<sup>−</sup>, [(CO)<sub>4</sub>Cr-H-Cr(CO)<sub>6</sub>]<sup>−</sup> and [Cr(CO)<sub>5</sub>BH<sub>4</sub>]<sup>−</sup>"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "[Cr(CO)₅H]⁻, [(CO)₅Cr-H-Cr(CO)₅]⁻ and [Cr(CO)₄BH₄]⁻",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A chromium carbonyl compound Cr(CO)<sub>6</sub> reacts with NaBH<sub>4</sub> to give A. The Lewis base A reacts with another molecule of Cr(CO)<sub>6</sub> to form compound B with the release of CO. In another reaction, compound A reacts with BH<sub>3</sub> to produce C. Compounds A, B and C, respectively, are",
+   "answer_html": "[Cr(CO)<sub>5</sub>H]<sup>−</sup>, [(CO)<sub>5</sub>Cr-H-Cr(CO)<sub>5</sub>]<sup>−</sup> and [Cr(CO)<sub>4</sub>BH<sub>4</sub>]<sup>−</sup>",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 73,
+   "question_id": "701173",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the following statements regarding the electronic spectra of lanthanide complexes. A. They exhibit fewer absorption bands due to a small number of microstates. B. Their spectra are dependent on coordination number and geometry. C. Molar extinction coefficients (ε) are smaller compared to transition metal complexes. D. Their absorption bands are sharp due to weak vibronic coupling. E. Ligand field effects are negligible. The option with correct statements is",
+   "options": [
+    {
+     "option": 1,
+     "text": "A, B, D only",
+     "html": "A, B, D only"
+    },
+    {
+     "option": 2,
+     "text": "A, C, D only",
+     "html": "A, C, D only"
+    },
+    {
+     "option": 3,
+     "text": "C, D, E only",
+     "html": "C, D, E only"
+    },
+    {
+     "option": 4,
+     "text": "B, C, E only",
+     "html": "B, C, E only"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "C, D, E only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Consider the following statements regarding the electronic spectra of lanthanide complexes. A. They exhibit fewer absorption bands due to a small number of microstates. B. Their spectra are dependent on coordination number and geometry. C. Molar extinction coefficients (ε) are smaller compared to transition metal complexes. D. Their absorption bands are sharp due to weak vibronic coupling. E. Ligand field effects are negligible. The option with correct statements is",
+   "answer_html": "C, D, E only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 74,
+   "question_id": "701174",
+   "section": "Part C - Chemical Sciences",
+   "question": "The ground state term, Lande factor (g), and the calculated magnetic moment (μcalc) for Pr³⁺ (atomic number = 59) are",
+   "options": [
+    {
+     "option": 1,
+     "text": "³H₄, 0.80, 2.68",
+     "html": "<sup>3</sup>H<sub>4</sub>, 0.80, 2.68"
+    },
+    {
+     "option": 2,
+     "text": "³H₄, 0.80, 3.58",
+     "html": "<sup>3</sup>H<sub>4</sub>, 0.80, 3.58"
+    },
+    {
+     "option": 3,
+     "text": "⁵I₄, 1.33, 2.68",
+     "html": "<sup>5</sup>I<sub>4</sub>, 1.33, 2.68"
+    },
+    {
+     "option": 4,
+     "text": "⁶H₅/₂, 1.33, 3.58",
+     "html": "<sup>6</sup>H<sub>5</sub>/<sub>2</sub>, 1.33, 3.58"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "³H₄, 0.80, 3.58",
+   "explanation": "Pr³⁺ is 4f²: ground term ³H₄, g = 4/5 = 0.80, μ = g√(J(J+1)) = 0.8√20 = 3.58 μB.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The ground state term, Lande factor (g), and the calculated magnetic moment (μcalc) for Pr<sup>3+</sup> (atomic number = 59) are",
+   "answer_html": "<sup>3</sup>H<sub>4</sub>, 0.80, 3.58",
+   "explanation_html": "Pr<sup>3+</sup> is 4f<sup>2</sup>: ground term <sup>3</sup>H<sub>4</sub>, g = 4/5 = 0.80, μ = g√(J(J+1)) = 0.8√20 = 3.58 μB.",
+   "equation_images": []
+  },
+  {
+   "question_number": 75,
+   "question_id": "701175",
+   "section": "Part C - Chemical Sciences",
+   "question": "Match the correct set of IR bands to the given compounds (Cp = C₅H₅, Cp* = C₅Me₅). a) Cp₂Ti(CO)₂; b) CpCp*Ti(CO)₂; c) Cp*₂Ti(CO)₂. i) 1979 and 1897 cm⁻¹; ii) 1956 and 1875 cm⁻¹; iii) 1930 and 1850 cm⁻¹",
+   "options": [
+    {
+     "option": 1,
+     "text": "a-ii, b-iii, c-i",
+     "html": "a-ii, b-iii, c-i"
+    },
+    {
+     "option": 2,
+     "text": "a-iii, b-i, c-ii",
+     "html": "a-iii, b-i, c-ii"
+    },
+    {
+     "option": 3,
+     "text": "a-i, b-iii, c-ii",
+     "html": "a-i, b-iii, c-ii"
+    },
+    {
+     "option": 4,
+     "text": "a-i, b-ii, c-iii",
+     "html": "a-i, b-ii, c-iii"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "a-i, b-ii, c-iii",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Match the correct set of IR bands to the given compounds (Cp = C<sub>5</sub>H<sub>5</sub>, Cp* = C<sub>5</sub>Me<sub>5</sub>). a) Cp<sub>2</sub>Ti(CO)<sub>2</sub>; b) CpCp*Ti(CO)<sub>2</sub>; c) Cp*<sub>2</sub>Ti(CO)<sub>2</sub>. i) 1979 and 1897 cm<sup>−1</sup>; ii) 1956 and 1875 cm<sup>−1</sup>; iii) 1930 and 1850 cm<sup>−1</sup>",
+   "answer_html": "a-i, b-ii, c-iii",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 76,
+   "question_id": "701176",
+   "section": "Part C - Chemical Sciences",
+   "question": "Match the given metal species in List I with the corresponding properties in List II. List I: a. [Co(H₂O)₆]²⁺; b. [Cr(H₂O)₆]³⁺; c. NiCl₂(PPh₃)₂; d. Pd(PPh₃)₄. List II: i. magnetic moment higher than spin-only value and weak JT distortion; ii. spin-only magnetic moment and absence of JT distortion; iii. paramagnetic and tetrahedral; iv. diamagnetic and tetrahedral. The correct option is",
+   "options": [
+    {
+     "option": 1,
+     "text": "a – ii, b – iii, c – i, d – iv",
+     "html": "a – ii, b – iii, c – i, d – iv"
+    },
+    {
+     "option": 2,
+     "text": "a – i, b – ii, c – iii, d – iv",
+     "html": "a – i, b – ii, c – iii, d – iv"
+    },
+    {
+     "option": 3,
+     "text": "a – iii, b – ii, c – iv, d – i",
+     "html": "a – iii, b – ii, c – iv, d – i"
+    },
+    {
+     "option": 4,
+     "text": "a – i, b – iv, c – ii, d – iii",
+     "html": "a – i, b – iv, c – ii, d – iii"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "a – i, b – ii, c – iii, d – iv",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Match the given metal species in List I with the corresponding properties in List II. List I: a. [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>; b. [Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>; c. NiCl<sub>2</sub>(PPh<sub>3</sub>)<sub>2</sub>; d. Pd(PPh<sub>3</sub>)<sub>4</sub>. List II: i. magnetic moment higher than spin-only value and weak JT distortion; ii. spin-only magnetic moment and absence of JT distortion; iii. paramagnetic and tetrahedral; iv. diamagnetic and tetrahedral. The correct option is",
+   "answer_html": "a – i, b – ii, c – iii, d – iv",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 77,
+   "question_id": "701177",
+   "section": "Part C - Chemical Sciences",
+   "question": "A mixture of CaO and CaCO₃ is analyzed using thermogravimetry (TG) technique. The TG curve of the sample indicates that there is a mass change from 155.2 mg to 125.3 mg. The percentage of CaCO₃ in the mixture is close to",
+   "options": [
+    {
+     "option": 1,
+     "text": "54.2%",
+     "html": "54.2%"
+    },
+    {
+     "option": 2,
+     "text": "27.1%",
+     "html": "27.1%"
+    },
+    {
+     "option": 3,
+     "text": "43.8%",
+     "html": "43.8%"
+    },
+    {
+     "option": 4,
+     "text": "29.9%",
+     "html": "29.9%"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "43.8%",
+   "explanation": "Mass lost = CO₂ = 155.2 − 125.3 = 29.9 mg → CaCO₃ = 29.9 × 100/44 = 67.95 mg → 43.8 % of 155.2 mg.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A mixture of CaO and CaCO<sub>3</sub> is analyzed using thermogravimetry (TG) technique. The TG curve of the sample indicates that there is a mass change from 155.2 mg to 125.3 mg. The percentage of CaCO<sub>3</sub> in the mixture is close to",
+   "answer_html": "43.8%",
+   "explanation_html": "Mass lost = CO<sub>2</sub> = 155.2 − 125.3 = 29.9 mg → CaCO<sub>3</sub> = 29.9 × 100/44 = 67.95 mg → 43.8 % of 155.2 mg.",
+   "equation_images": []
+  },
+  {
+   "question_number": 78,
+   "question_id": "701178",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the following statements regarding the magnetic properties of lanthanide ions. A. Observed magnetic moments are highly dependent on the ligand field. B. Only ground J state is populated. C. Spin-orbit couplings are in the order of ~1000 cm⁻¹ while the ligand field effects are only about ~100 cm⁻¹. D. The spin-only formula cannot be used to calculate the magnetic moment of f⁷ configuration. The option showing the correct statements is",
+   "options": [
+    {
+     "option": 1,
+     "text": "A and B only",
+     "html": "A and B only"
+    },
+    {
+     "option": 2,
+     "text": "B and C only",
+     "html": "B and C only"
+    },
+    {
+     "option": 3,
+     "text": "A and D only",
+     "html": "A and D only"
+    },
+    {
+     "option": 4,
+     "text": "C and D only",
+     "html": "C and D only"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "B and C only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Consider the following statements regarding the magnetic properties of lanthanide ions. A. Observed magnetic moments are highly dependent on the ligand field. B. Only ground J state is populated. C. Spin-orbit couplings are in the order of ~1000 cm<sup>−1</sup> while the ligand field effects are only about ~100 cm<sup>−1</sup>. D. The spin-only formula cannot be used to calculate the magnetic moment of f<sup>7</sup> configuration. The option showing the correct statements is",
+   "answer_html": "B and C only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 79,
+   "question_id": "701179",
+   "section": "Part C - Chemical Sciences",
+   "question": "Consider the following reactions: A. ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + P; B. [¹²⁵₅₂Te]* → ¹²⁵₅₂Te + Q; C. ¹⁴₆C → ¹⁴₇N + R; D. ²³₁₂Mg → ²³₁₁Na + S. The correct option for P, Q, R and S is",
+   "options": [
+    {
+     "option": 1,
+     "text": "P = ⁴₂He, Q = γ, R = ⁰₋₁e, S = ⁰₁e",
+     "html": "P = <sup>4</sup><sub>2</sub>He, Q = γ, R = <sup>0</sup>₋<sub>1</sub>e, S = <sup>0</sup><sub>1</sub>e"
+    },
+    {
+     "option": 2,
+     "text": "P = ⁰₁e, Q = ⁰₋₁e, R = γ, S = ⁴₂He",
+     "html": "P = <sup>0</sup><sub>1</sub>e, Q = <sup>0</sup>₋<sub>1</sub>e, R = γ, S = <sup>4</sup><sub>2</sub>He"
+    },
+    {
+     "option": 3,
+     "text": "P = ⁰₋₁e, Q = ⁰₁e, R = ⁴₂He, S = γ",
+     "html": "P = <sup>0</sup>₋<sub>1</sub>e, Q = <sup>0</sup><sub>1</sub>e, R = <sup>4</sup><sub>2</sub>He, S = γ"
+    },
+    {
+     "option": 4,
+     "text": "P = ⁴₂He, Q = γ, R = ⁰₁e, S = ⁰₋₁e",
+     "html": "P = <sup>4</sup><sub>2</sub>He, Q = γ, R = <sup>0</sup><sub>1</sub>e, S = <sup>0</sup>₋<sub>1</sub>e"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "P = ⁴₂He, Q = γ, R = ⁰₋₁e, S = ⁰₁e",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Consider the following reactions: A. <sup>210</sup><sub>84</sub>Po → <sup>206</sup><sub>82</sub>Pb + P; B. [<sup>125</sup><sub>52</sub>Te]* → <sup>125</sup><sub>52</sub>Te + Q; C. <sup>14</sup><sub>6</sub>C → <sup>14</sup><sub>7</sub>N + R; D. <sup>23</sup><sub>12</sub>Mg → <sup>23</sup><sub>11</sub>Na + S. The correct option for P, Q, R and S is",
+   "answer_html": "P = <sup>4</sup><sub>2</sub>He, Q = γ, R = <sup>0</sup>₋<sub>1</sub>e, S = <sup>0</sup><sub>1</sub>e",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 80,
+   "question_id": "701180",
+   "section": "Part C - Chemical Sciences",
+   "question": "The option showing the correct statements about radioactive decay is: A. All radioactive processes are 1st order; B. Radioactive decay is dependent on temperature; C. Activation energy of a radioactive process is zero; D. The rate of decay depends on the amount of radioactive materials",
+   "options": [
+    {
+     "option": 1,
+     "text": "A, B, and D only",
+     "html": "A, B, and D only"
+    },
+    {
+     "option": 2,
+     "text": "A, C and D only",
+     "html": "A, C and D only"
+    },
+    {
+     "option": 3,
+     "text": "B, C and D only",
+     "html": "B, C and D only"
+    },
+    {
+     "option": 4,
+     "text": "A, B, and C only",
+     "html": "A, B, and C only"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "A, C and D only",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The option showing the correct statements about radioactive decay is: A. All radioactive processes are 1st order; B. Radioactive decay is dependent on temperature; C. Activation energy of a radioactive process is zero; D. The rate of decay depends on the amount of radioactive materials",
+   "answer_html": "A, C and D only",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 81,
+   "question_id": "701181",
+   "section": "Part C - Chemical Sciences",
+   "question": "The conformation of the reactant that gives (E)-1,2-diphenyl-1-propene in the following reaction is (reactant: a 1,2-diphenylpropyl-1-trimethylammonium bromide, Me/Ph/NMe₃⁺ stereocentres drawn; reagent NaOEt; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Conformation 1",
+     "html": "Conformation 1"
+    },
+    {
+     "option": 2,
+     "text": "Conformation 2",
+     "html": "Conformation 2"
+    },
+    {
+     "option": 3,
+     "text": "Conformation 3",
+     "html": "Conformation 3"
+    },
+    {
+     "option": 4,
+     "text": "Conformation 4",
+     "html": "Conformation 4"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Conformation 3",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q081_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 81 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The conformation of the reactant that gives (E)-1,2-diphenyl-1-propene in the following reaction is (reactant: a 1,2-diphenylpropyl-1-trimethylammonium bromide, Me/Ph/NMe<sub>3</sub><sup>+</sup> stereocentres drawn; reagent NaOEt; structures shown)",
+   "answer_html": "Conformation 3",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 82,
+   "question_id": "701182",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (substrate: a bromo-substituted hydroxy-cyclopentane with CH₃ and Br stereocentres; NaOEt then NaBH₄; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Product 3",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q082_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 82 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (substrate: a bromo-substituted hydroxy-cyclopentane with CH<sub>3</sub> and Br stereocentres; NaOEt then NaBH<sub>4</sub>; structures shown)",
+   "answer_html": "Product 3",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 83,
+   "question_id": "701183",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction sequence is (substrate: limonene-type diene; 1. Thexylborane (1 equiv); 2. AcOH (1 equiv); 3. H₂O₂, NaOH; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "Product 1",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q083_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 83 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction sequence is (substrate: limonene-type diene; 1. Thexylborane (1 equiv); 2. AcOH (1 equiv); 3. H<sub>2</sub>O<sub>2</sub>, NaOH; structures shown)",
+   "answer_html": "Product 1",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 84,
+   "question_id": "701184",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct sequence of reagents to effect the following transformation is (divinyl/diallyl-type sulfide to a long-chain unsaturated aldehyde; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "i. heat; ii. n-BuLi; iii. n-BuBr; iv. HgCl₂, H₂O",
+     "html": "i. heat; ii. n-BuLi; iii. n-BuBr; iv. HgCl<sub>2</sub>, H<sub>2</sub>O"
+    },
+    {
+     "option": 2,
+     "text": "i. n-BuLi; ii. n-BuBr; iii. heat; iv. HgCl₂, H₂O",
+     "html": "i. n-BuLi; ii. n-BuBr; iii. heat; iv. HgCl<sub>2</sub>, H<sub>2</sub>O"
+    },
+    {
+     "option": 3,
+     "text": "i. heat; ii. HgCl₂, H₂O; iii. n-BuLi; iv. n-BuBr",
+     "html": "i. heat; ii. HgCl<sub>2</sub>, H<sub>2</sub>O; iii. n-BuLi; iv. n-BuBr"
+    },
+    {
+     "option": 4,
+     "text": "i. n-BuLi; ii. n-BuBr; iii. HgCl₂, H₂O; iv. Heat",
+     "html": "i. n-BuLi; ii. n-BuBr; iii. HgCl<sub>2</sub>, H<sub>2</sub>O; iv. Heat"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "i. n-BuLi; ii. n-BuBr; iii. heat; iv. HgCl₂, H₂O",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q084_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 84 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct sequence of reagents to effect the following transformation is (divinyl/diallyl-type sulfide to a long-chain unsaturated aldehyde; structures shown)",
+   "answer_html": "i. n-BuLi; ii. n-BuBr; iii. heat; iv. HgCl<sub>2</sub>, H<sub>2</sub>O",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 85,
+   "question_id": "701185",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (isoquinoline; HCl then Br₂, PhNO₂, heat; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "5-Bromoisoquinoline (Br on the benzo ring, C-5)",
+     "html": "5-Bromoisoquinoline (Br on the benzo ring, C-5)"
+    },
+    {
+     "option": 2,
+     "text": "7-Bromoisoquinoline (Br on the benzo ring, C-7)",
+     "html": "7-Bromoisoquinoline (Br on the benzo ring, C-7)"
+    },
+    {
+     "option": 3,
+     "text": "4-Bromoisoquinoline",
+     "html": "4-Bromoisoquinoline"
+    },
+    {
+     "option": 4,
+     "text": "1-Bromoisoquinoline",
+     "html": "1-Bromoisoquinoline"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "4-Bromoisoquinoline",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q085_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 85 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (isoquinoline; HCl then Br<sub>2</sub>, PhNO<sub>2</sub>, heat; structures shown)",
+   "answer_html": "4-Bromoisoquinoline",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 86,
+   "question_id": "701186",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct statement about the following reaction is (a vinylcyclopropane-type divinylcyclopropane heated to give cycloheptadiene A or the isomeric bicyclic product B; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "A is formed as major product via a chair-like transition state",
+     "html": "A is formed as major product via a chair-like transition state"
+    },
+    {
+     "option": 2,
+     "text": "B is formed as major product via a chair-like transition state",
+     "html": "B is formed as major product via a chair-like transition state"
+    },
+    {
+     "option": 3,
+     "text": "A is formed as major product via a boat-like transition state",
+     "html": "A is formed as major product via a boat-like transition state"
+    },
+    {
+     "option": 4,
+     "text": "B is formed as major product via a boat-like transition state",
+     "html": "B is formed as major product via a boat-like transition state"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "A is formed as major product via a boat-like transition state",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q086_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 86 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct statement about the following reaction is (a vinylcyclopropane-type divinylcyclopropane heated to give cycloheptadiene A or the isomeric bicyclic product B; structures shown)",
+   "answer_html": "A is formed as major product via a boat-like transition state",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 87,
+   "question_id": "701187",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct catalyst for conversion of acetophenone to (S)-1-phenylethanol under high pressure of hydrogen is [DPEN = 1,2-diphenyl-1,2-ethylenediamine]",
+   "options": [
+    {
+     "option": 1,
+     "text": "[(S)-BINAP]RuCl₂",
+     "html": "[(S)-BINAP]RuCl<sub>2</sub>"
+    },
+    {
+     "option": 2,
+     "text": "[(R)-BINAP]RuCl₂",
+     "html": "[(R)-BINAP]RuCl<sub>2</sub>"
+    },
+    {
+     "option": 3,
+     "text": "[(S)-BINAP][(S,S)-DPEN]RuCl₂/t-BuOK",
+     "html": "[(S)-BINAP][(S,S)-DPEN]RuCl<sub>2</sub>/t-BuOK"
+    },
+    {
+     "option": 4,
+     "text": "[(R)-BINAP][(R,R)-DPEN]RuCl₂/t-BuOK",
+     "html": "[(R)-BINAP][(R,R)-DPEN]RuCl<sub>2</sub>/t-BuOK"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "[(R)-BINAP][(R,R)-DPEN]RuCl₂/t-BuOK",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The correct catalyst for conversion of acetophenone to (S)-1-phenylethanol under high pressure of hydrogen is [DPEN = 1,2-diphenyl-1,2-ethylenediamine]",
+   "answer_html": "[(R)-BINAP][(R,R)-DPEN]RuCl<sub>2</sub>/t-BuOK",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 88,
+   "question_id": "701188",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct reagent to effect the following transformation is (allyl ester of a lactate–alanine depsipeptide bearing NHBoc converted to the free carboxylic acid; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "6N HCl",
+     "html": "6N HCl"
+    },
+    {
+     "option": 2,
+     "text": "1N NaOH",
+     "html": "1N NaOH"
+    },
+    {
+     "option": 3,
+     "text": "Morpholine, Pd(PPh₃)₄",
+     "html": "Morpholine, Pd(PPh<sub>3</sub>)<sub>4</sub>"
+    },
+    {
+     "option": 4,
+     "text": "CF₃CO₂H",
+     "html": "CF<sub>3</sub>CO<sub>2</sub>H"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Morpholine, Pd(PPh₃)₄",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q088_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 88 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct reagent to effect the following transformation is (allyl ester of a lactate–alanine depsipeptide bearing NHBoc converted to the free carboxylic acid; structures shown)",
+   "answer_html": "Morpholine, Pd(PPh<sub>3</sub>)<sub>4</sub>",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 89,
+   "question_id": "701189",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct set of reagents to effect the following transformation is (a diol, 1° alcohol selectively oxidised to the aldehyde while the 2° alcohol is retained; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "TEMPO, NCS, CH₂Cl₂/H₂O (pH 8.6)",
+     "html": "TEMPO, NCS, CH<sub>2</sub>Cl<sub>2</sub>/H<sub>2</sub>O (pH 8.6)"
+    },
+    {
+     "option": 2,
+     "text": "MnO₂, acetone",
+     "html": "MnO<sub>2</sub>, acetone"
+    },
+    {
+     "option": 3,
+     "text": "CrO₃, H₂SO₄, H₂O-acetone",
+     "html": "CrO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub>, H<sub>2</sub>O-acetone"
+    },
+    {
+     "option": 4,
+     "text": "TEMPO (cat.), NaOCl (cat.), NaClO₂, toluene/phosphate buffer pH 6.8",
+     "html": "TEMPO (cat.), NaOCl (cat.), NaClO<sub>2</sub>, toluene/phosphate buffer pH 6.8"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "TEMPO, NCS, CH₂Cl₂/H₂O (pH 8.6)",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q089_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 89 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct set of reagents to effect the following transformation is (a diol, 1° alcohol selectively oxidised to the aldehyde while the 2° alcohol is retained; structures shown)",
+   "answer_html": "TEMPO, NCS, CH<sub>2</sub>Cl<sub>2</sub>/H<sub>2</sub>O (pH 8.6)",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 90,
+   "question_id": "701190",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (an allylic alcohol treated with 2-nitrophenyl/4-nitrophenyl selenocyanate and n-Bu₃P; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1 (allylic nitrile, endocyclic alkene)",
+     "html": "Product 1 (allylic nitrile, endocyclic alkene)"
+    },
+    {
+     "option": 2,
+     "text": "Product 2 (exocyclic alkene bearing aryl selenide)",
+     "html": "Product 2 (exocyclic alkene bearing aryl selenide)"
+    },
+    {
+     "option": 3,
+     "text": "Product 3 (exocyclic alkene bearing nitrile)",
+     "html": "Product 3 (exocyclic alkene bearing nitrile)"
+    },
+    {
+     "option": 4,
+     "text": "Product 4 (allylic aryl selenide, endocyclic alkene)",
+     "html": "Product 4 (allylic aryl selenide, endocyclic alkene)"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "Product 4 (allylic aryl selenide, endocyclic alkene)",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q090_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 90 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (an allylic alcohol treated with 2-nitrophenyl/4-nitrophenyl selenocyanate and n-Bu<sub>3</sub>P; structures shown)",
+   "answer_html": "Product 4 (allylic aryl selenide, endocyclic alkene)",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 91,
+   "question_id": "701191",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (a phenol-tethered polyene epoxide, FeCl₃·6H₂O, MeNO₂, 25 °C; four tetracyclic chromane-type structures with differing ring-fusion stereochemistry shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Product 3",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q091_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 91 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (a phenol-tethered polyene epoxide, FeCl<sub>3</sub>·6H<sub>2</sub>O, MeNO<sub>2</sub>, 25 °C; four tetracyclic chromane-type structures with differing ring-fusion stereochemistry shown)",
+   "answer_html": "Product 3",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 92,
+   "question_id": "701192",
+   "section": "Part C - Chemical Sciences",
+   "question": "The slope of the Hammett plot (ρ) of log kX/kH against the substituent constant (σ) for the reactions A and B will, respectively, be. Reaction A: X-C₆H₄ (substituted benzene) + CH₃Cl, anhyd. AlCl₃ → X-C₆H₄-CH₃. Reaction B: X-C₆H₄-CHO + H⁺/KCN → X-C₆H₄-CH(OH)CN",
+   "options": [
+    {
+     "option": 1,
+     "text": "negative and positive",
+     "html": "negative and positive"
+    },
+    {
+     "option": 2,
+     "text": "negative and negative",
+     "html": "negative and negative"
+    },
+    {
+     "option": 3,
+     "text": "positive and negative",
+     "html": "positive and negative"
+    },
+    {
+     "option": 4,
+     "text": "positive and positive",
+     "html": "positive and positive"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "negative and positive",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q092_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 92 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The slope of the Hammett plot (ρ) of log kX/kH against the substituent constant (σ) for the reactions A and B will, respectively, be. Reaction A: X-C<sub>6</sub>H<sub>4</sub> (substituted benzene) + CH<sub>3</sub>Cl, anhyd. AlCl<sub>3</sub> → X-C<sub>6</sub>H<sub>4</sub>-CH<sub>3</sub>. Reaction B: X-C<sub>6</sub>H<sub>4</sub>-CHO + H<sup>+</sup>/KCN → X-C<sub>6</sub>H<sub>4</sub>-CH(OH)CN",
+   "answer_html": "negative and positive",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 93,
+   "question_id": "701193",
+   "section": "Part C - Chemical Sciences",
+   "question": "The correct match of the labelled protons for ethyl vinyl ether (CH₂=CH–OEt; Hₐ on the carbon bearing OEt, Hb and Hc on the terminal CH₂) in Column P with their chemical shift in Column Q is. Column P: A. Hₐ; B. Hb; C. Hc. Column Q: i. 6.45 (dd, J = 13, 7 Hz); ii. 4.05 (dd, J = 7, 2 Hz); iii. 4.20 (dd, J = 13, 2 Hz)",
+   "options": [
+    {
+     "option": 1,
+     "text": "A – i; B – iii; C – ii",
+     "html": "A – i; B – iii; C – ii"
+    },
+    {
+     "option": 2,
+     "text": "A – i; B – ii; C – iii",
+     "html": "A – i; B – ii; C – iii"
+    },
+    {
+     "option": 3,
+     "text": "A – iii; B – i; C – ii",
+     "html": "A – iii; B – i; C – ii"
+    },
+    {
+     "option": 4,
+     "text": "A – ii; B – i; C – iii",
+     "html": "A – ii; B – i; C – iii"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "A – i; B – ii; C – iii",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q093_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 93 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The correct match of the labelled protons for ethyl vinyl ether (CH<sub>2</sub>=CH–OEt; Hₐ on the carbon bearing OEt, Hb and Hc on the terminal CH<sub>2</sub>) in Column P with their chemical shift in Column Q is. Column P: A. Hₐ; B. Hb; C. Hc. Column Q: i. 6.45 (dd, J = 13, 7 Hz); ii. 4.05 (dd, J = 7, 2 Hz); iii. 4.20 (dd, J = 13, 2 Hz)",
+   "answer_html": "A – i; B – ii; C – iii",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 94,
+   "question_id": "701194",
+   "section": "Part C - Chemical Sciences",
+   "question": "The intermediate involved in the following transformation is (an ortho-(2-methylbutyl)phenyl azide heated to give a 2-ethyl-2-methylindoline; structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Intermediate 1 (zwitterionic aryl-NH–N₂⁺ species)",
+     "html": "Intermediate 1 (zwitterionic aryl-NH–N<sub>2</sub><sup>+</sup> species)"
+    },
+    {
+     "option": 2,
+     "text": "Intermediate 2 (aryl nitrene)",
+     "html": "Intermediate 2 (aryl nitrene)"
+    },
+    {
+     "option": 3,
+     "text": "Intermediate 3 (cyclic triazoline)",
+     "html": "Intermediate 3 (cyclic triazoline)"
+    },
+    {
+     "option": 4,
+     "text": "Intermediate 4 (ortho-quinoid imine)",
+     "html": "Intermediate 4 (ortho-quinoid imine)"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Intermediate 2 (aryl nitrene)",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q094_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 94 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The intermediate involved in the following transformation is (an ortho-(2-methylbutyl)phenyl azide heated to give a 2-ethyl-2-methylindoline; structures shown)",
+   "answer_html": "Intermediate 2 (aryl nitrene)",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 95,
+   "question_id": "701195",
+   "section": "Part C - Chemical Sciences",
+   "question": "The most stable conformation of the following compound (1,3,5-tri-tert-butyl-1,3,5-triazacyclohexane) is",
+   "options": [
+    {
+     "option": 1,
+     "text": "Conformation 1",
+     "html": "Conformation 1"
+    },
+    {
+     "option": 2,
+     "text": "Conformation 2",
+     "html": "Conformation 2"
+    },
+    {
+     "option": 3,
+     "text": "Conformation 3",
+     "html": "Conformation 3"
+    },
+    {
+     "option": 4,
+     "text": "Conformation 4",
+     "html": "Conformation 4"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Conformation 2",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q095_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 95 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The most stable conformation of the following compound (1,3,5-tri-tert-butyl-1,3,5-triazacyclohexane) is",
+   "answer_html": "Conformation 2",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 96,
+   "question_id": "701196",
+   "section": "Part C - Chemical Sciences",
+   "question": "In the presence of single electron transfer reagent, SmI₂, the major product formed in the following reaction (aryl cyclopropyl ketone, 2,2-dimethyl, with phenylacetylene, SmI₂, THF, 55 °C) is",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "Product 1",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q096_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 96 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "In the presence of single electron transfer reagent, SmI<sub>2</sub>, the major product formed in the following reaction (aryl cyclopropyl ketone, 2,2-dimethyl, with phenylacetylene, SmI<sub>2</sub>, THF, 55 °C) is",
+   "answer_html": "Product 1",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 97,
+   "question_id": "701197",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (2-(3-methylbut-2-enyl-type) alkenyl phenol, Pd(OCOCF₃)₂ (10 mol%), O₂, pyridine; four oxacyclic products shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "Product 1",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q097_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 97 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (2-(3-methylbut-2-enyl-type) alkenyl phenol, Pd(OCOCF<sub>3</sub>)<sub>2</sub> (10 mol%), O<sub>2</sub>, pyridine; four oxacyclic products shown)",
+   "answer_html": "Product 1",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 98,
+   "question_id": "701198",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (4-methoxy-1-naphthoic acid, Li, liq. NH₃, THF, then NH₄Cl; four dihydro/tetrahydro structures shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "Product 1",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q098_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 98 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (4-methoxy-1-naphthoic acid, Li, liq. NH<sub>3</sub>, THF, then NH<sub>4</sub>Cl; four dihydro/tetrahydro structures shown)",
+   "answer_html": "Product 1",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 99,
+   "question_id": "701199",
+   "section": "Part C - Chemical Sciences",
+   "question": "For the following transformation (a 4-tert-butylcyclohexanone-oxime bearing an α-chloro substituent converted to the α-cyano oxime with NaCN, Et₃N, DMSO; structures shown), the product is formed through",
+   "options": [
+    {
+     "option": 1,
+     "text": "an SN2 reaction",
+     "html": "an SN2 reaction"
+    },
+    {
+     "option": 2,
+     "text": "an SN1 reaction",
+     "html": "an SN1 reaction"
+    },
+    {
+     "option": 3,
+     "text": "a 1,2-elimination followed by a 1,4-addition reaction",
+     "html": "a 1,2-elimination followed by a 1,4-addition reaction"
+    },
+    {
+     "option": 4,
+     "text": "a 1,4-elimination followed by a 1,4-addition reaction",
+     "html": "a 1,4-elimination followed by a 1,4-addition reaction"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "a 1,4-elimination followed by a 1,4-addition reaction",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q099_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 99 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "For the following transformation (a 4-tert-butylcyclohexanone-oxime bearing an α-chloro substituent converted to the α-cyano oxime with NaCN, Et<sub>3</sub>N, DMSO; structures shown), the product is formed through",
+   "answer_html": "a 1,4-elimination followed by a 1,4-addition reaction",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 100,
+   "question_id": "701200",
+   "section": "Part C - Chemical Sciences",
+   "question": "The major product formed in the following reaction is (a bicyclic enedione ester treated with (i-PrO)₃Al, i-PrOH; four reduction products shown)",
+   "options": [
+    {
+     "option": 1,
+     "text": "Product 1",
+     "html": "Product 1"
+    },
+    {
+     "option": 2,
+     "text": "Product 2",
+     "html": "Product 2"
+    },
+    {
+     "option": 3,
+     "text": "Product 3",
+     "html": "Product 3"
+    },
+    {
+     "option": 4,
+     "text": "Product 4",
+     "html": "Product 4"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "Product 3",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q100_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 100 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The major product formed in the following reaction is (a bicyclic enedione ester treated with (i-PrO)<sub>3</sub>Al, i-PrOH; four reduction products shown)",
+   "answer_html": "Product 3",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 101,
+   "question_id": "701201",
+   "section": "Part C - Chemical Sciences",
+   "question": "The expression for d-orbitals with n = 3, l = 2 and m = ±2 is ψ₃₂±₂ = N R′(r) r² sin²θ e^(±2iφ), where N is a constant. r, θ, φ are spherical polar co-ordinates. R′(r) is a function of r. The orbital generated from a linear combination of ψ₃₂₂ and ψ₃₂₋₂ orbitals, (1/i)(ψ₃₂₂ − ψ₃₂₋₂), is",
+   "options": [
+    {
+     "option": 1,
+     "text": "d_z²",
+     "html": "d_z<sup>2</sup>"
+    },
+    {
+     "option": 2,
+     "text": "d_xy",
+     "html": "d_xy"
+    },
+    {
+     "option": 3,
+     "text": "d_yz",
+     "html": "d_yz"
+    },
+    {
+     "option": 4,
+     "text": "d_zx",
+     "html": "d_zx"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "d_xy",
+   "explanation": "(ψ₃₂₂ − ψ₃₂₋₂)/i ∝ sin²θ sin 2φ ∝ xy, i.e. the d_xy orbital.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The expression for d-orbitals with n = 3, l = 2 and m = ±2 is ψ<sub>32</sub>±<sub>2</sub> = N R′(r) r<sup>2</sup> sin<sup>2</sup>θ e^(±2iφ), where N is a constant. r, θ, φ are spherical polar co-ordinates. R′(r) is a function of r. The orbital generated from a linear combination of ψ<sub>322</sub> and ψ<sub>32</sub>₋<sub>2</sub> orbitals, (1/i)(ψ<sub>322</sub> − ψ<sub>32</sub>₋<sub>2</sub>), is",
+   "answer_html": "d_xy",
+   "explanation_html": "(ψ<sub>322</sub> − ψ<sub>32</sub>₋<sub>2</sub>)/i ∝ sin<sup>2</sup>θ sin 2φ ∝ xy, i.e. the d_xy orbital.",
+   "equation_images": []
+  },
+  {
+   "question_number": 102,
+   "question_id": "701202",
+   "section": "Part C - Chemical Sciences",
+   "question": "A particle incident from the region x < 0 is under a potential barrier with finite height V₀ and finite width L, as in the diagrams. When the total energy (E) of the incident particle is less than V₀, the correct plot of the probability density (|ψ(x)|²) with distance (x) is",
+   "options": [
+    {
+     "option": 1,
+     "text": "Plot 1",
+     "html": "Plot 1"
+    },
+    {
+     "option": 2,
+     "text": "Plot 2",
+     "html": "Plot 2"
+    },
+    {
+     "option": 3,
+     "text": "Plot 3",
+     "html": "Plot 3"
+    },
+    {
+     "option": 4,
+     "text": "Plot 4",
+     "html": "Plot 4"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "Plot 2",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q102_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 102 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "A particle incident from the region x &lt; 0 is under a potential barrier with finite height V<sub>0</sub> and finite width L, as in the diagrams. When the total energy (E) of the incident particle is less than V<sub>0</sub>, the correct plot of the probability density (|ψ(x)|<sup>2</sup>) with distance (x) is",
+   "answer_html": "Plot 2",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 103,
+   "question_id": "701203",
+   "section": "Part C - Chemical Sciences",
+   "question": "A particle, confined in a one-dimensional box between x=0 to x=L, is perturbed by a constant potential V on the left half of the box (x=0 to x=L/2) and by V/3 on the right half (x=L/2 to x=L). The first-order perturbation correction to the ground state energy is",
+   "options": [
+    {
+     "option": 1,
+     "text": "V/2",
+     "html": "V/2"
+    },
+    {
+     "option": 2,
+     "text": "2V/3",
+     "html": "2V/3"
+    },
+    {
+     "option": 3,
+     "text": "3V/4",
+     "html": "3V/4"
+    },
+    {
+     "option": 4,
+     "text": "3V/2",
+     "html": "3V/2"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "2V/3",
+   "explanation": "The ground state density is symmetric so each half has probability ½: E¹ = ½V + ½(V/3) = 2V/3.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A particle, confined in a one-dimensional box between x=0 to x=L, is perturbed by a constant potential V on the left half of the box (x=0 to x=L/2) and by V/3 on the right half (x=L/2 to x=L). The first-order perturbation correction to the ground state energy is",
+   "answer_html": "2V/3",
+   "explanation_html": "The ground state density is symmetric so each half has probability ½: E<sup>1</sup> = ½V + ½(V/3) = 2V/3.",
+   "equation_images": []
+  },
+  {
+   "question_number": 104,
+   "question_id": "701204",
+   "section": "Part C - Chemical Sciences",
+   "question": "The total number electronic transitions between triplet D and triplet F multiplets due to spin-orbit coupling is",
+   "options": [
+    {
+     "option": 1,
+     "text": "6",
+     "html": "6"
+    },
+    {
+     "option": 2,
+     "text": "5",
+     "html": "5"
+    },
+    {
+     "option": 3,
+     "text": "3",
+     "html": "3"
+    },
+    {
+     "option": 4,
+     "text": "1",
+     "html": "1"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "6",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The total number electronic transitions between triplet D and triplet F multiplets due to spin-orbit coupling is",
+   "answer_html": "6",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 105,
+   "question_id": "701205",
+   "section": "Part C - Chemical Sciences",
+   "question": "For a quantum particle in a one-dimensional simple harmonic oscillator, ⟨x²⟩ = ħ(n + 1/2)/mω and ⟨pₓ²⟩ = mħω(n + 1/2) for the quantum number n. The product of uncertainty of position and momentum for n = 1 is",
+   "options": [
+    {
+     "option": 1,
+     "text": "3ħ/2",
+     "html": "3ħ/2"
+    },
+    {
+     "option": 2,
+     "text": "ħ/2",
+     "html": "ħ/2"
+    },
+    {
+     "option": 3,
+     "text": "2ħ",
+     "html": "2ħ"
+    },
+    {
+     "option": 4,
+     "text": "ħ",
+     "html": "ħ"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "3ħ/2",
+   "explanation": "ΔxΔp = ħ(n + ½) = 3ħ/2 for n = 1.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "For a quantum particle in a one-dimensional simple harmonic oscillator, ⟨x<sup>2</sup>⟩ = ħ(n + 1/2)/mω and ⟨pₓ<sup>2</sup>⟩ = mħω(n + 1/2) for the quantum number n. The product of uncertainty of position and momentum for n = 1 is",
+   "answer_html": "3ħ/2",
+   "explanation_html": "ΔxΔp = ħ(n + ½) = 3ħ/2 for n = 1.",
+   "equation_images": []
+  },
+  {
+   "question_number": 106,
+   "question_id": "701206",
+   "section": "Part C - Chemical Sciences",
+   "question": "[C₂ᵥ character table shown: A₁ (1,1,1,1; z; x²,y²,z²), A₂ (1,1,−1,−1; R_z; xy), B₁ (1,−1,1,−1; x, R_y; yz), B₂ (1,−1,−1,1; y, R_x; zx) for E, C₂, σᵥ, σᵥ′.] For formaldehyde (character table is shown above), the allowed electronic transition by x-polarized light is",
+   "options": [
+    {
+     "option": 1,
+     "text": "¹A₁ → ¹A₁",
+     "html": "<sup>1</sup>A<sub>1</sub> → <sup>1</sup>A<sub>1</sub>"
+    },
+    {
+     "option": 2,
+     "text": "¹A₁ → ¹A₂",
+     "html": "<sup>1</sup>A<sub>1</sub> → <sup>1</sup>A<sub>2</sub>"
+    },
+    {
+     "option": 3,
+     "text": "¹A₁ → ¹B₁",
+     "html": "<sup>1</sup>A<sub>1</sub> → <sup>1</sup>B<sub>1</sub>"
+    },
+    {
+     "option": 4,
+     "text": "¹A₁ → ¹B₂",
+     "html": "<sup>1</sup>A<sub>1</sub> → <sup>1</sup>B<sub>2</sub>"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "¹A₁ → ¹B₁",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q106_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 106 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "[C<sub>2</sub>ᵥ character table shown: A<sub>1</sub> (1,1,1,1; z; x<sup>2</sup>,y<sup>2</sup>,z<sup>2</sup>), A<sub>2</sub> (1,1,−1,−1; R_z; xy), B<sub>1</sub> (1,−1,1,−1; x, R_y; yz), B<sub>2</sub> (1,−1,−1,1; y, R_x; zx) for E, C<sub>2</sub>, σᵥ, σᵥ′.] For formaldehyde (character table is shown above), the allowed electronic transition by x-polarized light is",
+   "answer_html": "<sup>1</sup>A<sub>1</sub> → <sup>1</sup>B<sub>1</sub>",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 107,
+   "question_id": "701207",
+   "section": "Part C - Chemical Sciences",
+   "question": "The atomic mass of X and Y are 5 amu and 40 amu, respectively. For the diatomic molecule XY, the spacing between any two successive lines is 8 cm⁻¹ in the microwave spectrum. The bond length of XY (in Å) is closest to (h/8π²c = 2.8 × 10⁻⁴⁴ Js²m⁻¹, 1 amu = 1.667 × 10⁻²⁷ kg)",
+   "options": [
+    {
+     "option": 1,
+     "text": "0.688",
+     "html": "0.688"
+    },
+    {
+     "option": 2,
+     "text": "0.974",
+     "html": "0.974"
+    },
+    {
+     "option": 3,
+     "text": "1.377",
+     "html": "1.377"
+    },
+    {
+     "option": 4,
+     "text": "1.948",
+     "html": "1.948"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "0.974",
+   "explanation": "Line spacing = 2B = 8 cm⁻¹ → B = 400 m⁻¹; I = 2.8×10⁻⁴⁴/400 = 7×10⁻⁴⁷ kg m²; μ = 4.44 amu = 7.41×10⁻²⁷ kg; r = √(I/μ) ≈ 0.97 Å.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The atomic mass of X and Y are 5 amu and 40 amu, respectively. For the diatomic molecule XY, the spacing between any two successive lines is 8 cm<sup>−1</sup> in the microwave spectrum. The bond length of XY (in Å) is closest to (h/8π<sup>2</sup>c = 2.8 × 10<sup>−44</sup> Js<sup>2</sup>m<sup>−1</sup>, 1 amu = 1.667 × 10<sup>−27</sup> kg)",
+   "answer_html": "0.974",
+   "explanation_html": "Line spacing = 2B = 8 cm<sup>−1</sup> → B = 400 m<sup>−1</sup>; I = 2.8×10<sup>−44</sup>/400 = 7×10<sup>−47</sup> kg m<sup>2</sup>; μ = 4.44 amu = 7.41×10<sup>−27</sup> kg; r = √(I/μ) ≈ 0.97 Å.",
+   "equation_images": []
+  },
+  {
+   "question_number": 108,
+   "question_id": "701208",
+   "section": "Part C - Chemical Sciences",
+   "question": "The fundamental vibrational frequencies of H₂ and H³⁷Cl are 4395 cm⁻¹ and 2988 cm⁻¹, respectively. Considering all molecules are in their respective ground vibrational state, the energy change (in cm⁻¹) of the reaction below HD + H³⁷Cl → H₂ + D³⁷Cl is closest to [Assume that force constant remains same with isotopic substitution]",
+   "options": [
+    {
+     "option": 1,
+     "text": "− 65",
+     "html": "− 65"
+    },
+    {
+     "option": 2,
+     "text": "− 130",
+     "html": "− 130"
+    },
+    {
+     "option": 3,
+     "text": "− 260",
+     "html": "− 260"
+    },
+    {
+     "option": 4,
+     "text": "− 520",
+     "html": "− 520"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "− 130",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The fundamental vibrational frequencies of H<sub>2</sub> and H<sup>37</sup>Cl are 4395 cm<sup>−1</sup> and 2988 cm<sup>−1</sup>, respectively. Considering all molecules are in their respective ground vibrational state, the energy change (in cm<sup>−1</sup>) of the reaction below HD + H<sup>37</sup>Cl → H<sub>2</sub> + D<sup>37</sup>Cl is closest to [Assume that force constant remains same with isotopic substitution]",
+   "answer_html": "− 130",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 109,
+   "question_id": "701209",
+   "section": "Part C - Chemical Sciences",
+   "question": "A correct statement, which always holds good, involving the zeroth-order (E₀⁰), first-order (E₀¹) and second-order (E₀²) perturbed energies for the ground state is [E₀ is the exact ground state energy]",
+   "options": [
+    {
+     "option": 1,
+     "text": "E₀⁰ + E₀¹ + E₀² > E₀",
+     "html": "E<sub>0</sub><sup>0</sup> + E<sub>0</sub><sup>1</sup> + E<sub>0</sub><sup>2</sup> &gt; E<sub>0</sub>"
+    },
+    {
+     "option": 2,
+     "text": "E₀⁰ + E₀¹ > 0",
+     "html": "E<sub>0</sub><sup>0</sup> + E<sub>0</sub><sup>1</sup> &gt; 0"
+    },
+    {
+     "option": 3,
+     "text": "E₀⁰ + E₀¹ ≥ E₀",
+     "html": "E<sub>0</sub><sup>0</sup> + E<sub>0</sub><sup>1</sup> ≥ E<sub>0</sub>"
+    },
+    {
+     "option": 4,
+     "text": "E₀² > 0",
+     "html": "E<sub>0</sub><sup>2</sup> &gt; 0"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "E₀⁰ + E₀¹ ≥ E₀",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "A correct statement, which always holds good, involving the zeroth-order (E<sub>0</sub><sup>0</sup>), first-order (E<sub>0</sub><sup>1</sup>) and second-order (E<sub>0</sub><sup>2</sup>) perturbed energies for the ground state is [E<sub>0</sub> is the exact ground state energy]",
+   "answer_html": "E<sub>0</sub><sup>0</sup> + E<sub>0</sub><sup>1</sup> ≥ E<sub>0</sub>",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 110,
+   "question_id": "701210",
+   "section": "Part C - Chemical Sciences",
+   "question": "At 25 °C, the total volume, V (in cm³) of an ethanol solution containing 1.0 kg of water fits the following expression V/cm³ = 1000 + 60(m/m°) − 0.5(m/m°)². Here m is molality and m° = 1 mol kg⁻¹. The partial molar volume of ethanol (in cm³ mol⁻¹) in the solution prepared by mixing 460 g of ethanol and 2 kg of water is [Molar mass of ethanol = 46 g mol⁻¹]",
+   "options": [
+    {
+     "option": 1,
+     "text": "50",
+     "html": "50"
+    },
+    {
+     "option": 2,
+     "text": "40",
+     "html": "40"
+    },
+    {
+     "option": 3,
+     "text": "55",
+     "html": "55"
+    },
+    {
+     "option": 4,
+     "text": "45",
+     "html": "45"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "55",
+   "explanation": "m = 10 mol/2 kg = 5 mol kg⁻¹. Partial molar volume of ethanol = ∂V/∂n = 60 − m = 55 cm³ mol⁻¹.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "At 25 °C, the total volume, V (in cm<sup>3</sup>) of an ethanol solution containing 1.0 kg of water fits the following expression V/cm<sup>3</sup> = 1000 + 60(m/m°) − 0.5(m/m°)<sup>2</sup>. Here m is molality and m° = 1 mol kg<sup>−1</sup>. The partial molar volume of ethanol (in cm<sup>3</sup> mol<sup>−1</sup>) in the solution prepared by mixing 460 g of ethanol and 2 kg of water is [Molar mass of ethanol = 46 g mol<sup>−1</sup>]",
+   "answer_html": "55",
+   "explanation_html": "m = 10 mol/2 kg = 5 mol kg<sup>−1</sup>. Partial molar volume of ethanol = ∂V/∂n = 60 − m = 55 cm<sup>3</sup> mol<sup>−1</sup>.",
+   "equation_images": []
+  },
+  {
+   "question_number": 111,
+   "question_id": "701211",
+   "section": "Part C - Chemical Sciences",
+   "question": "One mole of a monoatomic ideal gas at 1 atm pressure undergoes compression from 49.2 L to 24.6 L under adiabatic reversible conditions. The final temperature (in K) of the gas is closest to",
+   "options": [
+    {
+     "option": 1,
+     "text": "952",
+     "html": "952"
+    },
+    {
+     "option": 2,
+     "text": "848",
+     "html": "848"
+    },
+    {
+     "option": 3,
+     "text": "756",
+     "html": "756"
+    },
+    {
+     "option": 4,
+     "text": "1697",
+     "html": "1697"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "952",
+   "explanation": "T₁ = PV/R = 1×49.2/0.0821 ≈ 599 K; T₂ = T₁(V₁/V₂)^(2/3) = 599 × 2^(2/3) ≈ 952 K.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "One mole of a monoatomic ideal gas at 1 atm pressure undergoes compression from 49.2 L to 24.6 L under adiabatic reversible conditions. The final temperature (in K) of the gas is closest to",
+   "answer_html": "952",
+   "explanation_html": "T<sub>1</sub> = PV/R = 1×49.2/0.0821 ≈ 599 K; T<sub>2</sub> = T<sub>1</sub>(V<sub>1</sub>/V<sub>2</sub>)^(2/3) = 599 × 2^(2/3) ≈ 952 K.",
+   "equation_images": []
+  },
+  {
+   "question_number": 112,
+   "question_id": "701212",
+   "section": "Part C - Chemical Sciences",
+   "question": "At 0 °C, the standard volume of transition from ice to water is −1.6 cm³ mol⁻¹ and the corresponding standard entropy of transition is 22 J K⁻¹mol⁻¹. An increase in pressure by 100 bar would result in lowering of freezing point (in K) of water by (1 bar = 10⁵ Pa)",
+   "options": [
+    {
+     "option": 1,
+     "text": "1.23",
+     "html": "1.23"
+    },
+    {
+     "option": 2,
+     "text": "0.56",
+     "html": "0.56"
+    },
+    {
+     "option": 3,
+     "text": "0.73",
+     "html": "0.73"
+    },
+    {
+     "option": 4,
+     "text": "1.46",
+     "html": "1.46"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "0.73",
+   "explanation": "dT = ΔV·dP/ΔS = (−1.6×10⁻⁶ m³ mol⁻¹)(10⁷ Pa)/(22 J K⁻¹ mol⁻¹) ≈ −0.73 K.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "At 0 °C, the standard volume of transition from ice to water is −1.6 cm<sup>3</sup> mol<sup>−1</sup> and the corresponding standard entropy of transition is 22 J K<sup>−1</sup>mol<sup>−1</sup>. An increase in pressure by 100 bar would result in lowering of freezing point (in K) of water by (1 bar = 10<sup>5</sup> Pa)",
+   "answer_html": "0.73",
+   "explanation_html": "dT = ΔV·dP/ΔS = (−1.6×10<sup>−6</sup> m<sup>3</sup> mol<sup>−1</sup>)(10<sup>7</sup> Pa)/(22 J K<sup>−1</sup> mol<sup>−1</sup>) ≈ −0.73 K.",
+   "equation_images": []
+  },
+  {
+   "question_number": 113,
+   "question_id": "701213",
+   "section": "Part C - Chemical Sciences",
+   "question": "The variation of molar heat capacity at constant volume (C_V,m) with temperature (T) of a gaseous diatomic molecule is shown in the diagram below (a step curve starting at 1.5R, with plateaus labelled X, Y, Z, and a discontinuity representing dissociation). The values of X, Y and Z, respectively, are [the diagram is not to the scale and discontinuity in the diagram represents dissociation]",
+   "options": [
+    {
+     "option": 1,
+     "text": "2.0 R, 2.5 R, 3.0 R",
+     "html": "2.0 R, 2.5 R, 3.0 R"
+    },
+    {
+     "option": 2,
+     "text": "2.5 R, 3.0 R, 3.5 R",
+     "html": "2.5 R, 3.0 R, 3.5 R"
+    },
+    {
+     "option": 3,
+     "text": "3.5 R, 4.0 R, 4.5 R",
+     "html": "3.5 R, 4.0 R, 4.5 R"
+    },
+    {
+     "option": 4,
+     "text": "3.0 R, 3.5 R, 4.0 R",
+     "html": "3.0 R, 3.5 R, 4.0 R"
+    }
+   ],
+   "correct_option": 2,
+   "answer": "2.5 R, 3.0 R, 3.5 R",
+   "explanation": "",
+   "has_image": true,
+   "images": [
+    {
+     "file": "svgs_2024_dec/q113_paper_figure.svg",
+     "format": "svg",
+     "kind": "embedded_raster_of_paper_figure",
+     "role": "question_as_printed (figure/structures/options)",
+     "alt": "Question 113 as printed in the paper (English version)"
+    }
+   ],
+   "references": [],
+   "question_html": "The variation of molar heat capacity at constant volume (C_V,m) with temperature (T) of a gaseous diatomic molecule is shown in the diagram below (a step curve starting at 1.5R, with plateaus labelled X, Y, Z, and a discontinuity representing dissociation). The values of X, Y and Z, respectively, are [the diagram is not to the scale and discontinuity in the diagram represents dissociation]",
+   "answer_html": "2.5 R, 3.0 R, 3.5 R",
+   "explanation_html": "",
+   "equation_images": [],
+   "note": "Figure/structure content (and, where listed as 'Option/Product/Diagram n', the options) are in the image; the text is a summary of the printed question."
+  },
+  {
+   "question_number": 114,
+   "question_id": "701214",
+   "section": "Part C - Chemical Sciences",
+   "question": "For the given cell, Zn(s)|Zn²⁺(aq., 0.5 M)||Ag⁺(aq., 0.1 M)|Ag(s), the emf (in V) of the cell at 25 °C is closest to [At 25 °C, E°(Zn²⁺/Zn) = −0.76 V and E°(Ag⁺/Ag) = +0.80 V.]",
+   "options": [
+    {
+     "option": 1,
+     "text": "0.05",
+     "html": "0.05"
+    },
+    {
+     "option": 2,
+     "text": "0.04",
+     "html": "0.04"
+    },
+    {
+     "option": 3,
+     "text": "1.56",
+     "html": "1.56"
+    },
+    {
+     "option": 4,
+     "text": "1.51",
+     "html": "1.51"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "1.51",
+   "explanation": "E° = 0.80 − (−0.76) = 1.56 V; Q = [Zn²⁺]/[Ag⁺]² = 0.5/0.01 = 50; E = 1.56 − (0.0592/2) log 50 ≈ 1.51 V.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "For the given cell, Zn(s)|Zn<sup>2+</sup>(aq., 0.5 M)||Ag<sup>+</sup>(aq., 0.1 M)|Ag(s), the emf (in V) of the cell at 25 °C is closest to [At 25 °C, E°(Zn<sup>2+</sup>/Zn) = −0.76 V and E°(Ag<sup>+</sup>/Ag) = +0.80 V.]",
+   "answer_html": "1.51",
+   "explanation_html": "E° = 0.80 − (−0.76) = 1.56 V; Q = [Zn<sup>2+</sup>]/[Ag<sup>+</sup>]<sup>2</sup> = 0.5/0.01 = 50; E = 1.56 − (0.0592/2) log 50 ≈ 1.51 V.",
+   "equation_images": []
+  },
+  {
+   "question_number": 115,
+   "question_id": "701215",
+   "section": "Part C - Chemical Sciences",
+   "question": "In a diffusion-controlled reaction in benzene between two species with similar radii having 2.0 mol m⁻³ initial concentrations, the time (in ns) required for the concentration of the species to fall to half of their initial values at 320 K is closest to [The viscosity coefficient of benzene is 0.601 cP and 1 cP = 10⁻³ kg m⁻¹ s⁻¹]",
+   "options": [
+    {
+     "option": 1,
+     "text": "26",
+     "html": "26"
+    },
+    {
+     "option": 2,
+     "text": "76",
+     "html": "76"
+    },
+    {
+     "option": 3,
+     "text": "42",
+     "html": "42"
+    },
+    {
+     "option": 4,
+     "text": "62",
+     "html": "62"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "42",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "In a diffusion-controlled reaction in benzene between two species with similar radii having 2.0 mol m<sup>−3</sup> initial concentrations, the time (in ns) required for the concentration of the species to fall to half of their initial values at 320 K is closest to [The viscosity coefficient of benzene is 0.601 cP and 1 cP = 10<sup>−3</sup> kg m<sup>−1</sup> s<sup>−1</sup>]",
+   "answer_html": "42",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 116,
+   "question_id": "701216",
+   "section": "Part C - Chemical Sciences",
+   "question": "The average time for which a hydrogen atom remains adsorbed on a given surface is 35% shorter at 1000 K than at 600 K. The activation energy (in kJ mol⁻¹) for desorption is closest to",
+   "options": [
+    {
+     "option": 1,
+     "text": "2.3",
+     "html": "2.3"
+    },
+    {
+     "option": 2,
+     "text": "3.4",
+     "html": "3.4"
+    },
+    {
+     "option": 3,
+     "text": "4.5",
+     "html": "4.5"
+    },
+    {
+     "option": 4,
+     "text": "5.4",
+     "html": "5.4"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "5.4",
+   "explanation": "τ ∝ exp(Ea/RT): ln(τ₆₀₀/τ₁₀₀₀) = ln(1/0.65) = (Ea/R)(1/600 − 1/1000) → Ea ≈ 5.4 kJ mol⁻¹.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "The average time for which a hydrogen atom remains adsorbed on a given surface is 35% shorter at 1000 K than at 600 K. The activation energy (in kJ mol<sup>−1</sup>) for desorption is closest to",
+   "answer_html": "5.4",
+   "explanation_html": "τ ∝ exp(Ea/RT): ln(τ<sub>600</sub>/τ<sub>1000</sub>) = ln(1/0.65) = (Ea/R)(1/600 − 1/1000) → Ea ≈ 5.4 kJ mol<sup>−1</sup>.",
+   "equation_images": []
+  },
+  {
+   "question_number": 117,
+   "question_id": "701217",
+   "section": "Part C - Chemical Sciences",
+   "question": "Colloidal solutions are stabilized by",
+   "options": [
+    {
+     "option": 1,
+     "text": "van der Waals' forces",
+     "html": "van der Waals' forces"
+    },
+    {
+     "option": 2,
+     "text": "small particle size",
+     "html": "small particle size"
+    },
+    {
+     "option": 3,
+     "text": "shape of particles",
+     "html": "shape of particles"
+    },
+    {
+     "option": 4,
+     "text": "electrical double layer at the surface of the particles",
+     "html": "electrical double layer at the surface of the particles"
+    }
+   ],
+   "correct_option": 4,
+   "answer": "electrical double layer at the surface of the particles",
+   "explanation": "",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Colloidal solutions are stabilized by",
+   "answer_html": "electrical double layer at the surface of the particles",
+   "explanation_html": "",
+   "equation_images": []
+  },
+  {
+   "question_number": 118,
+   "question_id": "701218",
+   "section": "Part C - Chemical Sciences",
+   "question": "Cu crystallizes in face-centered cubic lattice. Considering each Cu atom as hard sphere and in contact with its nearest neighbors, the fraction of volume of the unit cell occupied by Cu atoms is",
+   "options": [
+    {
+     "option": 1,
+     "text": "0.16",
+     "html": "0.16"
+    },
+    {
+     "option": 2,
+     "text": "0.56",
+     "html": "0.56"
+    },
+    {
+     "option": 3,
+     "text": "0.74",
+     "html": "0.74"
+    },
+    {
+     "option": 4,
+     "text": "0.36",
+     "html": "0.36"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "0.74",
+   "explanation": "Packing fraction of FCC = π/(3√2) = 0.74.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Cu crystallizes in face-centered cubic lattice. Considering each Cu atom as hard sphere and in contact with its nearest neighbors, the fraction of volume of the unit cell occupied by Cu atoms is",
+   "answer_html": "0.74",
+   "explanation_html": "Packing fraction of FCC = π/(3√2) = 0.74.",
+   "equation_images": []
+  },
+  {
+   "question_number": 119,
+   "question_id": "701219",
+   "section": "Part C - Chemical Sciences",
+   "question": "Mark-Houwink equation can be used to determine molecular weight of a polymer. The values of empirical constants are 1.6 × 10⁻⁴ dL g⁻¹ and 0.60. If the intrinsic viscosity of the polymer solution is 0.04 dL g⁻¹, the molar mass (in g mol⁻¹) of the polymer is closest to",
+   "options": [
+    {
+     "option": 1,
+     "text": "10000",
+     "html": "10000"
+    },
+    {
+     "option": 2,
+     "text": "1101",
+     "html": "1101"
+    },
+    {
+     "option": 3,
+     "text": "16000",
+     "html": "16000"
+    },
+    {
+     "option": 4,
+     "text": "9600",
+     "html": "9600"
+    }
+   ],
+   "correct_option": 1,
+   "answer": "10000",
+   "explanation": "[η] = K M^a → M = (0.04/1.6×10⁻⁴)^(1/0.6) = 250^1.667 ≈ 9.9×10³ ≈ 10000 g mol⁻¹.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "Mark-Houwink equation can be used to determine molecular weight of a polymer. The values of empirical constants are 1.6 × 10<sup>−4</sup> dL g<sup>−1</sup> and 0.60. If the intrinsic viscosity of the polymer solution is 0.04 dL g<sup>−1</sup>, the molar mass (in g mol<sup>−1</sup>) of the polymer is closest to",
+   "answer_html": "10000",
+   "explanation_html": "[η] = K M^a → M = (0.04/1.6×10<sup>−4</sup>)^(1/0.6) = 250^1.667 ≈ 9.9×10<sup>3</sup> ≈ 10000 g mol<sup>−1</sup>.",
+   "equation_images": []
+  },
+  {
+   "question_number": 120,
+   "question_id": "701220",
+   "section": "Part C - Chemical Sciences",
+   "question": "If mean of a data set {25,29,25,32,24 and x} is 27, then the median is",
+   "options": [
+    {
+     "option": 1,
+     "text": "32",
+     "html": "32"
+    },
+    {
+     "option": 2,
+     "text": "27",
+     "html": "27"
+    },
+    {
+     "option": 3,
+     "text": "26",
+     "html": "26"
+    },
+    {
+     "option": 4,
+     "text": "25",
+     "html": "25"
+    }
+   ],
+   "correct_option": 3,
+   "answer": "26",
+   "explanation": "Sum = 27×6 = 162; known sum = 135, so x = 27. Sorted: 24, 25, 25, 27, 29, 32 → median = (25+27)/2 = 26.",
+   "has_image": false,
+   "images": [],
+   "references": [],
+   "question_html": "If mean of a data set {25,29,25,32,24 and x} is 27, then the median is",
+   "answer_html": "26",
+   "explanation_html": "Sum = 27×6 = 162; known sum = 135, so x = 27. Sorted: 24, 25, 25, 27, 29, 32 → median = (25+27)/2 = 26.",
+   "equation_images": []
+  }
+ ],
+ "image_questions_count": 38,
+ "equation_image_count": 0
+}

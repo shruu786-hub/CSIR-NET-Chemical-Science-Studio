@@ -1,4 +1,5 @@
 import rawDataset from '@/assets/csirnet_chs_jun_2025_final.json';
+import rawDecember2024Dataset from '@/assets/csirnet_chs_dec_2024_all_120_with_images.json';
 import { GRADIENTS, COLORS } from '@/constants/theme';
 import {
   QuestionBankDataset,
@@ -73,9 +74,14 @@ function parseImages(
 
     const imageRecord = image as Record<string, unknown>;
     const file = imageRecord.file;
+    const isValidFolder =
+      typeof file === 'string' &&
+      (file.startsWith(`${folder}/`) ||
+        file.startsWith(`${folder}_2024_dec/`) ||
+        file.startsWith('svgs_2024_dec/'));
     if (
       typeof file !== 'string' ||
-      !file.startsWith(`${folder}/`) ||
+      !isValidFolder ||
       file.split('/').includes('..')
     ) {
       errors.push(`Question ${questionNumber} ${fieldName} ${imageIndex + 1} has an invalid asset path.`);
@@ -274,10 +280,19 @@ function validateAndParseDataset(input: unknown): {
 }
 
 const parsed = validateAndParseDataset(rawDataset);
+const december2024Parsed = validateAndParseDataset(rawDecember2024Dataset);
 
 export const QUESTION_BANK: QuestionBankDataset = parsed.dataset;
 export const DATASET_VALIDATION_REPORT: ValidationReport = parsed.report;
+export const DECEMBER_2024_QUESTION_BANK: QuestionBankDataset =
+  december2024Parsed.dataset;
+export const DECEMBER_2024_DATASET_VALIDATION_REPORT: ValidationReport =
+  december2024Parsed.report;
 export const ALL_QUESTIONS: QuestionRecord[] = parsed.dataset.questions;
+
+export function getQuestionBankForExam(examId: string): QuestionBankDataset {
+  return examId === '2024-dec' ? DECEMBER_2024_QUESTION_BANK : QUESTION_BANK;
+}
 
 const QUESTION_MAP = new Map<number, QuestionRecord>(
   ALL_QUESTIONS.map((q) => [q.question_number, q])

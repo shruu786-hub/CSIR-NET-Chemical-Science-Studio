@@ -21,7 +21,10 @@ import { CalculatorModal } from '@/components/CalculatorModal';
 import { ExamLibrary } from '@/components/ExamLibrary';
 import { COLORS, GRADIENTS, RADIUS, SPACING } from '@/constants/theme';
 import { useQuizProgress } from '@/hooks/useQuizProgress';
-import { DATASET_VALIDATION_REPORT } from '@/utils/questionParser';
+import {
+  DATASET_VALIDATION_REPORT,
+  DECEMBER_2024_DATASET_VALIDATION_REPORT,
+} from '@/utils/questionParser';
 import { ExamCatalogEntry } from '@/types/exam';
 
 export default function DashboardScreen() {
@@ -105,7 +108,9 @@ export default function DashboardScreen() {
               <Text style={styles.validatedText}>
                 {activeExam.id === '2025-june'
                   ? `${DATASET_VALIDATION_REPORT.totalQuestions} Qs Verified`
-                  : 'Sample questions'}
+                  : activeExam.id === '2024-dec'
+                    ? `${DECEMBER_2024_DATASET_VALIDATION_REPORT.totalQuestions} Qs Verified`
+                    : 'Sample questions'}
               </Text>
             </View>
 

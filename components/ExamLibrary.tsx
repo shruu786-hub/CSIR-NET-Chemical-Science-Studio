@@ -104,7 +104,8 @@ export function ExamLibrary({ selectedExamId, onSelectExam }: ExamLibraryProps) 
       <View style={styles.examGrid}>
         {exams.map((exam) => {
           const selected = exam.id === selectedExamId;
-          const hasRealQuestions = exam.id === '2025-june';
+          const hasRealQuestions =
+            exam.id === '2025-june' || exam.id === '2024-dec';
           return (
             <Pressable
               key={exam.id}
@@ -150,7 +151,11 @@ export function ExamLibrary({ selectedExamId, onSelectExam }: ExamLibraryProps) 
                     { color: hasRealQuestions ? COLORS.correctLight : COLORS.amberLight },
                   ]}
                 >
-                  {hasRealQuestions ? 'June 2025 question bank' : 'Sample questions'}
+                  {exam.id === '2025-june'
+                    ? 'June 2025 question bank'
+                    : exam.id === '2024-dec'
+                      ? 'December 2024 question bank'
+                      : 'Sample questions'}
                 </Text>
                 <Text style={styles.startText}>Practice now</Text>
               </View>
@@ -160,8 +165,8 @@ export function ExamLibrary({ selectedExamId, onSelectExam }: ExamLibraryProps) 
       </View>
 
       <Text style={styles.disclaimer}>
-        Historical sessions currently reuse clearly labeled sample questions. Add each exam’s
-        JSON dataset to replace its sample bank. Only June 2025 has its actual question dataset.
+        June 2025 and December 2024 use their actual question datasets. Other historical
+        sessions currently reuse clearly labeled sample questions.
       </Text>
     </View>
   );

@@ -17,7 +17,7 @@ import {
   StoredPracticeProgress,
 } from '@/types/question';
 import { computeOverallProgress, getNextUnansweredQuestion } from '@/utils/progressUtils';
-import { QUESTION_BANK } from '@/utils/questionParser';
+import { getQuestionBankForExam, QUESTION_BANK } from '@/utils/questionParser';
 import { EXAM_CATALOG } from '@/utils/examCatalog';
 import { createDummyExamBank } from '@/utils/dummyExamBank';
 import {
@@ -127,9 +127,10 @@ export function QuizProgressProvider({ children }: { children: React.ReactNode }
   const [practicedQuestions, setPracticedQuestions] = useState<PracticedQuestionsMap>({});
   const [isHydrated, setIsHydrated] = useState<boolean>(false);
   const questionBank = useMemo(
-    () => activeExam.id === '2025-june'
-      ? QUESTION_BANK
-      : createDummyExamBank(activeExam),
+    () =>
+      activeExam.id === '2025-june' || activeExam.id === '2024-dec'
+        ? getQuestionBankForExam(activeExam.id)
+        : createDummyExamBank(activeExam),
     [activeExam]
   );
   const questions = questionBank.questions;
